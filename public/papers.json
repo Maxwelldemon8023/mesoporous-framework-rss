@@ -1,5 +1,383 @@
 [
   {
+    "title": "Pathway-Engineered Cooperative Assembly of Cage-Node Covalent Organic Frameworks by Coupling Cage Closure and Framework Propagation",
+    "abstract": "Abstract Molecular cages provide programmable nanospaces. Integrating such cage-defined microenvironments as periodic elements into crystalline frameworks could couple designed pore chemistry with extended diffusion pathways, enabling hierarchical porosity and improved structure–property correlations. However, such design challenges conventional reticular synthesis, which relies on fixed units and limits cage-node frameworks largely to prefabricated cages. Here, we show that imine-based molecular cages can evolve in situ as nodes during covalent organic framework crystallization when bond conformations remain dynamic. Lattice propagation induces inward reorientation of imine bonds, flattening cage nodes to accommodate hexagonal growth and integrating cage-derived ultramicropores with framework channels. Moreover, metal coordination can enable the programmed assembly. The resulting frameworks exhibit high robustness and structure-dependent CO2 adsorption and separation. These results demonstrate that dynamic co-optimization under reversible covalent bonding allows cage motifs and lattice registry to coevolve, establishing a principle for constructing crystalline materials from adaptive structural motifs not fully predetermined at the outset.",
+    "authors": [
+      "Shuangbin Liu",
+      "Xinqi Chen",
+      "Yan Wang",
+      "Tianfu Yang",
+      "Yuanke Xiang",
+      "Ziyuan Liu",
+      "Jiayi Liu",
+      "Diaofeng You",
+      "Tianwei He",
+      "Yinghua Jin",
+      "Li Qiu",
+      "Wei Zhang"
+    ],
+    "institutions": [],
+    "published": "2026-12-02",
+    "journal": "Journal of the American\nChemical Society",
+    "doi": "10.1021/jacs.6c21268",
+    "url": "https://doi.org/10.1021/jacs.6c21268",
+    "sources": [
+      "Crossref",
+      "Crossref journal watch"
+    ],
+    "arxiv_id": null,
+    "openalex_id": null,
+    "score": 67,
+    "scores": {
+      "topic": 29,
+      "method": 8,
+      "quality": 15,
+      "novelty": 8,
+      "network": 0,
+      "applied": 4,
+      "archive": 3,
+      "penalty": 0
+    },
+    "quality_tier": "premium",
+    "quality_hits": [
+      "Journal of the American Chemical Society"
+    ],
+    "hits": {
+      "framework": [
+        "covalent organic framework",
+        "covalent organic frameworks"
+      ],
+      "conductive": [],
+      "mesoporous": [
+        "hierarchical porosity"
+      ],
+      "assembly": [
+        "assembly",
+        "cooperative assembly"
+      ],
+      "electrochemical": [],
+      "materials": [
+        "coordination",
+        "crystalline",
+        "materials"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中介孔化、组装与结晶，建议优先检查其合成路径与孔结构证据。",
+    "selection_tier": "核心推荐",
+    "late_arrival": false,
+    "title_zh": "通过耦合笼闭合与框架传播实现笼节点共价有机框架的路径工程协同组装",
+    "summary_zh": "该研究提出在共价有机框架结晶过程中，亚胺分子笼可作为动态节点原位演化，晶格传播诱导笼节点扁平化以适配六方生长，并将笼源超微孔与框架通道整合，获得高稳定性、结构依赖的CO2吸附分离性能。",
+    "research_details_zh": "研究针对传统网状合成依赖固定构筑单元、笼节点框架多限于预制笼的问题，提出路径工程协同组装策略。以亚胺基分子笼为节点，在可逆共价键保持动态的条件下，使其在COF结晶过程中原位演化；晶格传播诱导亚胺键向内重取向，笼节点扁平化以适配六方晶格生长，从而将笼衍生超微孔与框架通道整合，形成分级孔隙。摘要还指出金属配位可实现程序化组装。所得框架表现出高稳健性和结构依赖的CO2吸附与分离性能。该工作表明，可逆共价键下的动态协同优化可使笼基元与晶格配准共同演化，为从非完全预设的自适应结构基元构建晶态材料提供了原理性方法。",
+    "methods_zh": "摘要明确涉及基于可逆共价键的亚胺笼节点在COF结晶过程中的原位组装，以及金属配位辅助的程序化组装；表征与性能测试方面仅提及CO2吸附与分离评价，具体合成条件、表征手段和测试参数摘要未报告。",
+    "relevance_zh": "该工作直接关联共轭COF与框架材料组装主线，提出笼节点动态共演化与分级孔隙构建原理，对介孔/超微孔COF设计有启发。但摘要未给出孔结构数值、金属配位细节和分离测试条件，需全文核查后才能判断其方法可迁移性与性能水平，值得精读。",
+    "evidence_note_zh": "本解读仅依据题目与摘要，属摘要级信息；笼节点原位演化的具体表征证据、孔结构参数、金属种类、CO2吸附分离数值及测试条件均需全文核查。",
+    "key_findings_zh": [
+      "亚胺基分子笼可在COF结晶过程中作为动态节点原位演化，晶格传播诱导亚胺键向内重取向并使笼节点扁平化，以适配六方生长。",
+      "所得框架将笼衍生超微孔与框架通道整合，形成分级孔隙，并表现出高稳健性。",
+      "框架呈现结构依赖的CO2吸附与分离性能；具体吸附量、选择性数值摘要未报告。",
+      "金属配位可实现该组装过程的程序化调控；具体金属种类与配位方式摘要未报告。"
+    ]
+  },
+  {
+    "title": "Triple‐Function Acetic Acid Enables Additive‐Free Synergistic Engineering of COF Pores, Morphology, and Size for Enhanced Separation",
+    "abstract": "ABSTRACT The pore and morphology of covalent organic frameworks (COFs) critically affect separation performance, yet their engineering typically relies on exogenous templates or posttreatments. Here, we demonstrate that acetic acid, a routine imine‐bond formation catalyst, can be programmed into three distinct roles: condensation catalyst, chemical scissor for creating mesoporous defects, and physical template for uniform nanosphere assembly. By simply adjusting temperature and stirring, we construct four COF variants from identical monomers with progressively tailored micro/mesoporosity and spherical morphology. When deployed as separation matrices, these engineered COFs exhibited markedly enhanced performance, confirming that pore accessibility and particle geometry govern mass transport and selectivity. This work establishes a new platform for template‐free, easily operated control of decoupling interfacial structural parameters in COFs.",
+    "authors": [
+      "Yingdi Zou",
+      "Ningning He",
+      "Xuezhu Li",
+      "Xiaofeng Li",
+      "Xirui Zhao",
+      "Zhengdong Ouyang",
+      "Meicheng Zhang",
+      "Bo Li",
+      "Yang Li",
+      "Lijian Ma"
+    ],
+    "institutions": [],
+    "published": "2026-12-02",
+    "journal": "Advanced Materials",
+    "doi": "10.1002/adma.75975",
+    "url": "https://doi.org/10.1002/adma.75975",
+    "sources": [
+      "Crossref journal watch"
+    ],
+    "score": 65,
+    "scores": {
+      "topic": 29,
+      "method": 6,
+      "quality": 15,
+      "novelty": 8,
+      "network": 0,
+      "applied": 4,
+      "archive": 3,
+      "penalty": 0
+    },
+    "quality_tier": "premium",
+    "quality_hits": [
+      "Advanced Materials"
+    ],
+    "hits": {
+      "framework": [
+        "cof",
+        "cofs",
+        "covalent organic frameworks"
+      ],
+      "conductive": [],
+      "mesoporous": [
+        "mesoporous"
+      ],
+      "assembly": [
+        "assembly"
+      ],
+      "electrochemical": [],
+      "materials": [
+        "mesoporous"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中介孔化、组装与结晶，建议优先检查其合成路径与孔结构证据。",
+    "selection_tier": "核心推荐",
+    "late_arrival": false,
+    "title_zh": "三功能乙酸实现COF孔道、形貌与尺寸的无添加剂协同工程以增强分离",
+    "summary_zh": "该研究将常用亚胺键催化剂乙酸编程为缩合催化剂、造介孔缺陷的化学剪刀和组装纳米球的物理模板，仅通过调节温度和搅拌即由相同单体构建四种孔结构与球形形貌渐变的COF，并显著提升分离性能。",
+    "research_details_zh": "研究针对COF孔道与形貌工程通常依赖外源模板或后处理的问题，提出以乙酸作为三重功能试剂实现无添加剂协同调控。乙酸同时充当亚胺键形成的缩合催化剂、产生介孔缺陷的化学剪刀以及诱导均匀纳米球组装的物理模板。通过简单调节温度和搅拌条件，由相同单体构建四种COF变体，其微孔/介孔孔隙率和球形形貌逐步可调。将这些工程化COF用作分离基质时，性能显著增强，表明孔可及性和颗粒几何形貌共同决定传质与选择性。该工作建立了无模板、易操作的平台，可解耦并调控COF的界面结构参数。",
+    "methods_zh": "摘要明确采用乙酸介导的亚胺键缩合合成，通过调节温度和搅拌实现四种COF变体的孔结构与纳米球形貌调控，并以这些COF作为分离基质进行性能评价；具体单体、温度/搅拌参数、表征手段和分离测试体系摘要未报告。",
+    "relevance_zh": "该工作与COF孔道工程、介孔缺陷引入和自组装形貌控制主线高度相关，提供了一种无模板、操作简单的结构参数解耦策略。对介孔COF分离应用有实际参考价值，但摘要缺少具体分离性能数据和结构表征细节，需全文核查后判断其普适性，值得精读。",
+    "evidence_note_zh": "本解读仅依据题目与摘要，属摘要级信息；四种COF变体的具体组成、孔结构数值、纳米球尺寸、分离测试对象与性能数据均需全文核查。",
+    "key_findings_zh": [
+      "乙酸可同时承担缩合催化剂、造介孔缺陷的化学剪刀和组装纳米球的物理模板三重角色。",
+      "仅调节温度和搅拌，即可由相同单体制备四种微孔/介孔孔隙率与球形形貌逐步变化的COF变体。",
+      "工程化COF作为分离基质时性能显著增强，表明孔可及性与颗粒几何形貌共同控制传质和选择性；具体分离数值摘要未报告。"
+    ]
+  },
+  {
+    "title": "Difluorobenzoxadiazole‐Based Polymer Donors with Fibril Network Morphology for High‐Efficiency Organic Solar Cells",
+    "abstract": "ABSTRACT While non‐fullerene acceptors have driven impressive efficiency gains in organic solar cells (OSCs), the development of polymer donors has lagged far behind. Yet developing high‐performance polymer donors is crucial for achieving an ideal interpenetrating fibrillar network morphology and further improving OSC efficiency. Herein, based on difluorobenzoxadiazole, a historically effective building block, we report a set of polymer donors (PBX‐T, PBX‐2T, PCBX‐T, and PCBX‐2T) with distinct aggregation property through conjugated backbone extension. Specifically, π‐bridge conjugation extension leads to enhanced backbone planarity, improved aggregation property, reduced solubility, and superior crystallinity. When blended with eC9, the polymer donors PBX‐2T and PCBX‐2T exhibit an enhanced aggregation property, promoting donor‐preferential nucleation and crystal growth. This process enhances the confinement of the acceptor, preventing its excessive crystallization and yielding a bi‐continuous interpenetrating fibril network morphology, which facilitates exciton dissociation and charge transport. As a result, a power conversion efficiency of 21.01% is obtained by the PCBX‐2T‐based OSC, representing a new efficiency record for polymer donors of benzothiadiazole analogues. This work not only demonstrates the successful revival of a historically building block in non‑fullerene systems, but also establishes a complementary design paradigm that expands the donor material repertoire beyond the conventional pursuit of entirely new building blocks.",
+    "authors": [
+      "Qiuju Jiang",
+      "Baoqi Wu",
+      "Langheng Pan",
+      "Xiyue Yuan",
+      "Bingyan Yin",
+      "Yao Li",
+      "Xianqiang Xie",
+      "Yue Zhang",
+      "Sangjin Yang",
+      "Feixiang Zhao",
+      "Dongsheng Xie",
+      "Yeye Wang",
+      "Changduk Yang",
+      "Laju Bu",
+      "Guanghao Lu",
+      "Jiaying Wu",
+      "Zaifei Ma",
+      "Zheng Tang",
+      "Fei Huang",
+      "Yong Cao",
+      "Chunhui Duan"
+    ],
+    "institutions": [],
+    "published": "2026-12-02",
+    "journal": "Advanced Functional Materials",
+    "doi": "10.1002/adfm.80028",
+    "url": "https://doi.org/10.1002/adfm.80028",
+    "sources": [
+      "Crossref journal watch"
+    ],
+    "score": 37,
+    "scores": {
+      "topic": 12,
+      "method": 4,
+      "quality": 8,
+      "novelty": 8,
+      "network": 0,
+      "applied": 2,
+      "archive": 3,
+      "penalty": 0
+    },
+    "quality_tier": "strong",
+    "quality_hits": [
+      "Advanced Functional Materials"
+    ],
+    "hits": {
+      "framework": [],
+      "conductive": [
+        "charge transport",
+        "conjugated"
+      ],
+      "mesoporous": [],
+      "assembly": [
+        "crystal growth",
+        "nucleation"
+      ],
+      "electrochemical": [],
+      "materials": [
+        "crystal",
+        "material",
+        "polymer"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中导电/共轭框架、组装与结晶，建议优先检查其合成路径与孔结构证据。",
+    "selection_tier": "拓展推荐",
+    "late_arrival": false,
+    "title_zh": "具有纤维网络形貌的二氟苯并噁二唑基聚合物给体用于高效有机太阳能电池",
+    "summary_zh": "该研究基于二氟苯并噁二唑构筑四种聚合物给体，通过共轭主链延伸增强平面性、聚集性和结晶性，与eC9共混后形成双连续互穿纤维网络，实现21.01%的功率转换效率，创苯并噻二唑类似物给体新纪录。",
+    "research_details_zh": "研究针对非富勒烯受体推动有机太阳能电池效率提升而聚合物给体发展滞后的问题，以历史上有效的二氟苯并噁二唑为构筑单元，通过共轭主链延伸设计PBX-T、PBX-2T、PCBX-T和PCBX-2T四种聚合物给体。π桥共轭延伸增强主链平面性、改善聚集性、降低溶解性并提高结晶性。与eC9共混时，PBX-2T和PCBX-2T的增强聚集性促进给体优先成核与晶体生长，增强对受体的限域，抑制受体过度结晶，形成双连续互穿纤维网络形貌，有利于激子解离和电荷传输。基于PCBX-2T的有机太阳能电池获得21.01%的功率转换效率，为苯并噻二唑类似物聚合物给体的新效率纪录。",
+    "methods_zh": "摘要明确涉及基于二氟苯并噁二唑的四种聚合物给体合成与共轭主链延伸设计，与eC9共混制备有机太阳能电池，并评价聚集性、结晶性、形貌及功率转换效率；具体合成条件、表征手段和器件测试参数摘要未报告。",
+    "relevance_zh": "该工作主题为有机太阳能电池聚合物给体与纤维网络形貌，与介孔导电MOF、共轭COF/COF/HOF及框架材料组装主线关联较弱，仅共轭主链设计与结晶/聚集调控有间接参考意义。摘要未涉及框架材料或介孔结构，不建议作为主线全文精读，可作为共轭体系形貌调控的拓展阅读。",
+    "evidence_note_zh": "本解读仅依据题目与摘要，属摘要级信息；聚合物结构细节、分子量、能级、形貌表征证据及器件测试条件均需全文核查。",
+    "key_findings_zh": [
+      "π桥共轭延伸增强主链平面性、聚集性、降低溶解性并提高结晶性。",
+      "PBX-2T和PCBX-2T与eC9共混时促进给体优先成核与晶体生长，抑制受体过度结晶，形成双连续互穿纤维网络形貌。",
+      "基于PCBX-2T的有机太阳能电池功率转换效率达21.01%，为苯并噻二唑类似物聚合物给体的新效率纪录。"
+    ]
+  },
+  {
+    "title": "Charge-Driven One-Step Integration of 4D DLP Printing with Nano-Coacervate Reservoirs for Customizable, Autonomous Logic-Gated, Full-Lifecycle Platform",
+    "abstract": "Abstract Customizable, autonomous logic-gated platforms executing full-lifecycle tasks hold great potential for personalized, intervention-free precision medicine. Herein, we report solid-state, ion-responsive nanocoacervates stabilized by a triethylamine-mediated mechanism, yielding a reversible rigid Si–O–Si network and suppressing electrostatic overcomplexation. Leveraging this, we develop a scalable, charge-driven, spontaneous one-step/one-pot layer-by-layer (SOP-LbL) assembly for integrating multiplexed-cargo-loaded nanocoacervates with 4D DLP printing. The resulting “deploy-and-forget” devices autonomously execute full-lifecycle cascading tasks via endogenous physiological signals through a logic-gating framework: (1) Structural logic: mono/difunctional monomer ratio tuning yields tissue-mimetic modulus (17.3 MPa) and near-body-temperature Tg (22.3 °C) for body-temperature-triggered deformation and confined-lumen self-support; (2) Chemical logic: phosphate-functionalized devices enable SOP-LbL assembly of conformal, interlayer-diffusion-free nanocoacervate coatings for spatiotemporally programmable multiplexed-cargo release via ion-triggered disassembly and water-triggered Si–O–Si depolymerization; (3) Biological logic: enzyme-triggered degradation ensures safe clearance postdeployment. This scalable paradigm establishes an open-ended platform to customize personalized, autonomous logic-gated materials with potential multiscenario versatility.",
+    "authors": [
+      "Yi Hou",
+      "Pan Liao",
+      "Hao Wang",
+      "Cong Fu",
+      "Zixuan Wang",
+      "Longfeng Zhang",
+      "Yue Yin",
+      "Hening Liu",
+      "Pengbo Zhai",
+      "Lu Tang",
+      "Wei Wang",
+      "Guangda Zhu"
+    ],
+    "institutions": [],
+    "published": "2026-12-02",
+    "journal": "Journal of the American\nChemical Society",
+    "doi": "10.1021/jacs.6c18359",
+    "url": "https://doi.org/10.1021/jacs.6c18359",
+    "sources": [
+      "Crossref journal watch"
+    ],
+    "score": 33,
+    "scores": {
+      "topic": 6,
+      "method": 2,
+      "quality": 15,
+      "novelty": 6,
+      "network": 0,
+      "applied": 2,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "premium",
+    "quality_hits": [
+      "Journal of the American Chemical Society"
+    ],
+    "hits": {
+      "framework": [],
+      "conductive": [],
+      "mesoporous": [],
+      "assembly": [
+        "assembly"
+      ],
+      "electrochemical": [],
+      "materials": [
+        "materials"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
+    "selection_tier": "拓展推荐",
+    "late_arrival": false,
+    "title_zh": "电荷驱动的一步法整合4D DLP打印与纳米凝聚层储库用于可定制自主逻辑门控全生命周期平台",
+    "summary_zh": "该工作以三乙胺介导的固态离子响应纳米凝聚层为核心，提出电荷驱动自发一步一锅层层组装，将其与4D DLP打印整合，构建可按需定制、由生理信号自主触发逻辑门控全生命周期任务的器件平台。",
+    "research_details_zh": "研究面向个性化、无需干预的精准医学需求，试图构建可自主执行全生命周期任务的逻辑门控平台。材料体系为三乙胺介导稳定的固态离子响应纳米凝聚层，其形成可逆刚性Si–O–Si网络并抑制静电过度络合。设计策略是将多重载荷纳米凝聚层与4D DLP打印通过电荷驱动的自发一步/一锅层层组装（SOP-LbL）整合，形成“部署即忘”器件。研究过程围绕三层逻辑展开：结构逻辑通过单/双官能单体比例调控获得组织仿生模量17.3 MPa与接近体温的Tg 22.3 °C，实现体温触发变形与受限腔道自支撑；化学逻辑利用磷酸功能化器件实现保形、无层间扩散的纳米凝聚层涂层组装，经离子触发解组装与水触发Si–O–Si解聚实现时空可编程多重载荷释放；生物逻辑通过酶触发降解保证部署后安全清除。其意义在于建立可扩展的开放式平台，用于定制个性化自主逻辑门控材料。",
+    "methods_zh": "摘要明确出现的方法包括：三乙胺介导制备固态离子响应纳米凝聚层；电荷驱动的自发一步/一锅层层组装（SOP-LbL）实现纳米凝聚层与4D DLP打印的整合；通过单/双官能单体比例调控材料结构逻辑；以磷酸功能化实现保形涂层组装；利用离子触发解组装、水触发Si–O–Si解聚和酶触发降解评估载荷释放与清除行为。摘要未报告具体表征手段与性能测试细节。",
+    "relevance_zh": "该工作虽非介孔导电MOF或共轭框架材料，但其电荷驱动自发层层组装、纳米凝聚层储库与4D打印整合策略，对框架材料/介孔材料的自组装与器件化集成有方法学参考价值，尤其涉及离子响应解组装与可编程释放。局限在于摘要未涉及框架材料本身的结构与电化学性能，与主线关联偏拓展，是否精读取决于对自组装集成与逻辑门控释放的兴趣。",
+    "evidence_note_zh": "本解读仅基于题目与摘要，属摘要级解读；具体表征方法、释放动力学、降解产物、逻辑门控验证细节及定量释放数据仍需全文核查。",
+    "key_findings_zh": [
+      "单/双官能单体比例调控使材料模量达17.3 MPa、Tg为22.3 °C，可实现体温触发变形与受限腔道自支撑。",
+      "磷酸功能化器件可经SOP-LbL组装保形、无层间扩散的纳米凝聚层涂层，并通过离子触发解组装与水触发Si–O–Si解聚实现时空可编程多重载荷释放。",
+      "酶触发降解可保证器件部署后的安全清除。",
+      "三乙胺介导机制形成可逆刚性Si–O–Si网络并抑制静电过度络合。"
+    ]
+  },
+  {
+    "title": "Benzene‐1,3,5‐tricarboxamides as Topology‐Directing Motifs for Robust Polyamide Hot‐Melt Adhesives",
+    "abstract": "ABSTRACT Benzene‐1,3,5‐tricarboxamides (BTAs) are archetypical supramolecular motifs, renowned for their one‐dimensional hydrogen‐bonding interactions in both solution and the solid state. In this study, we utilize this intrinsic assembly propensity during network formation to access covalent–supramolecular materials through the one‐pot condensation of trimethyl 1,3,5‐benzenetricarboxylate, dimethyl pimelate, and an aliphatic diamine. While trifunctional BTAs are expected to act as permanent covalent crosslinking nodes, our findings suggest that supramolecular BTA aggregation during network formation acts as a topology‐directing motif, promoting higher‐order loop formation and thereby reducing the effective network connectivity. As a result, materials prepared via a one‐pot synthetic pathway deviate from classical thermoset behavior and display thermoplastic‐like flow (10 3 Pa·s) at elevated temperatures, while retaining excellent thermal stability ( T d5% &gt; 420°C) and resistance to dissolution, even in strongly interacting solvents. This unique combination of processability and robustness enables additive‐free hot‐melt adhesives with lap‐shear strengths up to 7 MPa across a broad range of substrates. Importantly, the materials are accessible through a solvent‐ and catalyst‐free condensation of readily available bulk chemicals, highlighting the industrial relevance of this approach. More broadly, these findings establish supramolecularly programmed network formation as a unique design principle for creating polymer materials that combine thermoset‐level durability with thermoplastic‐like processability.",
+    "authors": [
+      "Jonas Debuyck",
+      "Tomohisa Watanabe",
+      "Rint P. Sijbesma",
+      "Anja R. A. Palmans",
+      "Filip E. Du Prez"
+    ],
+    "institutions": [],
+    "published": "2026-12-02",
+    "journal": "Angewandte Chemie International Edition",
+    "doi": "10.1002/anie.anie-26-23700",
+    "url": "https://doi.org/10.1002/anie.anie-26-23700",
+    "sources": [
+      "Crossref journal watch"
+    ],
+    "score": 33,
+    "scores": {
+      "topic": 6,
+      "method": 2,
+      "quality": 15,
+      "novelty": 6,
+      "network": 0,
+      "applied": 2,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "premium",
+    "quality_hits": [
+      "Angewandte Chemie International Edition"
+    ],
+    "hits": {
+      "framework": [],
+      "conductive": [],
+      "mesoporous": [],
+      "assembly": [
+        "assembly"
+      ],
+      "electrochemical": [],
+      "materials": [
+        "materials",
+        "polymer",
+        "supramolecular"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
+    "selection_tier": "拓展推荐",
+    "late_arrival": false,
+    "title_zh": "苯-1,3,5-三甲酰胺作为拓扑导向基元用于稳健聚酰胺热熔胶",
+    "summary_zh": "该研究利用苯-1,3,5-三甲酰胺（BTA）在成网过程中的超分子聚集作为拓扑导向基元，经一锅缩合制备共价—超分子聚酰胺网络，获得兼具热固性耐久与热塑性流动的无添加剂热熔胶。",
+    "research_details_zh": "研究问题是三官能BTA通常被视为永久共价交联节点，但其超分子聚集是否会影响网络拓扑与性能。材料体系为苯-1,3,5-三甲酰胺基共价—超分子聚酰胺网络，由1,3,5-苯三甲酸三甲酯、庚二酸二甲酯与脂肪族二胺一锅缩合制备。设计策略是利用BTA固有的自组装倾向，在成网过程中以超分子聚集作为拓扑导向基元，促进高阶环形成并降低有效网络连接度。研究过程考察了该一锅路径所得材料偏离经典热固性行为、在高温下呈现热塑性流动（10^3 Pa·s），同时保持优异热稳定性（Td5% > 420°C）及在强相互作用溶剂中的抗溶解性。该组合使无添加剂热熔胶在广泛基材上搭接剪切强度达7 MPa，且材料可由大宗化学品经无溶剂、无催化剂缩合获得，体现工业相关性。意义在于确立超分子编程成网作为兼顾热固性耐久与热塑性可加工性的设计原则。",
+    "methods_zh": "摘要明确出现的方法为：以1,3,5-苯三甲酸三甲酯、庚二酸二甲酯与脂肪族二胺进行一锅无溶剂、无催化剂缩合制备共价—超分子聚酰胺网络；通过成网过程中的BTA超分子聚集调控拓扑；评估热稳定性（Td5%）、高温流动黏度、抗溶解性及搭接剪切强度。摘要未报告具体表征手段与测试标准细节。",
+    "relevance_zh": "该工作以超分子自组装基元导向共价网络拓扑，与框架材料/超分子组装主线在“组装调控网络结构—性能”思路上相关，可为共轭框架或超分子多孔材料的拓扑设计提供类比启发。但其对象为聚酰胺热熔胶，不涉及介孔、导电或电化学性能，属拓展推荐；若关注超分子基元导向成网与可加工性平衡，值得精读。",
+    "evidence_note_zh": "本解读仅基于题目与摘要，属摘要级解读；BTA聚集的直接结构证据、网络拓扑表征、黏度与粘接测试条件及溶剂耐受范围等关键细节仍需全文核查。",
+    "key_findings_zh": [
+      "BTA超分子聚集在成网过程中充当拓扑导向基元，促进高阶环形成并降低有效网络连接度。",
+      "一锅法制备的材料偏离经典热固性行为，高温下呈热塑性流动（10^3 Pa·s），同时Td5% > 420°C并在强相互作用溶剂中抗溶解。",
+      "无添加剂热熔胶在广泛基材上搭接剪切强度可达7 MPa。",
+      "材料可由大宗化学品经无溶剂、无催化剂缩合获得。"
+    ]
+  },
+  {
     "title": "Rationally Designed Highly Porous Covalent Organic Framework for Visible-Light-Induced Thiocyanation of Indoles",
     "abstract": "Abstract The advent of covalent organic frameworks (COFs) has started a new era in metal-free photocatalysis, where intrinsic porosity and ordered and extensive π-conjugated organic network together can efficiently transform solar energy into chemical energy by facilitating light absorption, charge separation, and molecular diffusion. Herein, we report the visible-light-driven 1O2-mediated C3 thiocyanation of indoles over a new highly porous COF (TTA-TFR-COF). This COF is synthesized through the solvothermal Schiff base reaction between 1,3,5-triformylresorcinol (TFR) and 4,4′,4″-(1,3,5-triazine-2,4,6-triyl)trianiline (TTA). The COF is highly porous (BET surface area 1706 m2 g−1), bearing a periodic assembly of small nanopores, and has a low band gap, essential for high photoactivity. In the presence of molecular oxygen, this metal-free COF facilitates the direct functionalization of indoles with ammonium thiocyanate and exhibits excellent photoredox activity. Various electron-donating and -withdrawing substrates have been investigated, and the reaction proceeds with strong regioselectivity at the C3 position of indoles. EPR spectroscopy and radical scavenger tests support mechanistic investigations that show that singlet oxygen, hole, and thiocyanate radical intermediates are involved in the catalytic cycle. Numerous substrate scope tests demonstrate excellent performance for this approach, producing the thiocyanated indoles in good to outstanding isolated yields. Additionally, TTA-TFR-COF demonstrates outstanding stability and recyclability, suggesting huge future scopes.",
     "authors": [
@@ -36654,394 +37032,6 @@
       "涂层接触角小于10°，具有超亲水性和自清洁能力",
       "涂层表现出良好的耐磨性和紫外稳定性",
       "疏水基团表面迁移形成的垂直浓度梯度是梯度多孔结构自发形成的关键"
-    ]
-  },
-  {
-    "title": "Programmable Carrier‐Free All‐Enzyme Beads for Modular Continuous‐Flow Biocatalysis",
-    "abstract": "ABSTRACT Carrier‐free enzyme materials offer maximal catalytic density but are typically limited to monolithic or amorphous architectures with restricted process compatibility. Here, we introduce programmable carrier‐free all‐enzyme beads as structurally defined, porous biocatalytic particles for modular continuous‐flow operation. The beads are generated via droplet‐based self‐assembly of complementary enzyme building blocks, followed by cryogenic consolidation, yielding mechanically robust and monodisperse protein particles that retain full catalytic competence after drying and rehydration. Using mechanistically distinct model systems, including cofactor‐independent decarboxylation and metal‐dependent C─C bond formation, we demonstrate stable long‐term continuous‐flow operation exceeding 80 h and compatibility with biphasic solvent systems at elevated substrate concentrations. Beyond single‐enzyme catalysis, the bead architecture accommodates binary cofactor‐regenerating assemblies, integrated ternary cascades with dual cofactor recycling, and modular combinations of distinct bead populations enabling sequential nucleotide phosphorylation. Notably, flow‐induced restructuring leads to adaptive consolidation of packed beds, enhancing effective catalytic volume without compromising mass transport. By uniting structural programmability, high catalytic density, architectural modularity, and adaptive behavior under flow, carrier‐free all‐enzyme beads bridge molecular enzyme engineering and reactor design, expanding the materials toolbox for scalable and reconfigurable continuous biocatalysis.",
-    "authors": [
-      "Jennifer Kühne",
-      "Julian S. Hertel",
-      "André Delavault",
-      "Judith Felk",
-      "Martin Peng",
-      "Lara Reuber",
-      "Felix Ott",
-      "Kim Wanner",
-      "Marc F. Münker",
-      "Adrian Neukirch",
-      "Alexei Kiselev",
-      "Kersten S. Rabe",
-      "Christof M. Niemeyer"
-    ],
-    "institutions": [],
-    "published": "2026-09-24",
-    "journal": "Advanced Materials",
-    "doi": "10.1002/adma.75120",
-    "url": "https://doi.org/10.1002/adma.75120",
-    "sources": [
-      "Crossref journal watch"
-    ],
-    "score": 37,
-    "scores": {
-      "topic": 6,
-      "method": 6,
-      "quality": 15,
-      "novelty": 6,
-      "network": 0,
-      "applied": 2,
-      "archive": 2,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Advanced Materials"
-    ],
-    "hits": {
-      "framework": [],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [
-        "assembly",
-        "self assembly",
-        "self-assembly"
-      ],
-      "electrochemical": [],
-      "materials": [
-        "materials",
-        "porous"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
-    "selection_tier": "拓展推荐",
-    "late_arrival": false,
-    "title_zh": "可编程无载体全酶珠用于模块化连续流生物催化",
-    "summary_zh": "该工作通过液滴自组装与低温固结制备可编程无载体全酶珠，实现结构明确的多孔生物催化颗粒，支持模块化连续流操作，展示超过80小时稳定运行及多种级联反应兼容性。",
-    "research_details_zh": "研究针对无载体酶材料虽具最大催化密度但通常限于整体或无定形结构、工艺兼容性受限的问题，提出可编程无载体全酶珠作为结构明确的多孔生物催化颗粒，用于模块化连续流操作。珠子通过互补酶构建块的液滴自组装，随后低温固结生成，得到机械稳健且单分散的蛋白质颗粒，干燥和再水化后保留完整催化能力。使用机制不同的模型体系，包括不依赖辅因子的脱羧和金属依赖的C─C键形成，展示超过80小时的稳定长期连续流操作，并兼容高底物浓度下的双相溶剂体系。除单酶催化外，珠结构可容纳二元辅因子再生组装、集成双辅因子回收的三元级联，以及不同珠群体的模块化组合实现顺序核苷酸磷酸化。流动诱导重构导致填充床自适应固结，增强有效催化体积而不损害传质。",
-    "methods_zh": "摘要明确报告：通过液滴自组装互补酶构建块，随后低温固结制备无载体全酶珠；使用不依赖辅因子的脱羧和金属依赖的C─C键形成模型体系测试连续流操作；评估干燥和再水化后催化能力；测试双相溶剂体系兼容性；构建二元辅因子再生、三元级联及模块化珠组合。摘要未报告具体酶种类、液滴生成方法及表征手段。",
-    "relevance_zh": "该工作属于自组装技术与多孔材料交叉领域，虽非框架材料，但其液滴自组装、多孔颗粒构建及连续流模块化设计对框架材料组装和电化学合成有方法学借鉴意义。其自适应固结和模块化级联概念对材料-反应器集成有启发，值得全文精读以了解组装细节。",
-    "evidence_note_zh": "本解读仅依据摘要，摘要未报告具体酶种类、液滴自组装条件、低温固结参数、孔隙率表征及连续流反应器细节，需全文核查。",
-    "key_findings_zh": [
-      "无载体全酶珠通过液滴自组装和低温固结制备，干燥和再水化后保留完整催化能力，机械稳健且单分散。",
-      "在机制不同的模型体系中实现超过80小时的稳定连续流操作，并兼容高底物浓度下的双相溶剂体系。",
-      "珠结构可容纳二元辅因子再生组装、集成双辅因子回收的三元级联及模块化珠群体组合实现顺序核苷酸磷酸化。",
-      "流动诱导重构导致填充床自适应固结，增强有效催化体积而不损害传质。"
-    ]
-  },
-  {
-    "title": "Switchable Altermagnetism in a Layered van der Waals Metal–Organic Framework Driven by Spin-Crossover",
-    "abstract": "Abstract Dynamical control of altermagnetism is a key requirement for translating its unique spin-dependent functionalities into practical spintronic devices, yet effective switching mechanisms remain largely unexplored. Here, we open an unprecedented, versatile, and programmable route based on spin-crossover to switch altermagnetism on demand in molecular materials. Using density functional theory calculations, we demonstrate an altermagnetic ground state in the layered van der Waals metal–organic frameworks MnX2(tdz)2 (X = Cl, Br; tdz = thiadiazole), stabilized by anisotropic interlayer exchange interactions, which gives rise to a characteristic d-wave momentum-space spin splitting and an associated spin-splitter transport response. Our findings reveal that under hydrostatic pressure, a high-spin-to-low-spin transition reconfigures the Mn d-orbital occupation, thus modifying the magnetic exchange network and stabilizing a different antiferromagnetic ground state whose symmetry suppresses the nonrelativistic spin splitting. Crucially, spin-crossover switches altermagnetism not by directly altering the electronic structure but by changing the symmetry of the magnetic ground state. These results establish molecular spin-crossover altermagnets as a platform for externally reconfigurable spintronic devices.",
-    "authors": [
-      "Diego López-Alcalá",
-      "Alberto M. Ruiz",
-      "Andrei Shumilin",
-      "José J. Baldoví"
-    ],
-    "institutions": [],
-    "published": "2026-09-24",
-    "journal": "Journal of the American\nChemical Society",
-    "doi": "10.1021/jacs.6c15502",
-    "url": "https://doi.org/10.1021/jacs.6c15502",
-    "sources": [
-      "Crossref"
-    ],
-    "score": 32,
-    "scores": {
-      "topic": 12,
-      "method": 0,
-      "quality": 15,
-      "novelty": 4,
-      "network": 0,
-      "applied": 0,
-      "archive": 1,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Journal of the American Chemical Society"
-    ],
-    "hits": {
-      "framework": [
-        "metal organic framework",
-        "metal-organic framework",
-        "metal-organic frameworks"
-      ],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [],
-      "electrochemical": [],
-      "materials": [
-        "materials"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。",
-    "selection_tier": "高质量框架推荐",
-    "late_arrival": false,
-    "title_zh": "自旋交叉驱动的层状范德华金属有机框架中可切换交错磁体",
-    "summary_zh": "该工作通过密度泛函理论预测层状范德华MOF MnX2(tdz)2具有交错磁基态，并揭示静水压诱导的高自旋到低自旋转变可通过改变磁基态对称性来关闭非相对论自旋劈裂，从而按需切换交错磁性。",
-    "research_details_zh": "研究问题是如何在分子材料中实现交错磁性的动态调控，以推动自旋电子学器件应用。材料体系为层状范德华金属有机框架MnX2(tdz)2（X=Cl、Br；tdz=噻二唑）。设计策略是利用自旋交叉效应改变Mn的d轨道占据，从而重构磁交换网络。研究过程采用密度泛函理论计算，首先证明该MOF存在由各向异性层间交换作用稳定的交错磁基态，表现为特征d波动量空间自旋劈裂及自旋分裂器输运响应；随后施加静水压，发现高自旋到低自旋转变会稳定另一种反铁磁基态，其对称性抑制非相对论自旋劈裂。意义在于确立了分子自旋交叉交错磁体作为外部可重构自旋电子学器件的平台，并指出切换机制源于磁基态对称性变化而非直接改变电子结构。",
-    "methods_zh": "摘要明确使用密度泛函理论计算来研究MnX2(tdz)2（X=Cl、Br）的磁基态和电子结构。通过计算识别出交错磁基态、d波动量空间自旋劈裂以及自旋分裂器输运响应。进一步在静水压条件下模拟高自旋到低自旋转变，分析Mn d轨道占据、磁交换网络和磁基态对称性的变化。摘要未报告具体的泛函、赝势、压力数值、交换耦合常数或输运计算参数。",
-    "relevance_zh": "该工作属于框架材料与自旋电子学交叉方向，对介孔导电MOF和共轭框架材料主线有间接启发：它展示了MOF作为可调控磁性平台的潜力，但未涉及介孔、导电性或电化学合成。其价值在于提供自旋交叉调控磁基态对称性的设计思路，局限是纯理论预测且摘要未报告实验验证。若关注框架材料的功能化磁性调控，值得全文精读以核查计算细节和潜在实验方案。",
-    "evidence_note_zh": "本文为摘要级解读，所有结论均来自摘要明确报告的内容。摘要未报告具体泛函、压力数值、交换耦合常数、输运计算参数、实验合成与表征细节，以及是否存在实验验证。全文需核查计算方法的可靠性、压力范围、自旋交叉转变的定量描述、d波自旋劈裂的具体动量空间分布，以及该机制在其它MOF中的普适性。",
-    "key_findings_zh": [
-      "MnX2(tdz)2（X=Cl、Br）具有由各向异性层间交换作用稳定的交错磁基态，并表现出特征d波动量空间自旋劈裂和自旋分裂器输运响应。",
-      "静水压诱导高自旋到低自旋转变，重构Mn的d轨道占据并改变磁交换网络，稳定另一种反铁磁基态。",
-      "该反铁磁基态的对称性抑制了非相对论自旋劈裂，从而实现交错磁性的关闭。",
-      "自旋交叉切换交错磁性的机制不是直接改变电子结构，而是改变磁基态的对称性。"
-    ]
-  },
-  {
-    "title": "Low-Voltage Electrophoretic Deposition in Water with Metal–Organic Framework Nanoparticles",
-    "abstract": "Abstract Electrophoretic deposition (EPD) constitutes a major industrial method for solution-processed fabrication of thin films and coatings. Conventional protocols require high applied voltages (50–1000 V) that induce parasitic electrochemical reactions, limit substrate compatibility, and create safety hazards. Here, we demonstrate that intrinsic surface charge density of size-controlled metal–organic framework (MOF) nanoparticles, together with particle size and solvent properties, governs electrophoretic mobility and enables high-quality EPD in aqueous media at 1 V, well below the threshold for water electrolysis. Compact, uniform films of MOF nanoparticles with thicknesses &amp;gt;10 μm deposit in 30 min, due to higher ζ-potentials and electrophoretic mobilities that improve with smaller particle sizes, whereas nonporous colloids require hours. Deposition occurs on a wide range of conductive substrates, enabling real-time monitoring of film thickness with quartz crystal microbalance devices and, as a result, the formation of redox-intercalation thin films with programmable capacitance and ion-insertion kinetics. These results provide an energy-efficient, safer, and rapid method for uniform thin-film assembly with thicknesses controlled to nanometer resolution.",
-    "authors": [
-      "Faiqa Khaliq",
-      "Raj Shekhar",
-      "Clare Smith",
-      "Carl K. Brozek"
-    ],
-    "institutions": [],
-    "published": "2026-09-23",
-    "journal": "Journal of the American\nChemical Society",
-    "doi": "10.1021/jacs.6c13197",
-    "url": "https://doi.org/10.1021/jacs.6c13197",
-    "sources": [
-      "Crossref",
-      "Crossref journal watch"
-    ],
-    "arxiv_id": null,
-    "openalex_id": null,
-    "score": 59,
-    "scores": {
-      "topic": 29,
-      "method": 2,
-      "quality": 15,
-      "novelty": 8,
-      "network": 0,
-      "applied": 2,
-      "archive": 3,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Journal of the American Chemical Society"
-    ],
-    "hits": {
-      "framework": [
-        "metal organic framework",
-        "metal-organic framework",
-        "mof"
-      ],
-      "conductive": [
-        "conductive"
-      ],
-      "mesoporous": [],
-      "assembly": [
-        "assembly"
-      ],
-      "electrochemical": [],
-      "materials": [
-        "crystal",
-        "thin film"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中导电/共轭框架、组装与结晶，建议优先检查其合成路径与孔结构证据。",
-    "selection_tier": "核心推荐",
-    "late_arrival": false,
-    "title_zh": "水相中金属有机框架纳米粒子的低电压电泳沉积",
-    "summary_zh": "该研究利用尺寸可控MOF纳米粒子的本征表面电荷密度，在1 V水相中实现高质量电泳沉积，远低于水电解阈值。30分钟内可沉积厚度超过10微米、致密均匀的MOF薄膜，并可通过石英晶体微天平实时监控膜厚，进而构建电容和离子嵌入动力学可编程的氧化还原插层薄膜。",
-    "research_details_zh": "研究针对传统电泳沉积需50至1000 V高电压、易引发电化学副反应、限制基底兼容性并带来安全隐患的问题，提出利用尺寸可控MOF纳米粒子的本征表面电荷密度，结合粒径和溶剂性质调控电泳迁移率，从而在水相中实现1 V低电压电泳沉积。摘要指出，较小粒径带来更高ζ电位和电泳迁移率，使MOF纳米粒子在30分钟内形成厚度大于10微米、致密均匀的薄膜，而非多孔胶体则需数小时。沉积可在多种导电基底上进行，并借助石英晶体微天平实时监测膜厚，形成具有可编程电容和离子嵌入动力学的氧化还原插层薄膜。该工作为均匀薄膜组装提供了节能、安全和快速的方法，厚度可控制在纳米分辨率。",
-    "methods_zh": "摘要明确涉及水相电泳沉积，施加电压为1 V；使用尺寸可控的MOF纳米粒子，并考察粒径、本征表面电荷密度和溶剂性质对电泳迁移率的影响；通过ζ电位和电泳迁移率分析沉积行为；在多种导电基底上进行沉积；采用石英晶体微天平实时监测薄膜厚度；形成氧化还原插层薄膜并评估其电容和离子嵌入动力学。其他合成与表征细节摘要未报告。",
-    "relevance_zh": "该工作直接关联框架材料组装与电化学合成主线，展示MOF纳米粒子在低电压水相电泳沉积中的组装策略，并强调膜厚实时监控与电化学功能调控，对介孔导电MOF及框架材料薄膜器件化具有参考价值。局限在于摘要未报告MOF具体组成、孔结构、导电性及电化学性能数值，是否值得全文精读取决于对低电压沉积和MOF薄膜电化学应用的关注程度。",
-    "evidence_note_zh": "本解读仅依据题目和摘要，属于摘要级解读。MOF具体组成、粒径分布、ζ电位数值、溶剂条件、基底种类、薄膜孔隙率、导电性、电容和离子嵌入动力学定量数据等关键细节仍需全文核查。",
-    "key_findings_zh": [
-      "在1 V水相中实现MOF纳米粒子电泳沉积，低于水电解阈值。",
-      "30分钟内可沉积厚度大于10微米、致密均匀的MOF薄膜。",
-      "较小粒径具有更高ζ电位和电泳迁移率，而非多孔胶体沉积需数小时。",
-      "可在多种导电基底上沉积，并通过石英晶体微天平实时监测膜厚，形成电容和离子嵌入动力学可编程的氧化还原插层薄膜。"
-    ]
-  },
-  {
-    "title": "Biomimetic Confined Crystallization of Large‐Sized Single‐Crystalline Multicomponent Mesoporous Metal Oxides",
-    "abstract": "ABSTRACT The performance of mesoporous metal oxides (MMOs) depends strongly on the composition, crystallinity, and size. However, soft‐templating synthesis of multicomponent systems is typically constrained by poor structural control arising from phase separation, uncontrolled nucleation, and structural collapse. Inspired by biomineralization, this study proposes a biomimetic confined crystallization strategy based on constructing a 3D continuous poly(acrylic acid) matrix. This matrix forms a flexible organic–inorganic network that stabilizes intermediate species, regulates crystallization kinetics, suppresses burst nucleation, and promotes integrated crystal growth, thereby playing a role analogous to the organic framework in natural biomineralization. In addition, the template directs mesostructure formation through its space‐occupying effect and decomposition‐induced gas evolution. As a result, large‐sized single‐crystalline multicomponent MMOs were successfully synthesized. More importantly, this strategy enables precise and tunable control of crystallinity and particle size and can be readily extended to more than ten multicomponent systems. As a representative example, La 2 FeCuO 6 exhibits a Faradaic efficiency of 98.2% for electrocatalytic nitrate reduction, benefiting from the synergistic effects of optimized electronic structure, mesoporosity, and single crystallinity. Overall, this work establishes a biomimetic route to overcome the intrinsic limitations of conventional soft‐templating approaches, particularly phase separation, polycrystallization, and the difficulty of achieving large‐sized crystal growth under high‐temperature calcination.",
-    "authors": [
-      "Luoqi Wang",
-      "Zongkun Chen",
-      "Miao Yu",
-      "Yanlong Shao",
-      "Yuenan Zheng",
-      "Jiaqi Yang",
-      "Zihan Wu",
-      "Ye Wang",
-      "Helmut Cölfen",
-      "Zhen‐An Qiao"
-    ],
-    "institutions": [
-      "Jilin University",
-      "University of Konstanz",
-      "Jilin University",
-      "Jilin University",
-      "Dalian University",
-      "Jilin University",
-      "Jilin University",
-      "Jilin University",
-      "University of Konstanz",
-      "Jilin University"
-    ],
-    "published": "2026-09-23",
-    "journal": "Angewandte Chemie International Edition",
-    "doi": "10.1002/anie.1975103",
-    "openalex_id": "https://openalex.org/W7214092773",
-    "url": "https://doi.org/10.1002/anie.1975103",
-    "sources": [
-      "Crossref",
-      "OpenAlex"
-    ],
-    "arxiv_id": null,
-    "score": 54,
-    "scores": {
-      "topic": 12,
-      "method": 12,
-      "quality": 15,
-      "novelty": 8,
-      "network": 0,
-      "applied": 4,
-      "archive": 3,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Angewandte Chemie International Edition"
-    ],
-    "hits": {
-      "framework": [],
-      "conductive": [],
-      "mesoporous": [
-        "mesoporous"
-      ],
-      "assembly": [
-        "confined crystallization",
-        "crystal growth",
-        "nucleation",
-        "templating"
-      ],
-      "electrochemical": [],
-      "materials": [
-        "crystal",
-        "crystalline",
-        "mesoporous"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中介孔化、组装与结晶，建议优先检查其合成路径与孔结构证据。",
-    "selection_tier": "拓展推荐",
-    "late_arrival": true,
-    "title_zh": "仿生限域结晶制备大尺寸单晶多组分介孔金属氧化物",
-    "summary_zh": "该工作受生物矿化启发，构建三维连续聚丙烯酸基质，通过仿生限域结晶策略抑制相分离与爆发成核，成功合成大尺寸单晶多组分介孔金属氧化物，并可拓展至十余种体系，代表性材料La2FeCuO6在电催化硝酸盐还原中法拉第效率达98.2%。",
-    "research_details_zh": "介孔金属氧化物的性能强烈依赖组成、结晶度和尺寸，但多组分体系的软模板合成通常受相分离、不可控成核和结构坍塌制约，导致结构控制困难。本研究受生物矿化启发，提出基于三维连续聚丙烯酸基质的仿生限域结晶策略。该基质形成柔性有机-无机网络，稳定中间物种、调控结晶动力学、抑制爆发成核并促进整体晶体生长，其作用类似天然生物矿化中的有机框架。同时，模板通过占位效应和分解产气引导介观结构形成。由此成功合成大尺寸单晶多组分介孔金属氧化物，并实现对结晶度和颗粒尺寸的精确可调控制，且可拓展至十余种多组分体系。代表性材料La2FeCuO6因优化电子结构、介孔性和单晶性的协同效应，在电催化硝酸盐还原中法拉第效率达98.2%。该工作建立了仿生路线，克服传统软模板法在高温煅烧下相分离、多晶化和难以实现大尺寸晶体生长等固有局限。",
-    "methods_zh": "摘要明确出现的方法包括：基于三维连续聚丙烯酸基质构建柔性有机-无机网络的仿生限域结晶合成策略；利用模板占位效应和分解产气引导介观结构形成；对产物结晶度和颗粒尺寸进行调控；将策略拓展至十余种多组分体系；以La2FeCuO6为代表性材料进行电催化硝酸盐还原性能测试，报告法拉第效率为98.2%。摘要未报告具体前驱体、煅烧温度、表征手段及电化学测试条件等细节。",
-    "relevance_zh": "该工作与介孔材料、自组装及框架材料组装主线高度相关，其仿生限域结晶策略为多组分介孔金属氧化物的结构控制提供了新思路，尤其对克服软模板法相分离和多晶化问题有实际参考价值。代表性材料的电催化硝酸盐还原性能提示介孔单晶在电催化中的潜力。但摘要未报告具体合成参数、表征证据和电化学测试细节，建议结合全文评估其普适性和机制证据。",
-    "evidence_note_zh": "本解读仅依据题目和摘要，属于摘要级解读。摘要未报告具体前驱体、聚丙烯酸基质分子量、煅烧温度与时间、表征手段、电化学测试条件、法拉第效率的测试电位及稳定性数据等关键细节，仍需全文核查。",
-    "key_findings_zh": [
-      "三维连续聚丙烯酸基质可稳定中间物种、调控结晶动力学、抑制爆发成核并促进整体晶体生长，实现仿生限域结晶。",
-      "成功合成大尺寸单晶多组分介孔金属氧化物，并实现对结晶度和颗粒尺寸的精确可调控制，可拓展至十余种多组分体系。",
-      "代表性材料La2FeCuO6在电催化硝酸盐还原中法拉第效率达98.2%，归因于优化电子结构、介孔性和单晶性的协同效应。",
-      "该策略克服传统软模板法在高温煅烧下的相分离、多晶化和大尺寸晶体生长困难等固有局限。"
-    ]
-  },
-  {
-    "title": "Supramolecular‐Reinforced Multifunctional Integrated Adaptive Coatings for Marine Protection",
-    "abstract": "ABSTRACT Marine protective coatings often fail prematurely under the coupled effects of mechanical damage, UV irradiation, microbial fouling, and corrosion, because conventional barrier‑type systems lack adaptive interfacial regulation and integrated protective functions. Herein, a GO‑HHU‑CuPN‑EP coating is fabricated via a room‑temperature aqueous supramolecular self‑assembly strategy. In this coating, cerium‐based MOF nanocrystals (HHU) are grown in situ on GO nanosheets, followed by the surface assembly of a copper–tannic acid metal‐phenolic network (CuPN). The resulting hierarchical structure suppresses GO restacking and forms a tortuous diffusion barrier, while the CuPN acts as an interfacial regulator that improves filler‐matrix compatibility and environmental adaptability. The regulated interface enables efficient stress transfer, controlled inhibitor release, and photothermal defect confinement, while also improving weather resistance and antibacterial activity. As a result, the coating achieves a tensile strength of 27.4 MPa, an adhesion force of 7.4 MPa, an antibacterial rate of 96.2%, and an impedance modulus above 10 9.5 Ω·cm 2 after 100 d of immersion. These results establish supramolecular interfacial regulation as a coordinated strategy for integrating structural reinforcement and adaptive protection in durable marine coatings.",
-    "authors": [
-      "Hao Li",
-      "Hao-Jie Yan",
-      "Shi‐Qi Yan",
-      "You-Lin Zhang",
-      "Hui-Song Hu",
-      "Qin-hao Zhang",
-      "Pan Liu",
-      "Lian-Kui Wu",
-      "Hongfang Liu",
-      "Fahe Cao"
-    ],
-    "institutions": [
-      "Sun Yat-sen University",
-      "Sun Yat-sen University",
-      "Sun Yat-sen University",
-      "Sun Yat-sen University",
-      "Sun Yat-sen University",
-      "Ningbo University",
-      "Tohoku University",
-      "Sun Yat-sen University",
-      "Sun Yat-sen University",
-      "Sun Yat-sen University"
-    ],
-    "published": "2026-09-23",
-    "journal": "Advanced Functional Materials",
-    "doi": "10.1002/adfm.78648",
-    "openalex_id": "https://openalex.org/W7214088567",
-    "url": "https://doi.org/10.1002/adfm.78648",
-    "sources": [
-      "OpenAlex"
-    ],
-    "score": 42,
-    "scores": {
-      "topic": 18,
-      "method": 6,
-      "quality": 8,
-      "novelty": 6,
-      "network": 0,
-      "applied": 2,
-      "archive": 2,
-      "penalty": 0
-    },
-    "quality_tier": "strong",
-    "quality_hits": [
-      "Advanced Functional Materials"
-    ],
-    "hits": {
-      "framework": [
-        "mof"
-      ],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [
-        "assembly",
-        "self assembly",
-        "self-assembly"
-      ],
-      "electrochemical": [],
-      "materials": [
-        "supramolecular"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
-    "selection_tier": "核心推荐",
-    "late_arrival": true,
-    "title_zh": "超分子增强的多功能集成自适应涂层用于海洋防护",
-    "summary_zh": "该工作通过室温水相超分子自组装策略制备GO-HHU-CuPN-EP涂层，其中铈基MOF纳米晶在GO纳米片上原位生长，随后表面组装铜-单宁酸金属酚网络。该分级结构抑制GO重堆叠并形成曲折扩散屏障，CuPN作为界面调节剂改善填料-基体相容性和环境适应性，实现结构增强与自适应防护集成。",
-    "research_details_zh": "研究针对海洋防护涂层在机械损伤、紫外照射、微生物污损和腐蚀耦合作用下易过早失效的问题，因为传统屏障型体系缺乏自适应界面调控和集成防护功能。作者通过室温水相超分子自组装策略制备GO-HHU-CuPN-EP涂层。在该涂层中，铈基MOF纳米晶（HHU）在GO纳米片上原位生长，随后表面组装铜-单宁酸金属酚网络（CuPN）。所得分级结构抑制GO重堆叠并形成曲折扩散屏障，CuPN作为界面调节剂改善填料-基体相容性和环境适应性。调控后的界面实现有效应力传递、可控抑制剂释放和光热缺陷封闭，同时提高耐候性和抗菌活性。结果，涂层达到27.4 MPa拉伸强度、7.4 MPa附着力、96.2%抗菌率，以及浸泡100天后阻抗模量高于10^9.5 Ω·cm2。这些结果确立了超分子界面调控作为集成结构增强和自适应防护的协同策略。",
-    "methods_zh": "摘要明确出现的方法包括：室温水相超分子自组装策略制备GO-HHU-CuPN-EP涂层；铈基MOF纳米晶（HHU）在GO纳米片上原位生长；随后表面组装铜-单宁酸金属酚网络（CuPN）；对涂层进行拉伸强度、附着力、抗菌率测试；以及浸泡100天后的阻抗模量测试。摘要未报告具体表征手段、合成配比和完整电化学测试条件。",
-    "relevance_zh": "该文与框架材料组装和自组装技术主线相关，涉及铈基MOF纳米晶在GO上的原位生长及超分子金属酚网络表面组装，属于MOF基复合涂层的界面组装与功能集成。其价值在于展示MOF纳米晶与二维材料、金属酚网络和环氧基体结合，实现海洋防护中的结构增强与自适应防护。但该文不涉及介孔导电MOF、共轭框架或电化学合成，与核心方向关联有限，可作为框架材料组装和多功能涂层拓展参考。",
-    "evidence_note_zh": "本解读仅依据提供的题目和摘要，属于摘要级解读。摘要未报告MOF晶体结构、GO与MOF比例、CuPN组装细节、涂层制备参数、抗菌测试菌种、腐蚀测试条件及机制验证数据，这些关键细节仍需全文核查。",
-    "key_findings_zh": [
-      "涂层拉伸强度为27.4 MPa，附着力为7.4 MPa，抗菌率为96.2%。",
-      "浸泡100天后阻抗模量高于10^9.5 Ω·cm2。",
-      "分级结构抑制GO重堆叠并形成曲折扩散屏障，CuPN作为界面调节剂改善填料-基体相容性和环境适应性。",
-      "调控界面实现有效应力传递、可控抑制剂释放和光热缺陷封闭，同时提高耐候性和抗菌活性。"
     ]
   }
 ]
