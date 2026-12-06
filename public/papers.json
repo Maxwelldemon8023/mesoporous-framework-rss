@@ -1,5 +1,149 @@
 [
   {
+    "title": "Centimeter-scale, flexible, conductive metal-organic framework thin films for wireless gas-sensing system",
+    "abstract": "Abstract Recent advances in conductive two-dimensional conjugated metal-organic frameworks have attracted increasing attention toward the development of flexible films for wearable sensing applications. However, scalable and effective fabrication strategies for flexible two-dimensional metal-organic framework thin films remain largely unexplored. This work introduces an organic-solvent-free synthesis of centimeter-scale (2-inch) bimetallic two-dimensional metal-organic framework flexible thin films exhibiting high electrical conductivity (5.2 × 10 −6 S·cm −1 ) and robust mechanical flexibility, with negligible baseline drift under repeated bending at 120°. Leveraging these properties, we developed a wearable gas-sensing patch based on metal-organic framework flexible thin films that demonstrates excellent gas-sensing performance with less than 5% attenuation after cyclic bending at 120°, representing the highest performance among all reported conductive two-dimensional metal-organic framework films. Extensive characterizations reveal that tuning metallic coordination sites allows precise control over electronic properties and sensing performances. Furthermore, we fabricated the first epidermal-conformal, soft, wireless gas-sensing system by integrating wearable gas sensor patch with near-field communication flexible circuit, enabling continuous detection of trace-level NH 3 (140 ppb) with high sensitivity (S ammonia = 86.2%), and excellent selectivity (S ammonia /S interfering gas = 45). This work demonstrates the significant practical potential of flexible two-dimensional metal-organic framework films for next-generation gas-sensing systems.",
+    "authors": [
+      "Yueru Jiang",
+      "Wenjiang Han",
+      "Seong-Young Yoon",
+      "Tianshuang Wang",
+      "Xueying Kou",
+      "Liupeng Zhao",
+      "Seong-Yong Jeong",
+      "Peng Sun",
+      "Geyu Lu"
+    ],
+    "institutions": [],
+    "published": "2026-12-06",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80104-8",
+    "url": "https://doi.org/10.1038/s41467-026-80104-8",
+    "sources": [
+      "Crossref",
+      "Crossref journal watch"
+    ],
+    "arxiv_id": null,
+    "openalex_id": null,
+    "score": 34,
+    "scores": {
+      "topic": 18,
+      "method": 0,
+      "quality": 8,
+      "novelty": 6,
+      "network": 0,
+      "applied": 0,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "strong",
+    "quality_hits": [
+      "Nature Communications"
+    ],
+    "hits": {
+      "framework": [
+        "metal organic framework",
+        "metal-organic framework",
+        "metal-organic frameworks"
+      ],
+      "conductive": [
+        "conductive",
+        "conjugated"
+      ],
+      "mesoporous": [],
+      "assembly": [],
+      "electrochemical": [],
+      "materials": [
+        "coordination"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。",
+    "selection_tier": "核心推荐",
+    "late_arrival": false,
+    "title_zh": "厘米级柔性导电金属有机框架薄膜用于无线气体传感系统",
+    "summary_zh": "该工作报道无有机溶剂合成厘米级双金属二维导电MOF柔性薄膜，电导率达5.2×10⁻⁶ S·cm⁻¹，120°反复弯折基线漂移可忽略；集成近场通信柔性电路构建表皮共形无线气体传感系统，实现140 ppb NH₃高灵敏高选择性连续检测。",
+    "research_details_zh": "研究针对柔性二维导电MOF薄膜可规模化制备策略匮乏的问题，提出无有机溶剂合成路线，制备出2英寸级双金属二维导电MOF柔性薄膜。材料体系为双金属二维共轭导电MOF，设计策略强调通过调控金属配位位点精确调节电子性质与传感性能。研究过程包括薄膜的规模化制备、电导率与机械柔性表征、反复弯折下基线稳定性评估，以及将其制成可穿戴气体传感贴片并测试弯折循环后的传感衰减。进一步将传感贴片与近场通信柔性电路集成，构建首个表皮共形、柔软的无线气体传感系统，用于痕量NH₃的连续检测。该工作的意义在于展示了柔性二维MOF薄膜在下一代可穿戴气体传感系统中的实际应用潜力，并给出了目前报道的导电二维MOF薄膜中的最高性能。",
+    "methods_zh": "摘要明确报告采用无有机溶剂合成路线制备双金属二维导电MOF柔性薄膜；通过电导率测试评估导电性，通过120°反复弯折测试评估机械柔性与基线漂移及传感衰减；将薄膜制成可穿戴气体传感贴片并进行气体传感性能测试（灵敏度、选择性、痕量NH₃检测）；与近场通信柔性电路集成构建无线传感系统。摘要未报告具体表征手段、合成温度与时间等细节。",
+    "relevance_zh": "直接契合介孔导电MOF与框架材料电化学/器件应用主线：提供无溶剂规模化制备柔性导电二维MOF薄膜的路线，并给出电导率、弯折稳定性与无线气体传感的定量指标，对柔性框架电子器件与可穿戴传感有实际参考价值。局限在于摘要未涉及介孔结构或电化学合成，建议全文精读以核查合成条件、表征证据与传感机制。",
+    "evidence_note_zh": "本条目为摘要级解读，仅依据题目与摘要；合成具体条件、表征手段与图谱、传感机制、长期稳定性及器件工艺等关键细节仍需全文核查。",
+    "key_findings_zh": [
+      "制备出厘米级（2英寸）双金属二维导电MOF柔性薄膜，电导率为5.2×10⁻⁶ S·cm⁻¹，120°反复弯折下基线漂移可忽略。",
+      "基于该薄膜的可穿戴气体传感贴片在120°循环弯折后传感性能衰减小于5%，为已报道导电二维MOF薄膜中的最高性能。",
+      "调控金属配位位点可精确控制电子性质与传感性能。",
+      "集成近场通信柔性电路构建表皮共形无线传感系统，实现140 ppb NH₃检测，灵敏度S(NH₃)=86.2%，选择性比S(NH₃)/S(干扰气)=45。"
+    ]
+  },
+  {
+    "title": "Hydration-Regulated Dimensional Modulation of Artificial Water Channels Enables Funnel-Like Geometry and Gated Transport",
+    "abstract": "Abstract Precise channel dimensions underpin the transport selectivity of artificial water channels, yet these dimensions are typically fixed by molecular architecture and remain difficult to modulate after assembly. Here, a dendritic amphiphile (DA) was designed with flexible tetra(ethylene oxide) (TEO) segments that accommodate extensive hydration, allowing hydration changes to drive large and continuous modulation of the columnar diameter. Control over the hydration level through external osmotic pressure enabled continuous, angstrom-level modulation of the columnar diameter from approximately 89 to 59 Å without disrupting the columnar structure, with the diameter varying approximately linearly with osmotic pressure. When a spatial hydration gradient was imposed along directionally aligned channel arrays, local differences in hydration generated a continuous axial variation in columnar diameter, generating a funnel-like dynamic axially modulated channel (dAMC). This hydration-dependent control over the columnar diameter directly translated into regulation of transport, with progressive channel contraction suppressing NaCl transport and, under a strong hydration gradient, substantially restricting methyl orange transport while maintaining water transport. Together, these results establish hydration as a programmable parameter for coupling angstrom-scale control of channel dimensions with adaptive transport, providing a strategy for constructing supramolecular channels with hydration-programmable transport functions.",
+    "authors": [
+      "Mao-Yan Wang",
+      "Ting-Chien Lien",
+      "Guan-You Lin",
+      "Mayumi Egashira",
+      "U-Ser Jeng",
+      "Jhih-Min Lin",
+      "Wei-Tsung Chuang",
+      "Chien-Lung Wang"
+    ],
+    "institutions": [],
+    "published": "2026-12-05",
+    "journal": "Journal of the American Chemical Society",
+    "doi": "10.1021/jacs.6c19502",
+    "url": "https://doi.org/10.1021/jacs.6c19502",
+    "sources": [
+      "Crossref journal watch"
+    ],
+    "score": 33,
+    "scores": {
+      "topic": 6,
+      "method": 2,
+      "quality": 15,
+      "novelty": 6,
+      "network": 0,
+      "applied": 2,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "premium",
+    "quality_hits": [
+      "Journal of the American Chemical Society"
+    ],
+    "hits": {
+      "framework": [],
+      "conductive": [],
+      "mesoporous": [],
+      "assembly": [
+        "assembly"
+      ],
+      "electrochemical": [],
+      "materials": [
+        "oxide",
+        "supramolecular"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
+    "selection_tier": "拓展推荐",
+    "late_arrival": true,
+    "title_zh": "水合调控人工水通道的维度调制实现漏斗状几何与门控传输",
+    "summary_zh": "该研究设计含柔性四乙二醇链段的树枝状两亲分子，利用水合变化在外渗透压调控下使柱状直径在约89至59 Å间连续埃级调制且不破坏柱状结构，并沿取向排列通道施加水合梯度形成漏斗状动态轴向调制通道，实现水合可编程的传输门控。",
+    "research_details_zh": "研究针对人工水通道尺寸通常由分子结构固定、组装后难以调制的问题，设计含柔性四乙二醇（TEO）链段的树枝状两亲分子（DA），其可容纳大量水合，使水合变化驱动柱状直径的大幅连续调制。通过外部渗透压控制水合水平，在不破坏柱状结构的前提下实现柱状直径从约89至59 Å的连续埃级调制，且直径随渗透压近似线性变化。沿定向排列的通道阵列施加空间水合梯度时，局部水合差异产生柱状直径的连续轴向变化，形成漏斗状动态轴向调制通道（dAMC）。该水合依赖的柱状直径控制直接转化为传输调控：通道逐步收缩抑制NaCl传输，在强水合梯度下显著限制甲基橙传输而保持水传输。研究意义在于确立水合作为可编程参数，将埃级通道尺寸控制与自适应传输耦合，为构建水合可编程传输功能的超分子通道提供策略。",
+    "methods_zh": "摘要明确报告：设计含柔性四乙二醇链段的树枝状两亲分子；通过外部渗透压控制水合水平；对定向排列的通道阵列施加空间水合梯度；测定柱状直径随渗透压的变化；开展NaCl、甲基橙与水传输测试以评估门控传输行为。具体表征手段与组装方法细节摘要未报告。",
+    "relevance_zh": "属于自组装与超分子通道方向，与框架材料组装主线间接相关：提供水合作为可编程参数调控组装通道尺寸并耦合传输功能的思路，对理解自组装结构的动态调控与门控传输有启发。材料体系非MOF/COF/HOF，且摘要未涉及电化学合成；若关注自组装通道的动态结构调控可精读，否则可作为拓展参考。",
+    "evidence_note_zh": "本条目为摘要级解读，仅依据题目与摘要；分子结构细节、组装与表征方法、直径测定手段、传输测试条件及机制证据仍需全文核查。",
+    "key_findings_zh": [
+      "通过外部渗透压控制水合水平，柱状直径在约89至59 Å范围内连续埃级调制，且不破坏柱状结构，直径随渗透压近似线性变化。",
+      "沿定向排列通道阵列施加空间水合梯度可产生连续轴向直径变化，形成漏斗状动态轴向调制通道（dAMC）。",
+      "通道逐步收缩抑制NaCl传输；强水合梯度下显著限制甲基橙传输而保持水传输。",
+      "确立水合作为将埃级通道尺寸控制与自适应传输耦合的可编程参数。"
+    ]
+  },
+  {
     "title": "sp3-Rich Ultramicroporous Zirconium Metal–Organic Framework Enables Humidity-Robust Molecular Sieving of Propylene/Propane",
     "abstract": "Abstract Adsorptive separation of propylene/propane is industrially important yet remains challenging, particularly under highly humid conditions. Here, we report NNM-73, a multicomponent ultramicroporous zirconium-based metal–organic framework (Zr-MOF) constructed from two compact sp3-rich dicarboxylate linkers, (+)-camphoric acid (d-cam) and bicyclo[1.1.1]pentane-1,3-dicarboxylate (bcp). NNM-73 adopts an hcp topology that is rare among Zr-MOFs. The short and sterically demanding sp3-rich linkers create a highly confined pore environment that accommodates C3H6 while essentially excluding C3H8, giving a C3H6/C3H8 uptake ratio of 50.2. To the best of our knowledge, NNM-73 represents the first Zr-MOF to achieve adsorptive molecular sieving of C3H6/C3H8. Dynamic breakthrough experiments afford polymer-grade C3H6 (≥99.96%) with a productivity of 1.07 mmol g–1 and a separation factor of 65.8. Importantly, the separation performance is retained at ∼100% relative humidity over at least five consecutive cycles. Single-crystal X-ray diffraction further reveals the adsorption configuration of C3H6 within the ultramicropores. These results establish sp3-rich linker engineering as a strategy for simultaneously controlling pore confinement and hydrophobicity in Zr-MOFs for humidity-robust gas separation.",
     "authors": [
@@ -71,6 +215,94 @@
       "动态穿透实验获得聚合物级C3H6（≥99.96%），产率为1.07 mmol g–1，分离因子为65.8。",
       "在约100%相对湿度下至少连续五个循环仍保持分离性能。",
       "单晶X射线衍射揭示了C3H6在超微孔中的吸附构型。"
+    ]
+  },
+  {
+    "title": "Kinetically Retarded Peptide Assembly Enables Autonomous Self‐Evolving Supramolecular System for Material‐Driven Intervertebral Disc Therapy",
+    "abstract": "ABSTRACT Self‑evolution, an innate biological property that mediates time‑dependent structural and functional maturation, is hard to replicate in artificial systems due to difficulties in programming cascade kinetic processes. Here, we report a peptide‑polymer self‑assembly platform that balances thermodynamic forces with tailored kinetic barriers. Covalent conjugation of β‐sheet‐forming peptides with hydrophilic polymers first generates copolymers, in which polymer‐induced steric hindrance and restricted mass transport modulate peptide self‐assembly. These copolymers subsequently form 3D hydrogel networks, where the prolonged non‐equilibrium peptide self‐assembly drives seven‐day autonomous structural evolution, establishing an artificial self‐evolving system without external stimuli. The system possesses injectability, rapid self‑healing capability, anti‑swelling stability, and intrinsic radical‑scavenging capacity. In vitro, it exhibited cytophenotype‐regulating potential via mechanotransduction pathways, effectively maintaining the healthy, non‐fibrotic phenotype of nucleus pulposus (NP) cells. In rat intervertebral disc degeneration models, it mitigates pathological deterioration without bioactive drugs or exogenous cells, showing promising translational prospects. This minimalist molecular paradigm tunes nonequilibrium supramolecular kinetics to construct artificial self‑evolving systems, laying the groundwork for time‑programmed physical‑cue‑driven tissue regeneration.",
+    "authors": [
+      "Jing Wang",
+      "高占山",
+      "Yueting Wei",
+      "Liu Yin",
+      "Jiahao Liu",
+      "Han Zhao",
+      "Haonan Ye",
+      "Lei Wang",
+      "Dongdong Wu"
+    ],
+    "institutions": [
+      "Sichuan University",
+      "Sichuan University",
+      "Sichuan University",
+      "Sichuan University",
+      "Sichuan University",
+      "Sichuan University",
+      "Sichuan University",
+      "Sichuan University",
+      "West China Medical Center of Sichuan University",
+      "West China Hospital of Sichuan University",
+      "Sichuan University"
+    ],
+    "published": "2026-12-05",
+    "journal": "Advanced Functional Materials",
+    "doi": "10.1002/adfm.80099",
+    "openalex_id": "https://openalex.org/W7243064869",
+    "url": "https://doi.org/10.1002/adfm.80099",
+    "sources": [
+      "Crossref",
+      "Crossref journal watch",
+      "OpenAlex"
+    ],
+    "arxiv_id": null,
+    "score": 30,
+    "scores": {
+      "topic": 6,
+      "method": 6,
+      "quality": 8,
+      "novelty": 6,
+      "network": 0,
+      "applied": 2,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "strong",
+    "quality_hits": [
+      "Advanced Functional Materials"
+    ],
+    "hits": {
+      "framework": [],
+      "conductive": [],
+      "mesoporous": [],
+      "assembly": [
+        "assembly",
+        "self assembly",
+        "self-assembly"
+      ],
+      "electrochemical": [],
+      "materials": [
+        "material",
+        "polymer",
+        "supramolecular"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
+    "selection_tier": "拓展推荐",
+    "late_arrival": true,
+    "title_zh": "动力学迟滞肽组装实现自主自演化超分子系统用于材料驱动椎间盘治疗",
+    "summary_zh": "该研究将β-折叠肽与亲水聚合物共价偶联，利用空间位阻和受限传质调控肽自组装，形成具有七天自主结构演化的三维水凝胶，无需外源刺激即具备可注射、自愈合、抗溶胀和自由基清除能力，并在椎间盘退变模型中减轻病理恶化。",
+    "research_details_zh": "研究旨在人工系统中复现生物自演化特性，即时间依赖的结构与功能成熟。策略是将β-折叠形成肽与亲水聚合物共价偶联生成共聚物，利用聚合物诱导的空间位阻和受限传质调节肽自组装。共聚物随后形成三维水凝胶网络，延长的非平衡肽自组装驱动七天自主结构演化，构建无外部刺激的人工自演化系统。该系统具备可注射性、快速自愈合、抗溶胀稳定性和内在自由基清除能力。体外通过机械转导通路展现细胞表型调节潜力，维持髓核细胞健康非纤维化表型。在大鼠椎间盘退变模型中，无需生物活性药物或外源细胞即可减轻病理恶化。",
+    "methods_zh": "摘要明确报告的方法包括：将β-折叠形成肽与亲水聚合物共价偶联制备共聚物；利用聚合物空间位阻和受限传质调控肽自组装并形成三维水凝胶；观察七天自主结构演化；评估可注射性、自愈合、抗溶胀和自由基清除性能；体外评估髓核细胞表型及机械转导通路；在大鼠椎间盘退变模型中进行体内治疗评价。摘要未报告具体聚合物种类、肽序列、表征手段和定量测试数据。",
+    "relevance_zh": "该研究属于肽-聚合物自组装与非平衡超分子系统方向，与自组装技术主线相关，但并非介孔导电MOF、共轭框架或介孔材料研究。其动力学迟滞策略、时间编程自演化和材料驱动组织治疗思路对框架材料组装中的非平衡组装设计有启发，但材料体系与电化学方向距离较远，建议作为拓展阅读。",
+    "evidence_note_zh": "本解读仅依据题目和摘要，属于摘要级解读。摘要未报告具体聚合物与肽序列、自组装表征方法、演化过程的结构证据、机械性能定量数据及动物实验细节，关键信息仍需全文核查。",
+    "key_findings_zh": [
+      "共聚物水凝胶通过延长的非平衡肽自组装实现七天自主结构演化，无需外部刺激。",
+      "系统具备可注射性、快速自愈合、抗溶胀稳定性和内在自由基清除能力。",
+      "体外通过机械转导通路维持髓核细胞健康非纤维化表型。",
+      "在大鼠椎间盘退变模型中减轻病理恶化，且不使用生物活性药物或外源细胞。"
     ]
   },
   {
@@ -598,6 +830,150 @@
       "Zn2+先作为构象锁定剂和质子转移促进剂，反应后大部分从晶体中解离",
       "重构晶体的本征超长室温磷光由刚性非共轭晶格、氢键网络与簇聚触发发射协同稳定",
       "仅含痕量表面/亚表面Zn残留且不作为发光中心，区别于依赖聚合物基质或永久金属配位的体系"
+    ]
+  },
+  {
+    "title": "Covalent Organic Frameworks Across Different Dimensions for Photocatalytic Hydrogen Evolution: From Structural Design to Functional Applications",
+    "abstract": "ABSTRACT Covalent organic frameworks (COFs) have become promising crystalline organic systems for photocatalytic hydrogen evolution owing to their designable frameworks, π ‐conjugated architectures, and periodic pore structure. Nevertheless, their short exciton diffusion length still hinders efficient charge separation and surface redox reactions. To address these inherent limitations, extensive efforts have been devoted to constructing COFs across different dimensions and tailoring their structural characteristics to regulate photogenerated charge generation, transport, and utilization. This review highlights recent advances in one‐, two‐, and three‐dimensional COFs for photocatalytic hydrogen evolution, with particular emphasis on the distinctive structural characteristics and the corresponding advantages and limitations associated with different dimensional architectures. Building upon these dimensional characteristics, general engineering strategies, including electronic structure engineering, interface engineering, and microenvironment engineering, are subsequently summarized to further optimize the performance of COF‐based photocatalysts. Finally, current challenges and future opportunities for the rational design of COFs are discussed to provide guidelines for developing efficient photocatalysts toward sustainable hydrogen production.",
+    "authors": [
+      "Hanlin Hou",
+      "Bai‐Tong Liu",
+      "Yanli Zhao"
+    ],
+    "institutions": [],
+    "published": "2026-12-04",
+    "journal": "Small",
+    "doi": "10.1002/smll.77058",
+    "url": "https://doi.org/10.1002/smll.77058",
+    "sources": [
+      "Crossref"
+    ],
+    "arxiv_id": null,
+    "openalex_id": null,
+    "score": 34,
+    "scores": {
+      "topic": 18,
+      "method": 0,
+      "quality": 8,
+      "novelty": 6,
+      "network": 0,
+      "applied": 0,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "strong",
+    "quality_hits": [
+      "Small"
+    ],
+    "hits": {
+      "framework": [
+        "cof",
+        "cofs",
+        "covalent organic frameworks"
+      ],
+      "conductive": [
+        "conjugated",
+        "π-conjugated"
+      ],
+      "mesoporous": [],
+      "assembly": [],
+      "electrochemical": [],
+      "materials": [
+        "crystalline"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。",
+    "selection_tier": "核心推荐",
+    "late_arrival": true,
+    "title_zh": "不同维度共价有机框架用于光催化析氢：从结构设计到功能应用",
+    "summary_zh": "该综述聚焦一维、二维、三维COF在光催化析氢中的研究进展，强调不同维度结构特征带来的优势与局限，并总结电子结构工程、界面工程与微环境工程等通用策略以优化电荷分离与表面氧化还原性能。",
+    "research_details_zh": "综述针对COF激子扩散长度短、制约高效电荷分离与表面氧化还原反应的内在限制，系统梳理通过构建不同维度COF并调控结构特征来调节光生电荷产生、传输与利用的研究进展。材料体系为共价有机框架，按一维、二维、三维维度架构分类讨论，重点分析各维度结构特征及其对应优势与局限。在此基础上总结电子结构工程、界面工程与微环境工程等通用工程策略，以进一步优化COF基光催化剂性能。最后讨论当前挑战与未来机遇，为合理设计高效COF光催化剂、面向可持续制氢提供指导。该综述的意义在于以维度为主线整合结构设计与功能应用，为COF光催化析氢的材料设计提供框架性认识。",
+    "methods_zh": "本文为综述，摘要未报告具体实验合成、组装、表征或性能测试方法；仅概述所评述领域的结构设计维度分类（一维、二维、三维COF）及电子结构工程、界面工程、微环境工程等策略。具体文献筛选与分析方法摘要未报告。",
+    "relevance_zh": "契合共轭COF框架材料主线，以维度视角串联COF结构设计与光催化析氢功能，对理解共轭框架的电荷传输调控与工程策略有参考价值。属综述性文献，不含原始实验数据；若关注COF光催化析氢的设计思路值得精读，若需具体合成与性能参数则需查阅其引用的原始文献。",
+    "evidence_note_zh": "本条目为摘要级解读，仅依据题目与摘要；综述覆盖范围、具体案例、性能对比数据与所引文献细节仍需全文核查。",
+    "key_findings_zh": [
+      "COF因可设计框架、π共轭架构与周期性孔结构成为有前景的光催化析氢晶态有机体系，但激子扩散长度短仍制约电荷分离与表面氧化还原反应。",
+      "一维、二维、三维COF各具独特结构特征，对应不同的光催化析氢优势与局限。",
+      "电子结构工程、界面工程与微环境工程是优化COF基光催化剂性能的通用策略。",
+      "摘要未报告相应定量数据。"
+    ]
+  },
+  {
+    "title": "Tunable Protein Assembly Enables Protease-Driven Micelle-to-Coacervate Transitions",
+    "abstract": "Protein coacervates are biomaterials poised to address challenges in therapeutic delivery. To realize their therapeutic potential, it is critical to develop strategies for localized coacervate formation in response to biologically relevant stimuli including proteases. Toward this goal, we engineered protease-responsive elastin-like polypeptides (ELPs) that form micelles and undergo micelle-to-coacervate transitions upon proteolysis. Protease-responsive diblock ELPs comprise hydrophilic and hydrophobic ELP blocks connected by a protease recognition sequence. Design rules for engineering cleavable ELP micelles were determined by tuning ELP guest residues and block lengths. Micelle formation was characterized using dynamic light scattering, small-angle X-ray scattering, and electron microscopy. Micelles remained susceptible to proteolysis, upon which micelles disassembled and core-forming hydrophobic blocks formed coacervates. To enrich coacervates with cargo, small molecules were conjugated to the hydrophobic ELP block. This work leveraged tunable protein self-assembly to design novel protease-responsive nanomaterials, which present exciting opportunities for the localized formation of therapeutic protein-based coacervates.",
+    "authors": [
+      "Brendan M. Wirtz",
+      "Jesse D. Grayson",
+      "William Ramon Arnold",
+      "Tsutomu Matsui",
+      "Danielle J. Mai"
+    ],
+    "institutions": [
+      "Stanford University",
+      "Stanford University",
+      "Stanford University",
+      "SLAC National Accelerator Laboratory",
+      "Stanford University"
+    ],
+    "published": "2026-12-04",
+    "journal": "Biomacromolecules",
+    "doi": "10.1021/acs.biomac.6c00976",
+    "openalex_id": "https://openalex.org/W7242630526",
+    "url": "https://doi.org/10.1021/acs.biomac.6c00976",
+    "sources": [
+      "OpenAlex"
+    ],
+    "score": 33,
+    "scores": {
+      "topic": 12,
+      "method": 8,
+      "quality": 0,
+      "novelty": 8,
+      "network": 0,
+      "applied": 2,
+      "archive": 3,
+      "penalty": 0
+    },
+    "quality_tier": "standard",
+    "quality_hits": [],
+    "hits": {
+      "framework": [],
+      "conductive": [
+        "conjugated"
+      ],
+      "mesoporous": [],
+      "assembly": [
+        "assembly",
+        "micelle",
+        "self assembly",
+        "self-assembly"
+      ],
+      "electrochemical": [],
+      "materials": [
+        "micelle",
+        "nanomaterials"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中导电/共轭框架、组装与结晶，建议优先检查其合成路径与孔结构证据。",
+    "selection_tier": "拓展推荐",
+    "late_arrival": true,
+    "title_zh": "可调控蛋白质组装实现蛋白酶驱动的胶束向凝聚层转变",
+    "summary_zh": "该研究设计蛋白酶响应性弹性蛋白样多肽二嵌段共聚物，通过调节客残基与嵌段长度控制胶束形成，并在蛋白水解后使胶束解组装、疏水嵌段形成凝聚层，实现局部蛋白质凝聚层的刺激响应性构建。",
+    "research_details_zh": "研究针对治疗性递送中局部形成蛋白质凝聚层的需求，构建了由亲水与疏水ELP嵌段经蛋白酶识别序列连接的二嵌段共聚物。通过调节ELP客残基和嵌段长度确定可切割ELP胶束的设计规则，并用动态光散射、小角X射线散射和电子显微镜表征胶束形成。胶束保持对蛋白酶的敏感性，酶切后胶束解组装，成核疏水嵌段转而形成凝聚层。为富集货物，将小分子偶联至疏水ELP嵌段。该工作利用可调控蛋白质自组装设计新型蛋白酶响应纳米材料，为治疗性蛋白质凝聚层的局部形成提供机会。",
+    "methods_zh": "摘要明确报告的方法包括：设计并表达蛋白酶响应性二嵌段ELP；通过调节客残基和嵌段长度优化胶束形成；使用动态光散射、小角X射线散射和电子显微镜表征胶束；进行蛋白酶处理以触发胶束解组装和凝聚层形成；将小分子偶联至疏水ELP嵌段以实现货物富集。摘要未报告具体蛋白酶种类、酶切条件、凝聚层表征细节及定量性能数据。",
+    "relevance_zh": "该工作属于蛋白质自组装与刺激响应纳米材料方向，与自组装技术主线相关，但并非介孔导电MOF、共轭框架或介孔材料研究。其可调控嵌段设计、酶响应解组装和凝聚层转变策略对框架材料组装中的刺激响应设计有方法学参考价值，但材料体系差异较大，建议作为拓展阅读而非核心精读。",
+    "evidence_note_zh": "本解读仅依据题目和摘要，属于摘要级解读。摘要未报告具体蛋白酶种类、酶切动力学、凝聚层尺寸与稳定性、货物释放行为及定量表征数据，关键实验细节仍需全文核查。",
+    "key_findings_zh": [
+      "蛋白酶响应性二嵌段ELP可形成胶束，并在蛋白水解后发生胶束向凝聚层的转变。",
+      "通过调节ELP客残基和嵌段长度可确定可切割ELP胶束的设计规则。",
+      "胶束保持蛋白酶敏感性，酶切后胶束解组装，疏水成核嵌段形成凝聚层。",
+      "小分子可偶联至疏水ELP嵌段以富集于凝聚层。"
     ]
   },
   {
@@ -36692,368 +37068,6 @@
       "DFT计算揭示PCOF上潜在决速步的能垒低于BCOF，源于其更高的p带中心。",
       "Co@PCOF集成的PCOF正极具有最高的Li2S成核和溶解容量及加速动力学，实现高度可逆硫氧化还原。",
       "全电池采用S@PCOF+Co@PCOF正极，放电容量达952 mAh/g，库仑效率98%，具有优异长期循环稳定性和稳健倍率性能。"
-    ]
-  },
-  {
-    "title": "Template‐Encoded Assembly and Adaptive Function in Selenium‐Based Molybdenum Chalcoxide Rings",
-    "abstract": "ABSTRACT Controlling both structure and function in inorganic self‐assembly remains a major challenge. Here we establish a programmable strategy for constructing selenium‐based molybdenum chalcoxides using the [Mo 2 O 2 Se 2 ] 2+ dimer as a universal building block. The template‐directed assembly process produces a complete family of ring architectures ( n = 8–16), with nuclearity encoded by the template's geometry and acidity. Selenium incorporation introduces electronic softness that imparts unusual structural flexibility and enables adaptive behaviour. NMR titration experiments reveal host–guest exchange in solution, demonstrating dynamic recognition in these purely inorganic rings. This family of clusters also displays tuneable electrocatalytic hydrogen evolution activity (HER), following the trend Mo 8 &gt; Mo 12 &gt; Mo 10 and consistently outperforming their sulphur analogues. Together, these results define a design framework in which modular assembly, dynamic function, and catalytic activity arise from a common chalcogen‐dependent structural logic, opening new avenues for responsive inorganic molecular materials.",
-    "authors": [
-      "Giulia Pellegrino",
-      "Alexander Elliott",
-      "Yu‐Fei Song",
-      "Nuno A. G. Bandeira",
-      "Haralampos N. Miras"
-    ],
-    "institutions": [],
-    "published": "2026-09-29",
-    "journal": "Angewandte Chemie International Edition",
-    "doi": "10.1002/anie.5129627",
-    "url": "https://doi.org/10.1002/anie.5129627",
-    "sources": [
-      "Crossref journal watch"
-    ],
-    "score": 37,
-    "scores": {
-      "topic": 6,
-      "method": 6,
-      "quality": 15,
-      "novelty": 6,
-      "network": 0,
-      "applied": 2,
-      "archive": 2,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Angewandte Chemie International Edition"
-    ],
-    "hits": {
-      "framework": [],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [
-        "assembly",
-        "self assembly",
-        "self-assembly"
-      ],
-      "electrochemical": [],
-      "materials": [
-        "materials"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
-    "selection_tier": "拓展推荐",
-    "late_arrival": true,
-    "title_zh": "硒基钼硫氧化物环的模板编码组装与自适应功能",
-    "summary_zh": "该工作以[Mo2O2Se2]2+二聚体为通用构筑单元，通过模板导向组装获得n=8至16的完整环状簇家族，模板几何与酸性编码核数。硒引入赋予结构柔性与自适应行为，NMR滴定揭示主客体交换，并显示可调HER活性，趋势为Mo8>Mo12>Mo10。",
-    "research_details_zh": "该研究针对无机自组装中结构与功能协同控制的难题，建立了一种可编程策略，以[Mo2O2Se2]2+二聚体为通用构筑单元构建硒基钼硫氧化物环。模板导向组装过程产生完整的环状架构家族，核数n为8至16，并由模板的几何形状和酸性编码。硒的引入增加电子软度，赋予不寻常的结构柔性和自适应行为。NMR滴定实验揭示溶液中的主客体交换，证明纯无机环具有动态识别能力。该簇家族还表现出可调的析氢反应电催化活性，趋势为Mo8>Mo12>Mo10，并持续优于其硫类似物。这些结果定义了模块化组装、动态功能与催化活性源于共同硫族依赖结构逻辑的设计框架。",
-    "methods_zh": "摘要明确的方法包括：以[Mo2O2Se2]2+二聚体为构筑单元进行模板导向组装；通过模板几何与酸性调控环状簇核数；采用NMR滴定研究溶液中的主客体交换；测试析氢反应电催化活性并与硫类似物比较。其他合成条件与表征细节摘要未报告。",
-    "relevance_zh": "该文与自组装技术、框架材料组装及电化学合成主线相关，其模板编码组装和动态主客体识别对理解无机簇基框架的组装逻辑有启发。可调HER活性也连接电催化应用。若关注硫族依赖的结构—功能关系和自适应无机分子材料，值得全文精读。",
-    "evidence_note_zh": "本解读仅依据摘要，摘要未报告具体模板分子、合成溶剂与温度、NMR滴定定量参数、HER测试条件及电流密度等关键细节，需全文核查。",
-    "key_findings_zh": [
-      "以[Mo2O2Se2]2+为通用构筑单元，模板导向组装获得n=8至16的完整环状簇家族，核数由模板几何与酸性编码",
-      "硒引入增加电子软度，赋予结构柔性和自适应行为，NMR滴定揭示溶液中的主客体交换",
-      "析氢反应电催化活性趋势为Mo8>Mo12>Mo10，且持续优于硫类似物"
-    ]
-  },
-  {
-    "title": "Redox Reactions in Molten Indium Halide Salts Enable the Synthesis and Shape Control of In-Pnictide Nanocrystals",
-    "abstract": "Abstract Molten indium halide salts enable high-temperature and oxygen-free processing and production of III–V nanocrystals, but their redox chemistry can also induce nanocrystal decomposition. Here we show that redox potential of indium halide melts controls the chemical stability of InP, InAs, and InSb nanocrystals. Raman probes of halide speciation and powder XRD of recovered solids reveal that iodide melts, such as KInI4, can oxidize indium pnictide nanocrystals, coupling salt reduction to oxidative pnictide loss, whereas bromide melts, such as KInBr4, resist reduction and stabilize InP and InAs nanocrystals. This redox-tuned stability enables composition-preserving annealing that smooths (111) facets, converting round or tetrapod-like InP and InAs particles into highly faceted tetrahedra, and promotes atomically aligned self-assembly and preferential substrate orientation. Controlled ripening in KInBr4 yields larger III–V colloids inaccessible by synthesis conducted in conventional organic solvents. Furthermore, combining molten-salt annealing with monolayer ZnS growth by colloidal atomic layer deposition (c-ALD) produces significant photoluminescence enhancement, underscoring the chemical benefits of redox-tuned molten salt solvents for the synthesis of novel III–V nanocrystals. Finally, we demonstrate a strategy to enhance the reactivity of reduced indium halide salts through halide coordination with a strong Lewis acid, enabling direct synthesis of InP and InAs nanocrystals. Reaction environments with highly reactive reduced indium salt engineered in molten salts also reveal that under certain reaction conditions, unprecedented 2D InP nanoplatelets can be synthesized.",
-    "authors": [
-      "Justin C. Ondry",
-      "Zirui Zhou",
-      "Luca Giordano",
-      "Yi-Chen Chen",
-      "Jun Hyuk Chang",
-      "Yuan Liu",
-      "Rebecca C. Hotton",
-      "Shengsong Yang",
-      "Zeger Hens",
-      "A. Paul Alivisatos",
-      "Dmitri V. Talapin"
-    ],
-    "institutions": [],
-    "published": "2026-09-29",
-    "journal": "Journal of the American\nChemical Society",
-    "doi": "10.1021/jacs.6c10386",
-    "url": "https://doi.org/10.1021/jacs.6c10386",
-    "sources": [
-      "Crossref journal watch"
-    ],
-    "score": 37,
-    "scores": {
-      "topic": 6,
-      "method": 6,
-      "quality": 15,
-      "novelty": 6,
-      "network": 0,
-      "applied": 2,
-      "archive": 2,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Journal of the American Chemical Society"
-    ],
-    "hits": {
-      "framework": [],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [
-        "assembly",
-        "self assembly",
-        "self-assembly"
-      ],
-      "electrochemical": [],
-      "materials": [
-        "colloidal",
-        "coordination"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
-    "selection_tier": "拓展推荐",
-    "late_arrival": false,
-    "title_zh": "熔融卤化铟盐中的氧化还原反应实现In-磷族纳米晶体的合成与形貌控制",
-    "summary_zh": "该研究揭示熔融卤化铟盐的氧化还原电位可调控InP、InAs和InSb纳米晶体的化学稳定性，碘化物熔盐会氧化磷族纳米晶体，而溴化物熔盐可稳定纳米晶体，从而实现组成保持的退火、形貌控制和自组装。",
-    "research_details_zh": "该研究关注熔融卤化铟盐在高温无氧条件下合成III–V纳米晶体时，其氧化还原化学可能导致纳米晶体分解的问题。研究体系为InP、InAs和InSb纳米晶体在KInI4和KInBr4等熔融卤化铟盐中的稳定性与形貌演变。设计策略是利用卤化物熔盐的氧化还原电位差异来调控纳米晶体的化学稳定性。研究过程包括通过拉曼光谱探测卤化物物种形态，粉末XRD分析回收固体，发现碘化物熔盐可将盐还原与磷族元素氧化损失耦合，而溴化物熔盐抗还原并能稳定InP和InAs。该氧化还原调控的稳定性使得组成保持退火成为可能，可将圆形或四足状InP和InAs颗粒转化为高度面化的四面体，并促进原子级对齐自组装和优先基底取向。在KInBr4中控制熟化可得到传统有机溶剂中无法合成的大尺寸III–V胶体。将熔盐退火与胶体原子层沉积（c-ALD）生长单层ZnS结合，显著增强光致发光。此外，通过强路易斯酸配位卤化物增强还原态卤化铟盐的反应性，可直接合成InP和InAs纳米晶体，并在特定条件下合成出前所未有的二维InP纳米片。",
-    "methods_zh": "摘要明确出现的方法包括：熔融卤化铟盐高温无氧处理；拉曼光谱探测卤化物物种形态；粉末XRD分析回收固体；组成保持退火；控制熟化；胶体原子层沉积（c-ALD）生长单层ZnS；强路易斯酸配位卤化物增强还原态卤化铟盐反应性。摘要未报告具体温度、时间、前驱体浓度等实验条件。",
-    "relevance_zh": "该研究对框架材料组装和电化学合成主线有间接参考价值：熔融盐氧化还原调控纳米晶体稳定性、形貌和自组装的策略，可为介孔导电MOF、共轭框架材料的熔盐合成或后处理提供思路。但该研究聚焦III–V半导体纳米晶体，不涉及MOF/COF/HOF框架，局限明显。若关注熔盐介质中的组装与氧化还原调控，值得全文精读。",
-    "evidence_note_zh": "本解读仅依据摘要，未使用摘要外信息。摘要未报告具体实验温度、时间、前驱体浓度、产率、粒径分布等关键细节，需全文核查。",
-    "key_findings_zh": [
-      "碘化物熔盐如KInI4可氧化InP、InAs和InSb纳米晶体，将盐还原与磷族元素氧化损失耦合；溴化物熔盐如KInBr4抗还原并能稳定InP和InAs纳米晶体。",
-      "氧化还原调控的稳定性可实现组成保持退火，将圆形或四足状InP和InAs颗粒转化为高度面化的四面体，并促进原子级对齐自组装和优先基底取向。",
-      "在KInBr4中控制熟化可得到传统有机溶剂中无法合成的大尺寸III–V胶体；熔盐退火与单层ZnS c-ALD结合可显著增强光致发光。",
-      "通过强路易斯酸配位卤化物增强还原态卤化铟盐反应性，可直接合成InP和InAs纳米晶体，并在特定条件下合成出前所未有的二维InP纳米片。"
-    ]
-  },
-  {
-    "title": "Proton-Mediated Host–Guest Interactions Direct Nucleation and Morphology Evolution in Molecular Sieve Crystallization",
-    "abstract": "Abstract The crystallization of aluminophosphate (AlPO4-n) and silicoaluminophosphate (SAPO-n) molecular sieves under acidic conditions represents a significant mechanistic departure from well-established alkaline routes for zeolites. Here, we elucidate how protons actively gate the nucleation and growth of AlPO4-n /SAPO-n frameworks. By integrating ultrafast operando two-dimensional (2D) solid-state NMR (acquiring high-quality 1H–27Al HMQC spectra in just 30 seconds) with density functional theory (DFT) simulations, we resolve a proton-mediated dual-channel gating mechanism: under acidic conditions, protons lower the kinetic barrier for P–O–Al condensation from 0.63 to 0.25 eV while simultaneously increasing the thermodynamic driving force for framework assembly, thereby markedly accelerating nucleation. Operando NMR further reveals an alternating dominance between water/hydroxyl-driven hydrolysis and OSDA-driven templating, a dynamic gating that directs the conversion of amorphous precursors into ordered nuclei via a reversibly formed interfacial intermediate. Moreover, the protonation effect enables selective facet stabilization by acetate species, steering crystal morphology from cubic to nanoscale sheet-like or rod-like architectures across diverse topologies (AFI, CHA, AEI). Our findings redefine acidity from a passive reaction medium into an active director of zeolite crystallization pathways, establishing it as a designable parameter in nucleation theory and providing a rational basis for engineering molecular sieves with controlled morphologies and framework topologies.",
-    "authors": [
-      "Daoning Wu",
-      "Sicong Ma",
-      "Lixin Liang",
-      "Yury G. Kolyagin",
-      "Yankai Bian",
-      "Tongyao Wang",
-      "Quanzheng Deng",
-      "Lu Han",
-      "Olivier Lafon",
-      "Jean-Paul Amoureux",
-      "Guangjin Hou",
-      "Weili Dai"
-    ],
-    "institutions": [],
-    "published": "2026-09-29",
-    "journal": "Journal of the American\nChemical Society",
-    "doi": "10.1021/jacs.6c12306",
-    "url": "https://doi.org/10.1021/jacs.6c12306",
-    "sources": [
-      "Crossref journal watch"
-    ],
-    "score": 37,
-    "scores": {
-      "topic": 6,
-      "method": 6,
-      "quality": 15,
-      "novelty": 6,
-      "network": 0,
-      "applied": 2,
-      "archive": 2,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Journal of the American Chemical Society"
-    ],
-    "hits": {
-      "framework": [],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [
-        "assembly",
-        "nucleation",
-        "templating"
-      ],
-      "electrochemical": [],
-      "materials": [
-        "crystal"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
-    "selection_tier": "拓展推荐",
-    "late_arrival": false,
-    "title_zh": "质子介导的主客体相互作用指导分子筛结晶中的成核与形貌演化",
-    "summary_zh": "该研究通过超快原位二维固体NMR与DFT模拟，揭示酸性条件下质子介导的双通道门控机制，质子降低P–O–Al缩合动力学能垒并增加框架组装热力学驱动力，从而加速成核并调控分子筛形貌。",
-    "research_details_zh": "该研究关注酸性条件下铝磷酸盐（AlPO4-n）和硅铝磷酸盐（SAPO-n）分子筛结晶机制与经典碱性沸石合成路线的显著差异。研究体系为AlPO4-n和SAPO-n分子筛框架，涉及AFI、CHA、AEI等多种拓扑结构。设计策略是整合超快原位二维固体NMR（30秒内获取高质量1H–27Al HMQC谱）与DFT模拟，解析质子如何主动门控成核与生长。研究过程揭示了质子介导的双通道门控机制：酸性条件下质子将P–O–Al缩合动力学能垒从0.63 eV降至0.25 eV，同时增加框架组装的热力学驱动力，显著加速成核。原位NMR进一步揭示水/羟基驱动的水解与OSDA驱动的模板化之间存在交替主导，这种动态门控通过可逆形成的界面中间体引导无定形前驱体转化为有序晶核。此外，质子化效应使乙酸物种能够选择性稳定晶面，在多种拓扑结构中将晶体形貌从立方体调控为纳米片状或棒状。该研究将酸性从被动反应介质重新定义为沸石结晶路径的主动导向因素，使其成为成核理论中的可设计参数。",
-    "methods_zh": "摘要明确出现的方法包括：超快原位二维固体NMR（30秒内获取高质量1H–27Al HMQC谱）；密度泛函理论（DFT）模拟；原位NMR监测结晶过程；乙酸物种选择性晶面稳定。摘要未报告具体合成温度、时间、前驱体配比等实验条件。",
-    "relevance_zh": "该研究对框架材料组装主线有重要参考价值：质子介导的主客体相互作用、双通道门控成核机制以及形貌调控策略，可启发介孔导电MOF、共轭MOF/COF/HOF的结晶与组装设计。但该研究聚焦无机分子筛，不涉及有机框架或导电框架，局限明显。若关注成核机制与形貌调控，值得全文精读。",
-    "evidence_note_zh": "本解读仅依据摘要，未使用摘要外信息。摘要未报告具体合成温度、时间、前驱体配比、NMR谱图细节等关键信息，需全文核查。",
-    "key_findings_zh": [
-      "酸性条件下质子将P–O–Al缩合动力学能垒从0.63 eV降至0.25 eV，同时增加框架组装热力学驱动力，显著加速成核。",
-      "原位NMR揭示水/羟基驱动的水解与OSDA驱动的模板化之间存在交替主导，通过可逆形成的界面中间体引导无定形前驱体转化为有序晶核。",
-      "质子化效应使乙酸物种选择性稳定晶面，在AFI、CHA、AEI等多种拓扑结构中将晶体形貌从立方体调控为纳米片状或棒状。"
-    ]
-  },
-  {
-    "title": "Synergistic Linkage Engineering in Donor–Acceptor Covalent Organic Frameworks for NIR-II Absorption and Efficient Photothermal Conversion",
-    "abstract": "Abstract Covalent organic frameworks (COFs) are emerging crystalline porous polymers with precisely defined structures and tunable optoelectronic properties. However, developing COFs that simultaneously achieve NIR-II light absorption and controlled excited-state dynamics remains challenging, limiting their applications in advanced photothermal energy conversion. Herein, we report a strategy that synergistically integrates linkage engineering and donor–acceptor modulation to intrinsically regulate the photophysical behavior of COFs, as demonstrated by the synthesis of a novel donor–acceptor azo-linked COF (Azo-COF-DA). Compared with its imine-linked analogue (Im-COF-DA), Azo-COF-DA exhibits remarkable NIR-II absorption (1500 nm vs 650 nm) and a significantly narrowed bandgap (1.16 eV vs 2.34 eV), highlighting the critical role of azo linkages in maximizing electronic delocalization. Comprehensive spectroscopic and theoretical analyses reveal significantly enhanced vibronic coupling in Azo-COF-DA upon photoexcitation, thereby promoting efficient nonradiative relaxation. Consequently, Azo-COF-DA achieves a temperature increase 10.8-fold higher than that of Im-COF-DA, translating this superior photothermal conversion into a record COF-based thermoelectric output voltage of 262 mV under one-sun irradiation. Furthermore, an integrated solar-driven water evaporation–thermoelectric generator simultaneously achieves a water evaporation rate of 1.44 kg m–2 h–1 and a voltage output of 116 mV. This work reveals the importance of linkage replacement in governing π-electronic delocalization and excited-state relaxation, providing transferable structural design guidelines for tailoring excited-state dynamics in porous organic materials toward high-performance NIR-II photothermal applications.",
-    "authors": [
-      "Xi-Jun Wen",
-      "Peng-Ju Tian",
-      "Hui-Hui Sun",
-      "Zhi-Bei Zhou",
-      "Zhen-Xue Wang",
-      "Qiao-Yan Qi",
-      "Shun-Qi Xu",
-      "Shengqiang Xiao",
-      "Yubin Fu",
-      "Xin Zhao"
-    ],
-    "institutions": [],
-    "published": "2026-09-29",
-    "journal": "Journal of the American\nChemical Society",
-    "doi": "10.1021/jacs.6c07909",
-    "url": "https://doi.org/10.1021/jacs.6c07909",
-    "sources": [
-      "Crossref journal watch"
-    ],
-    "score": 32,
-    "scores": {
-      "topic": 12,
-      "method": 0,
-      "quality": 15,
-      "novelty": 4,
-      "network": 0,
-      "applied": 0,
-      "archive": 1,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Journal of the American Chemical Society"
-    ],
-    "hits": {
-      "framework": [
-        "cof",
-        "cofs",
-        "covalent organic frameworks"
-      ],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [],
-      "electrochemical": [],
-      "materials": [
-        "crystalline",
-        "materials",
-        "porous"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。",
-    "selection_tier": "高质量框架推荐",
-    "late_arrival": false,
-    "title_zh": "供体–受体共价有机框架中的协同连接工程实现NIR-II吸收与高效光热转换",
-    "summary_zh": "该研究通过连接工程与供体–受体调制协同策略，合成新型偶氮连接供体–受体COF（Azo-COF-DA），实现NIR-II吸收（1500 nm）、窄带隙（1.16 eV）和高效非辐射弛豫，光热温升较亚胺连接类似物高10.8倍，并创COF基热电器件输出电压纪录262 mV。",
-    "research_details_zh": "该研究关注共价有机框架（COF）同时实现NIR-II光吸收和受控激发态动力学这一挑战，该挑战限制了COF在先进光热能量转换中的应用。研究体系为新型供体–受体偶氮连接COF（Azo-COF-DA）与其亚胺连接类似物（Im-COF-DA）。设计策略是协同整合连接工程与供体–受体调制，本征调控COF的光物理行为。研究过程包括合成Azo-COF-DA和Im-COF-DA，对比其光物理性质。Azo-COF-DA表现出显著的NIR-II吸收（1500 nm vs 650 nm）和显著窄化的带隙（1.16 eV vs 2.34 eV），突显偶氮连接在最大化电子离域中的关键作用。综合光谱和理论分析揭示Azo-COF-DA在光激发下具有显著增强的振动耦合，从而促进高效非辐射弛豫。因此，Azo-COF-DA的温升较Im-COF-DA高10.8倍，将优异光热转换转化为创纪录的COF基热电器件输出电压262 mV（单太阳照射下）。此外，集成太阳能驱动水蒸发–热电器件同时实现1.44 kg m–2 h–1的水蒸发速率和116 mV的电压输出。该研究揭示了连接替换在调控π电子离域和激发态弛豫中的重要性，为多孔有机材料中激发态动力学调控提供可转移的结构设计指南。",
-    "methods_zh": "摘要明确出现的方法包括：合成偶氮连接供体–受体COF（Azo-COF-DA）和亚胺连接类似物（Im-COF-DA）；光谱分析；理论分析；光热转换测试；热电器件输出电压测试；太阳能驱动水蒸发–热电器件测试。摘要未报告具体合成条件、表征手段细节和测试参数。",
-    "relevance_zh": "该研究对共轭COF主线有直接参考价值：连接工程与供体–受体调制协同策略、偶氮连接增强π电子离域和振动耦合促进非辐射弛豫的机制，可启发介孔导电MOF、共轭MOF/COF/HOF的光热与热电应用设计。但该研究聚焦光热转换，不涉及电化学合成或自组装，局限明显。若关注COF光物理调控与能量转换，值得全文精读。",
-    "evidence_note_zh": "本解读仅依据摘要，未使用摘要外信息。摘要未报告具体合成条件、表征手段细节、测试参数和器件结构等关键信息，需全文核查。",
-    "key_findings_zh": [
-      "Azo-COF-DA表现出NIR-II吸收（1500 nm vs 650 nm）和显著窄化的带隙（1.16 eV vs 2.34 eV），突显偶氮连接在最大化电子离域中的关键作用。",
-      "Azo-COF-DA在光激发下具有显著增强的振动耦合，促进高效非辐射弛豫，其温升较Im-COF-DA高10.8倍。",
-      "Azo-COF-DA实现创纪录的COF基热电器件输出电压262 mV（单太阳照射下）；集成太阳能驱动水蒸发–热电器件同时实现1.44 kg m–2 h–1的水蒸发速率和116 mV的电压输出。"
-    ]
-  },
-  {
-    "title": "Electrochemically Supported Asymmetric Synthesis on Chiral Encoded Pt and Pt–Ir Surfaces",
-    "abstract": "Conspectus In recent years, we studied the design of chiral-encoded metal surfaces via electrodeposition as a platform for heterogeneous asymmetric synthesis, where stereochemical information is intrinsically embedded within metallic architectures together with mesoporous structures. By using lyotropic liquid crystal templating and chiral molecular imprinting, it is possible to elaborate chiral-encoded mesoporous metal electrodes by electrodeposition, particularly Pt or Pt–Ir systems, with chiral recognition sites that enable ligand-free enantioselective transformations. These designer materials exhibit high surface area, efficient mass transport, and structural robustness, overcoming key limitations of traditional enantioselective catalysis such as poor recyclability and limited stability. Our studies demonstrate that the chiral interfaces enable highly enantioselective electrosynthesis of chiral compounds, achieving up to 95% ee with excellent durability. In addition, we implemented several concepts to enhance the enantiomeric excess, for example, pulsed electrosynthesis, and self-assembled monolayer protection of chiral-imprinted metal surfaces for highly enantioselective electrosynthesis. Furthermore, we also extended the concept to heterogeneous catalysis for asymmetric synthesis of chiral molecules, in particular, pharmaceutically relevant compounds, eventually achieving up to 95% ee with excellent durability and compatibility with flow-based systems. We also integrated these materials into autonomous systems, developing chiral metal microswimmers that combine self-propulsion with enantioselective catalysis, thus enabling self-mixing. Despite ongoing challenges in stabilizing the imprinted chiral information, the broadening of this concept to other metals, such as multimetallic and non-noble systems, offers promising solutions. Taken together, these advancements establish this approach to create chiral-encoded metal surfaces as a versatile concept for the next generation of chiral-imprinted metals for sustainable asymmetric synthesis.",
-    "authors": [
-      "Anousha Sohail",
-      "Wanmai Srisuwanno",
-      "Sopon Butcha",
-      "Alexander Kuhn",
-      "Chularat Wattanakit"
-    ],
-    "institutions": [
-      "Vidyasirimedhi Institute of Science and Technology",
-      "Chiang Mai University",
-      "Thammasat University",
-      "Centre National de la Recherche Scientifique",
-      "Université de Bordeaux",
-      "Institut des Sciences Moléculaires",
-      "Vidyasirimedhi Institute of Science and Technology",
-      "Institut Polytechnique de Bordeaux",
-      "Vidyasirimedhi Institute of Science and Technology"
-    ],
-    "published": "2026-09-28",
-    "journal": "Accounts of Chemical Research",
-    "doi": "10.1021/acs.accounts.6c00499",
-    "openalex_id": "https://openalex.org/W7214617281",
-    "url": "https://doi.org/10.1021/acs.accounts.6c00499",
-    "sources": [
-      "OpenAlex"
-    ],
-    "score": 53,
-    "scores": {
-      "topic": 18,
-      "method": 16,
-      "quality": 0,
-      "novelty": 10,
-      "network": 0,
-      "applied": 5,
-      "archive": 4,
-      "penalty": 0
-    },
-    "quality_tier": "standard",
-    "quality_hits": [],
-    "hits": {
-      "framework": [],
-      "conductive": [],
-      "mesoporous": [
-        "mesoporous"
-      ],
-      "assembly": [
-        "templating"
-      ],
-      "electrochemical": [
-        "electrodeposition",
-        "electrosynthesis"
-      ],
-      "materials": [
-        "crystal",
-        "materials",
-        "mesoporous"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中介孔化、电化学合成、组装与结晶，建议优先检查其合成路径与孔结构证据。",
-    "selection_tier": "拓展推荐",
-    "late_arrival": true,
-    "title_zh": "手性编码Pt与Pt–Ir表面上的电化学支持不对称合成",
-    "summary_zh": "该综述总结了通过电沉积构建手性编码介孔金属表面的策略，利用溶致液晶模板与手性分子印迹在Pt或Pt–Ir中嵌入手性识别位点，实现无配体对映选择性电合成，ee最高达95%，并拓展至流动体系与自主系统。",
-    "research_details_zh": "研究聚焦于将立体化学信息本征嵌入金属结构并同时构建介孔结构，以电沉积为平台制备手性编码金属表面用于多相不对称合成。策略上采用溶致液晶模板与手性分子印迹相结合，制备手性编码介孔金属电极，特别是Pt或Pt–Ir体系，使其具备手性识别位点，从而无需外加配体即可实现对映选择性转化。这类设计材料具有高比表面积、高效传质和结构稳健性，可克服传统对映选择性催化回收性差、稳定性有限等关键局限。研究展示手性界面可实现高对映选择性电合成，ee最高达95%且耐久性优异。为提升ee，作者还实施了脉冲电合成及自组装单层保护手性印迹金属表面等概念，并将该概念拓展至多相催化合成手性分子，尤其是药物相关化合物，最终实现最高95% ee，并具备优异耐久性与流动体系兼容性。此外，还将材料集成至自主系统，开发出兼具自推进与对映选择性催化功能的手性金属微泳器，实现自混合。尽管稳定印迹手性信息仍存挑战，但将该概念拓展至多金属及非贵金属体系提供了有前景的解决方向。",
-    "methods_zh": "摘要明确出现的方法包括：电沉积制备手性编码金属表面；溶致液晶模板法构建介孔结构；手性分子印迹引入手性识别位点；脉冲电合成；自组装单层保护手性印迹金属表面；对映选择性电合成与多相催化测试；流动体系兼容性评估；以及构建手性金属微泳器自主系统。摘要未报告具体电解液、电位、温度及表征手段细节。",
-    "relevance_zh": "该综述与介孔材料、自组装技术及电化学合成主线高度相关，其溶致液晶模板、手性分子印迹与电沉积结合的策略对框架材料组装及手性介孔电极设计具有方法学参考价值。局限在于摘要未报告具体材料组成、孔结构参数及稳定性定量数据。建议全文精读以获取可迁移的合成与表征细节。",
-    "evidence_note_zh": "本解读仅依据提供的题目与摘要，属于摘要级解读。摘要未报告具体电解液组成、电沉积参数、孔结构参数、表征手段及稳定性定量数据，这些关键细节仍需全文核查。",
-    "key_findings_zh": [
-      "通过溶致液晶模板与手性分子印迹电沉积，可制备具有手性识别位点的手性编码介孔Pt或Pt–Ir电极，实现无配体对映选择性转化。",
-      "手性界面可实现高对映选择性电合成，ee最高达95%，并具有优异耐久性。",
-      "脉冲电合成与自组装单层保护手性印迹金属表面等策略可进一步提升对映体过量。",
-      "该概念可拓展至多相催化合成药物相关手性分子，并兼容流动体系；手性金属微泳器可结合自推进与对映选择性催化实现自混合。"
     ]
   }
 ]
