@@ -1,5 +1,746 @@
 [
   {
+    "date": "2026-12-09",
+    "search_start": "2026-12-07",
+    "generated_at": "2026-12-10T06:53:27Z",
+    "papers": [
+      {
+        "title": "Unveiling Structure−Performance Correlation of Block Copolymer-Templated Hierarchically Porous MOF Microspheres for Water Remediation",
+        "abstract": "Abstract Hierarchically porous metal-organic frameworks (MOFs) can mitigate mass transfer limitations of conventional microporous adsorbents. However, the correlation between hierarchical pores and adsorption performance remains insufficiently understood. Herein, a polystyrene-block-poly(acrylic acid) template is adopted to fabricate three hierarchically porous MOF microspheres, namely UiO-66-NH2, ZIF-67, and NH2-MIL-101(Fe). Beyond demonstrating synthetic universality, we correlate mesopore architecture with adsorption kinetics and capacity enhancement across these chemically distinct MOF systems. Three-stage diffusion analysis confirms that higher mesopore fractions reduce intraparticle diffusion resistance, accelerating adsorption rates and improving equilibrium capacities relative to pristine MOF nanoparticles. The hierarchically porous UiO-66-NH2 achieves uptakes of 512.1 mg/g for methylene blue and 543.3 mg/g for Congo red, while ZIF-67 and NH2-MIL-101(Fe) attain capacities of 175.1 mg/g for Cr(VI) and 357.2 mg/g for phosphate, respectively. Mechanistic studies reveal that mesoporous channels improve accessibility of internal active sites for diverse adsorption mechanisms, including hydrogen bonding, π−π stacking, electrostatic interaction, ligand exchange, and reduction. This work establishes a structure−performance correlation for mesoporous MOFs and provides practical guidelines for designing high-performance MOF adsorbents for water remediation.",
+        "authors": [
+          "Xiaoyan Qiu",
+          "Jin Yang",
+          "Shuangyi Fan",
+          "Yanwen Zhu",
+          "Huiqin Zhang",
+          "Haizhou Yu"
+        ],
+        "institutions": [],
+        "published": "2026-12-09",
+        "journal": "ACS Applied Materials &amp; Interfaces",
+        "doi": "10.1021/acsami.6c15822",
+        "url": "https://doi.org/10.1021/acsami.6c15822",
+        "sources": [
+          "Crossref"
+        ],
+        "arxiv_id": null,
+        "openalex_id": null,
+        "score": 62,
+        "scores": {
+          "topic": 29,
+          "method": 10,
+          "quality": 8,
+          "novelty": 8,
+          "network": 0,
+          "applied": 4,
+          "archive": 3,
+          "penalty": 0
+        },
+        "quality_tier": "strong",
+        "quality_hits": [
+          "ACS Applied Materials & Interfaces"
+        ],
+        "hits": {
+          "framework": [
+            "metal-organic frameworks",
+            "mof",
+            "mofs"
+          ],
+          "conductive": [],
+          "mesoporous": [
+            "hierarchically porous",
+            "mesoporous"
+          ],
+          "assembly": [
+            "block copolymer"
+          ],
+          "electrochemical": [],
+          "materials": [
+            "copolymer",
+            "mesoporous",
+            "porous"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中介孔化、组装与结晶，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "核心推荐",
+        "late_arrival": false,
+        "title_zh": "揭示嵌段共聚物模板化多级孔MOF微球的结构-性能相关性用于水修复",
+        "summary_zh": "采用PS-b-PAA模板制备三种多级孔MOF微球，系统关联介孔结构与吸附动力学和容量，证实较高介孔分数降低颗粒内扩散阻力，并给出多种污染物的高吸附容量。",
+        "research_details_zh": "研究针对传统微孔MOF吸附剂存在传质限制、且多级孔与吸附性能之间关联不清晰的问题，以聚苯乙烯-b-聚丙烯酸嵌段共聚物为模板，制备了UiO-66-NH2、ZIF-67和NH2-MIL-101(Fe)三种化学组成不同的多级孔MOF微球，以验证合成普适性。研究将介孔结构与吸附动力学和平衡容量增强进行关联，通过三阶段扩散分析评估颗粒内扩散阻力，并与原始MOF纳米颗粒对比。机理研究考察了介孔通道如何提升内部活性位点可及性，涉及氢键、π-π堆积、静电作用、配体交换和还原等多种吸附机制。该工作建立了介孔MOF的结构-性能相关性，为设计高性能水修复MOF吸附剂提供实践指导。",
+        "methods_zh": "摘要明确采用聚苯乙烯-b-聚丙烯酸嵌段共聚物作为模板制备多级孔MOF微球；以三阶段扩散分析评估吸附动力学与颗粒内扩散阻力；将多级孔MOF与原始MOF纳米颗粒进行吸附性能对比；机理研究涉及氢键、π-π堆积、静电作用、配体交换和还原等吸附机制的考察。具体表征手段与测试条件摘要未报告。",
+        "relevance_zh": "该文直接契合介孔材料与框架材料组装主线，以嵌段共聚物自组装模板构建多级孔MOF并建立介孔结构与吸附性能的定量关联，对介孔MOF吸附剂设计有实际参考价值。局限在于仅涉及水修复吸附场景，未涉及导电性或电化学合成。建议全文精读以核查孔结构参数与扩散分析细节。",
+        "evidence_note_zh": "本解读仅基于题目与摘要，属摘要级解读；模板分子量、介孔孔径与孔容、MOF微球尺寸、吸附测试条件、表征手段及扩散模型拟合参数等关键细节仍需全文核查。",
+        "key_findings_zh": [
+          "三阶段扩散分析证实较高介孔分数降低颗粒内扩散阻力，加快吸附速率并提高平衡容量（相对原始MOF纳米颗粒）。",
+          "多级孔UiO-66-NH2对亚甲基蓝和刚果红吸附量分别达512.1 mg/g和543.3 mg/g。",
+          "ZIF-67对Cr(VI)吸附量达175.1 mg/g，NH2-MIL-101(Fe)对磷酸盐吸附量达357.2 mg/g。",
+          "介孔通道提升内部活性位点可及性，涉及氢键、π-π堆积、静电作用、配体交换和还原等机制。"
+        ]
+      },
+      {
+        "title": "Reticular‐Engineering‐Guided Electron Relay Within Hydrogen‐Bonded Organic Frameworks for Photoenzymatic Catalysis With Cofactor Recycling",
+        "abstract": "ABSTRACT Hydrogen‐bonded organic frameworks (HOFs), featuring biocompatible supramolecular assembly, represent advantageous platforms for constructing integrated photoenzymatic catalytic systems. However, their inefficient regulation of charge transport severely limits solar‐to‐chemical energy conversion. To overcome this, we engineer an electron‐relay pathway along the HOF topology to accelerate electron transfer, thus enabling efficient photocatalytic cofactor regeneration and subsequent enzymatic reduction. Three organic building blocks performing light‐harvesting, electronic‐coupling, and single‐atom redox functions, respectively, are organized within a single crystalline HOF unit, establishing a tightly coupled, sequential charge‐transfer cascade at the molecular scale, reminiscent of that in natural photosystem I. The resulting PM3‐HOF‐Rh exhibits outstanding activity for regenerating bioactive nicotinamide cofactors (NAD(P)H), achieving a turnover frequency of 464.7 h −1 and an apparent quantum efficiency (AQE) of 25%, outperforming most previously reported photocatalysts. Furthermore, PM3‐HOF‐Rh enables in situ encapsulation of NADH‐ and NADPH‐dependent enzymes with full activity recovery. Under visible‐light irradiation, the two integrated photoenzymatic systems reduce CO 2 to formic acid and 4‐nitrophenol to 4‐aminophenol at rates of 2.71 and 43.3 mmol g −1 h −1 , respectively, while retaining up to 80% of their initial activity over 40 h of repeated uses. This work opens a new avenue for regulating electron transfer through reticular engineering in artificial photosynthesis.",
+        "authors": [
+          "Si Liu",
+          "Juanfang Ruan",
+          "Hongyi Xu",
+          "Shuting Li",
+          "Shery Chang",
+          "Haotian Wen",
+          "Aditya Rawal",
+          "Peiji Deng",
+          "Najam ul Hassan",
+          "Fengxia Wei",
+          "Stephanie A. Bird",
+          "Kang Liang"
+        ],
+        "institutions": [],
+        "published": "2026-12-09",
+        "journal": "Angewandte Chemie International Edition",
+        "doi": "10.1002/anie.4346892",
+        "url": "https://doi.org/10.1002/anie.4346892",
+        "sources": [
+          "Crossref",
+          "Crossref journal watch"
+        ],
+        "arxiv_id": null,
+        "openalex_id": null,
+        "score": 59,
+        "scores": {
+          "topic": 29,
+          "method": 2,
+          "quality": 15,
+          "novelty": 8,
+          "network": 0,
+          "applied": 2,
+          "archive": 3,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Angewandte Chemie International Edition"
+        ],
+        "hits": {
+          "framework": [
+            "hof",
+            "hofs",
+            "hydrogen-bonded organic frameworks"
+          ],
+          "conductive": [
+            "charge transport"
+          ],
+          "mesoporous": [],
+          "assembly": [
+            "assembly"
+          ],
+          "electrochemical": [],
+          "materials": [
+            "crystalline",
+            "supramolecular"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中导电/共轭框架、组装与结晶，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "核心推荐",
+        "late_arrival": false,
+        "title_zh": "网状工程引导的氢键有机框架内电子中继用于辅因子再生的光酶催化",
+        "summary_zh": "通过网状工程在HOF拓扑中构建电子中继通路，将光捕获、电子耦合与单原子氧化还原三种构筑单元集成于单一晶态HOF，实现高效NAD(P)H再生并耦合酶催化还原。",
+        "research_details_zh": "研究针对氢键有机框架电荷传输调控效率低、限制太阳能到化学能转化的问题，提出沿HOF拓扑构建电子中继路径以加速电子转移。设计上将分别执行光捕获、电子耦合和单原子氧化还原功能的三种有机构筑单元组织在单一晶态HOF单元内，在分子尺度建立紧密耦合的序列电荷转移级联，模拟天然光系统I。所得PM3-HOF-Rh用于再生生物活性烟酰胺辅因子NAD(P)H，并进一步实现NADH和NADPH依赖酶的原位封装与全活性恢复。在可见光照射下，两个集成光酶体系分别将CO2还原为甲酸、将4-硝基苯酚还原为4-氨基苯酚，并在40小时重复使用中保持初始活性。该工作为人工光合作用中通过网状工程调控电子转移开辟新途径。",
+        "methods_zh": "摘要明确采用网状工程策略，将光捕获、电子耦合和单原子氧化还原三种有机构筑单元组装于单一晶态HOF中构建电子中继通路；以PM3-HOF-Rh进行光催化辅因子NAD(P)H再生测试，测定转换频率与表观量子效率；将NADH和NADPH依赖酶原位封装于HOF中构建集成光酶体系，在可见光照射下测试CO2还原与4-硝基苯酚还原速率及重复使用稳定性。具体表征手段摘要未报告。",
+        "relevance_zh": "该文契合共轭/HOF框架材料与自组装主线，以超分子组装构建晶态HOF并引入拓扑级电子中继设计，对框架材料中电荷传输调控与光-酶耦合应用有参考价值。局限在于面向光催化而非电化学合成，导电性未涉及。建议全文精读以了解结构解析与电荷转移证据。",
+        "evidence_note_zh": "本解读仅基于题目与摘要，属摘要级解读；HOF晶体结构解析、构筑单元化学结构、电荷转移表征证据、酶封装方式及稳定性测试条件等关键细节仍需全文核查。",
+        "key_findings_zh": [
+          "PM3-HOF-Rh再生NAD(P)H的转换频率达464.7 h−1，表观量子效率为25%，优于多数已报道光催化剂。",
+          "可见光下集成光酶体系还原CO2产甲酸速率2.71 mmol g−1 h−1，还原4-硝基苯酚产4-氨基苯酚速率43.3 mmol g−1 h−1。",
+          "两个光酶体系在40小时重复使用中保持高达80%的初始活性。",
+          "三种功能构筑单元在单一晶态HOF内形成紧密耦合的序列电荷转移级联，模拟光系统I。"
+        ]
+      },
+      {
+        "title": "Covalent Organic Framework Integration Regulates Active Hydrogen for Selective Urea Electrosynthesis",
+        "abstract": "ABSTRACT Electrocatalytic urea synthesis from nitrate and CO 2 relies on the generation and utilization of active hydrogen (*H) to enable nitrogen hydrogenation and subsequent C─N coupling. Insufficient *H restricts the formation of nitrogen intermediates, whereas excessive *H promotes parasitic hydrogen evolution and nitrate overreduction to ammonia. Here, we develop a bipyridine‐containing covalent organic framework (COF)‐integrated CuPdRu 0.5 catalyst to construct a coordinating interfacial microenvironment for regulating *H‐mediated reaction pathways. The catalyst contains CuPd alloy and Ru‐rich domains integrated within the COF, in which Ru provides favorable adsorption sites for H 2 O and NO 3 − , bipyridine regulates *H adsorption, and CuPd promotes the retention and conversion of CO 2 ‐derived intermediates. Density functional theory (DFT) calculations reveal that COF incorporation decreases the free‐energy changes of water dissociation and C─N coupling from 0.47 to 0.03 eV and from 2.45 to 1.11 eV, respectively. Electrochemical *H adsorption measurements, electron paramagnetic resonance spectroscopy, and operando spectroscopic analyses collectively indicate enhanced matching between *H availability and intermediate consumption, suppressing H 2 and NH 3 formation. Consequently, CuPdRu 0.5 /COF delivers a urea yield rate of 215.9 mmol g cat. −1 h −1 and a Faradaic efficiency of 75.2%. This work establishes COF‐mediated hydrogen microenvironment regulation as a strategy for selective electrochemical urea synthesis.",
+        "authors": [
+          "Jian Guan",
+          "Hang Zhou",
+          "Zejiang Huang",
+          "Jihong Xu",
+          "Zhenhua Dai",
+          "Jingyi Pang",
+          "Yingli Shi",
+          "Shuchen Wang",
+          "Shifa Zhong",
+          "Hejie Qin",
+          "Xuelu Wang",
+          "Xiaohong Guan"
+        ],
+        "institutions": [],
+        "published": "2026-12-09",
+        "journal": "Angewandte Chemie",
+        "doi": "10.1002/ange.3269467",
+        "url": "https://doi.org/10.1002/ange.3269467",
+        "sources": [
+          "Crossref"
+        ],
+        "arxiv_id": null,
+        "openalex_id": null,
+        "score": 49,
+        "scores": {
+          "topic": 18,
+          "method": 5,
+          "quality": 15,
+          "novelty": 6,
+          "network": 0,
+          "applied": 3,
+          "archive": 2,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Angewandte Chemie"
+        ],
+        "hits": {
+          "framework": [
+            "cof",
+            "covalent organic framework"
+          ],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [],
+          "electrochemical": [
+            "electrosynthesis"
+          ],
+          "materials": []
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中电化学合成，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "核心推荐",
+        "late_arrival": false,
+        "title_zh": "共价有机框架集成调控活性氢用于选择性尿素电合成",
+        "summary_zh": "构建含联吡啶COF集成的CuPdRu0.5催化剂调控界面*H微环境，DFT与谱学证据表明COF降低水解离与C-N偶联能垒，抑制副反应，实现高尿素产率与法拉第效率。",
+        "research_details_zh": "研究针对硝酸盐与CO2电催化合成尿素中活性氢*H供需失衡的问题：*H不足限制氮中间体形成，*H过量则促进析氢和硝酸盐过还原产氨。设计上将含联吡啶的共价有机框架与CuPdRu0.5催化剂集成，构建协调界面微环境以调控*H介导的反应路径。催化剂中CuPd合金与富Ru域集成于COF内：Ru提供H2O和NO3−的有利吸附位点，联吡啶调控*H吸附，CuPd促进CO2衍生中间体的保留与转化。DFT计算揭示COF引入使水解离和C-N偶联的自由能变化分别从0.47 eV降至0.03 eV、从2.45 eV降至1.11 eV。电化学*H吸附测量、电子顺磁共振谱和原位谱学分析共同表明*H供给与中间体消耗匹配增强，抑制H2和NH3生成。该工作确立了COF介导的氢微环境调控作为选择性电合成尿素的策略。",
+        "methods_zh": "摘要明确采用含联吡啶COF与CuPdRu0.5催化剂集成构建界面微环境；通过密度泛函理论计算水解离与C-N偶联的自由能变化；采用电化学*H吸附测量、电子顺磁共振谱和原位谱学分析表征*H行为与中间体；在电催化条件下测试尿素产率与法拉第效率。具体合成步骤、COF结构表征与电解池条件摘要未报告。",
+        "relevance_zh": "该文契合共轭COF框架材料与电化学合成主线，以COF集成调控电催化界面*H微环境，展示了框架材料在选择性电合成中的界面调控作用，DFT与谱学证据较完整。局限在于聚焦尿素电合成，未涉及介孔结构或导电MOF。建议全文精读以核查COF结构与活性位点证据。",
+        "evidence_note_zh": "本解读仅基于题目与摘要，属摘要级解读；COF合成与结构表征、催化剂制备细节、电解池与测试条件、DFT模型及谱学归属等关键细节仍需全文核查。",
+        "key_findings_zh": [
+          "CuPdRu0.5/COF的尿素产率达215.9 mmol g cat.−1 h−1，法拉第效率为75.2%。",
+          "DFT计算表明COF引入使水解离自由能变化从0.47 eV降至0.03 eV，C-N偶联从2.45 eV降至1.11 eV。",
+          "电化学*H吸附测量、EPR和原位谱学共同表明*H供给与中间体消耗匹配增强，抑制H2和NH3生成。",
+          "Ru提供H2O和NO3−吸附位点，联吡啶调控*H吸附，CuPd促进CO2衍生中间体保留与转化。"
+        ]
+      },
+      {
+        "title": "Acid–Base Hydrogen‐Bonded Organic Frameworks for Orbital Interaction‐Driven Metal Ion Capture",
+        "abstract": "ABSTRACT In the field of indium ion (In(III)) separation, chemical adsorption is a core approach for capturing indium ions from dilute solution, yet the precise orbital interaction mechanism between ions and ligands still requires further investigation. Herein, a series of hydrogen‐bonded organic frameworks (HOFs) were constructed via acid–base hydrogen‐bond self‐assembly. Electron‑donating microenvironment on acid–base pairs were precisely modulated based on the distinct electronic configuration of ─COOH, ─SO 3 H, and ─PO 3 H 2 groups. Hydrogen bond within ─NH 2 /─PO 3 H 2 pair induces electron transfer from basic to acidic site, asymmetrically distorting N electron cloud toward O site and creating an electron‑enriched O center, which synergistically enhance orbital overlap with metal ion. The multidentate N/O donor site achieves favorable geometric and energetic orbital interactions with high‑lying empty 5s/5p orbitals of In(III) (capacity: 286.7 mg g− 1 ). In contrast, the outer empty orbitals of competing ions exhibit poor orbital interactions with the σ‑donating orbitals of N/O sites in energy level and symmetry, which precludes effective orbital overlap and leads to weak adsorption. Consequently, excellent selectivities ( β In/Zn = 476.3, β In/Cu = 423.3, and β In/Fe = 381.7) are achieved by TAB‐DP. And In(III) purity reaches 98.6% after third‐level adsorption. Such orbital‐interaction‐based specific adsorption presents a universal theoretical foundation for metal ion separation.",
+        "authors": [
+          "Tong Wu",
+          "Weijie Kou",
+          "Dalong Tan",
+          "Yilin Jia",
+          "Ming Qiu",
+          "Guoli Zhou",
+          "Shaofei Wang",
+          "Jingtao Wang"
+        ],
+        "institutions": [],
+        "published": "2026-12-08",
+        "journal": "Angewandte Chemie",
+        "doi": "10.1002/ange.9611762",
+        "url": "https://doi.org/10.1002/ange.9611762",
+        "sources": [
+          "Crossref"
+        ],
+        "arxiv_id": null,
+        "openalex_id": null,
+        "score": 49,
+        "scores": {
+          "topic": 18,
+          "method": 6,
+          "quality": 15,
+          "novelty": 6,
+          "network": 0,
+          "applied": 2,
+          "archive": 2,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Angewandte Chemie"
+        ],
+        "hits": {
+          "framework": [
+            "hofs",
+            "hydrogen-bonded organic frameworks"
+          ],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [
+            "assembly",
+            "self assembly",
+            "self-assembly"
+          ],
+          "electrochemical": [],
+          "materials": []
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "核心推荐",
+        "late_arrival": true,
+        "title_zh": "酸碱氢键有机框架用于轨道相互作用驱动的金属离子捕获",
+        "summary_zh": "通过酸碱氢键自组装构建系列HOFs，利用—NH2/—PO3H2氢键诱导电子转移形成富电子O中心，增强与In(III)空5s/5p轨道的重叠，实现高容量286.7 mg g−1及高选择性吸附分离。",
+        "research_details_zh": "研究针对稀溶液中In(III)的化学吸附分离中离子与配体间轨道相互作用机制不明确的问题，构建了一系列氢键有机框架（HOFs）。设计策略基于—COOH、—SO3H和—PO3H2基团不同的电子构型，精确调控酸碱对上的给电子微环境。摘要指出—NH2/—PO3H2对之间的氢键诱导电子从碱性位点向酸性位点转移，使N电子云不对称地向O位点畸变，形成富电子的O中心，从而协同增强与金属离子的轨道重叠。多齿N/O给体位点与In(III)的高能空5s/5p轨道实现有利的几何与能量轨道相互作用，容量达286.7 mg g−1。竞争离子的外层空轨道与N/O位点的σ给体轨道在能级和对称性上匹配较差，无法有效轨道重叠，导致弱吸附。TAB-DP实现βIn/Zn=476.3、βIn/Cu=423.3、βIn/Fe=381.7的高选择性，三级吸附后In(III)纯度达98.6%。该工作为基于轨道相互作用的特异性吸附提供了普适理论基础。",
+        "methods_zh": "摘要明确出现的方法包括：通过酸碱氢键自组装构建系列HOFs；基于—COOH、—SO3H、—PO3H2基团调控酸碱对给电子微环境；采用TAB-DP进行In(III)吸附与选择性测试；通过多级（三级）吸附评估纯度；以选择性系数（βIn/Zn、βIn/Cu、βIn/Fe）评价分离性能。摘要未报告具体的表征手段、吸附实验条件及轨道相互作用的理论计算方法。",
+        "relevance_zh": "该工作直接契合氢键有机框架（HOF）自组装主线，并展示酸碱对电子微环境调控与轨道相互作用机制在金属离子分离中的应用，对框架材料的功能化设计有参考价值。其定量容量与选择性数据明确，机制论述聚焦轨道重叠，值得全文精读以核查表征与计算细节；但摘要未涉及介孔或导电性，与介孔导电MOF主线关联有限。",
+        "evidence_note_zh": "本解读仅基于题目与摘要，属摘要级信息。HOFs的具体结构、孔结构、表征手段、吸附实验条件、轨道相互作用的理论计算细节及循环稳定性等关键信息仍需全文核查。",
+        "key_findings_zh": [
+          "—NH2/—PO3H2氢键诱导电子从碱性位点向酸性位点转移，形成富电子O中心，增强与In(III)的轨道重叠",
+          "TAB-DP对In(III)吸附容量达286.7 mg g−1",
+          "选择性系数βIn/Zn=476.3、βIn/Cu=423.3、βIn/Fe=381.7，三级吸附后In(III)纯度98.6%",
+          "竞争离子因外层空轨道与N/O σ给体轨道在能级和对称性上不匹配而吸附较弱"
+        ]
+      },
+      {
+        "title": "Heterocyclic Nitrogen Microenvironment Engineering in Covalent Organic Frameworks for Enhanced Electrochemical Activity",
+        "abstract": "ABSTRACT Electrochemical synthesis of hydrogen peroxide (H 2 O 2 ) via the two‐electron oxygen reduction reaction (2e − ORR) represents a sustainable alternative to the energy‐intensive anthraquinone process, yet remains limited by inefficient charge‐transfer kinetics and poor selectivity. Here, we report a series of isomorphic N‐heterocyclic covalent organic frameworks (COFs) with precisely engineered nitrogen microenvironments to regulate electronic structures at the atomic level. Systematic incorporation of benzene, pyridazine, and tetrazine units progressively modulates the electronic landscape, leading to enhanced charge delocalization, reduced local electron attachment energy, and optimized adsorption energetics for key intermediates. Mechanistic studies reveal that nitrogen incorporation induces an edge‐to‐center charge redistribution in the ground state, which propagates into directional charge separation and facilitates efficient electron transport for selective 2e − ORR. As a result, the tetrazine‐based COF achieves a high H 2 O 2 yield rate of 22.8 mol g −1 h −1 and a Faradaic efficiency of 91.5% at a current density of 200 mA cm −2 , outperforming most reported COF‐based and metal‐free catalysts. This work establishes a direct structure–electronic structure–reactivity relationship and provides a general strategy for designing high‐performance COF electrocatalysts.",
+        "authors": [
+          "Yuqiang Huang",
+          "Yongxuan Jiang",
+          "Zhao Qiao",
+          "Changqing Li",
+          "Siliu Lyu",
+          "Jingjing Jiang",
+          "Yucheng Jin",
+          "Jikuan Qiu",
+          "Jingwei Tao",
+          "Zhongping Li",
+          "Jong‐Beom Baek"
+        ],
+        "institutions": [],
+        "published": "2026-12-08",
+        "journal": "Angewandte Chemie International Edition",
+        "doi": "10.1002/anie.3515340",
+        "url": "https://doi.org/10.1002/anie.3515340",
+        "sources": [
+          "Crossref journal watch"
+        ],
+        "score": 49,
+        "scores": {
+          "topic": 18,
+          "method": 5,
+          "quality": 15,
+          "novelty": 6,
+          "network": 0,
+          "applied": 3,
+          "archive": 2,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Angewandte Chemie International Edition"
+        ],
+        "hits": {
+          "framework": [
+            "cof",
+            "cofs",
+            "covalent organic frameworks"
+          ],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [],
+          "electrochemical": [
+            "electrochemical synthesis"
+          ],
+          "materials": []
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中电化学合成，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "核心推荐",
+        "late_arrival": true,
+        "title_zh": "共价有机框架中杂环氮微环境工程增强电化学活性",
+        "summary_zh": "构建苯、哒嗪、四嗪系列同构N-杂环COFs，逐步调控氮微环境以优化电子结构与中间体吸附，四嗪基COF在200 mA cm−2下实现H2O2产率22.8 mol g−1 h−1、法拉第效率91.5%。",
+        "research_details_zh": "研究针对2e− ORR电合成H2O2中电荷转移动力学低效和选择性差的问题，报道了一系列同构N-杂环共价有机框架（COFs），在原子水平精确工程化氮微环境以调控电子结构。设计策略为系统引入苯、哒嗪和四嗪单元，逐步调制电子景观，增强电荷离域、降低局部电子附着能并优化关键中间体的吸附能学。机理研究揭示氮引入在基态诱导边缘到中心的电荷重分布，并传播为定向电荷分离，促进选择性2e− ORR的高效电子传输。结果四嗪基COF在200 mA cm−2电流密度下实现22.8 mol g−1 h−1的高H2O2产率和91.5%的法拉第效率，优于多数已报道的COF基及无金属催化剂。该工作建立了直接的结构—电子结构—反应性关系，为设计高性能COF电催化剂提供了通用策略。",
+        "methods_zh": "摘要明确出现的方法包括：合成苯、哒嗪、四嗪系列同构N-杂环COFs；系统引入不同氮杂环单元调控电子结构；机理研究揭示基态电荷重分布与定向电荷分离；在200 mA cm−2电流密度下测试2e− ORR的H2O2产率与法拉第效率。摘要未报告具体合成条件、表征手段及电化学测试装置细节。",
+        "relevance_zh": "该工作契合共轭COF与电化学合成主线，展示氮微环境工程调控电子结构—反应性关系的策略，对COF电催化剂设计有直接参考价值。定量性能数据明确且性能突出，值得全文精读以核查合成、表征与机理证据；但摘要未涉及介孔结构或导电MOF，与介孔导电MOF主线关联有限。",
+        "evidence_note_zh": "本解读仅基于题目与摘要，属摘要级信息。COFs的具体结构、合成条件、表征手段、电化学测试细节、稳定性及机理验证方法等关键信息仍需全文核查。",
+        "key_findings_zh": [
+          "氮引入在基态诱导边缘到中心的电荷重分布，传播为定向电荷分离，促进选择性2e− ORR电子传输",
+          "四嗪基COF在200 mA cm−2下H2O2产率达22.8 mol g−1 h−1，法拉第效率91.5%",
+          "苯、哒嗪、四嗪单元的逐步引入增强电荷离域、降低局部电子附着能并优化中间体吸附能学",
+          "性能优于多数已报道的COF基及无金属催化剂"
+        ]
+      },
+      {
+        "title": "Microscopic light-emitting diode integration by fluidic self-assembly",
+        "abstract": "Abstract Next-generation semiconductor technologies increasingly demand massively parallel assembly methods that can integrate discrete microscopic chiplets with high throughput, precision and scalability 1,2 . Fluidic self-assembly (FSA) 3 has emerged as a powerful candidate for parallel integration 4 , yet its application has remained limited to chiplets larger than several tens of micrometres. Here we present the FSA of microscopic light-emitting diodes (microLEDs) onto molten-solder-based receptor arrays, in which the chiplets attach, self-align and form electrical connections autonomously. MicroLEDs with dimensions 18 × 18 × 2 µm 3 are assembled with a 99.77% yield and at rates exceeding 12,000 chiplets per minute, reaching 99.92% at 75 s. These metrics push FSA into the deep microscale by achieving dimensions five and twelve times smaller in area and volume, respectively, than previous records 5 . Three mutually necessary criteria define the operational window for high-yield assembly, each addressing a distinct challenge inherent to this scale. First, a mobile slurry of chiplets maximizes efficient chiplet–receptor interaction across the solder bumps. Second, precisely tuned acid concentration in the fluidic transfer medium enables reliable solder wetting and attachment. Third, a 20-fold suppression of oxidation is essential, as oxide growth kinetics increasingly outcompete solder wetting at the microscale. Device functionality is validated through a self-assembled microLED display with a transparent top electrode. Ultimately, these results demonstrate massively parallel assembly of truly microscopic chiplets at scales previously inaccessible, opening new pathways for emerging photonic and semiconductor integration technologies.",
+        "authors": [
+          "Alper K. Soydan",
+          "Nishchay A. Isaac",
+          "Guru A. Kambala",
+          "Christoph Baumer",
+          "Katharina Freiberg",
+          "Mohammad S. B. Arif",
+          "Soumya Biswas",
+          "Arka Mukherjee",
+          "Stephanie Lippmann",
+          "Andreas Bund",
+          "Heiko O. Jacobs"
+        ],
+        "institutions": [],
+        "published": "2026-12-09",
+        "journal": "Nature",
+        "doi": "10.1038/s41586-026-11402-w",
+        "url": "https://doi.org/10.1038/s41586-026-11402-w",
+        "sources": [
+          "Crossref",
+          "Crossref journal watch"
+        ],
+        "arxiv_id": null,
+        "openalex_id": null,
+        "score": 37,
+        "scores": {
+          "topic": 6,
+          "method": 6,
+          "quality": 15,
+          "novelty": 6,
+          "network": 0,
+          "applied": 2,
+          "archive": 2,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Nature"
+        ],
+        "hits": {
+          "framework": [],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [
+            "assembly",
+            "self assembly",
+            "self-assembly"
+          ],
+          "electrochemical": [],
+          "materials": [
+            "oxide"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "拓展推荐",
+        "late_arrival": false,
+        "title_zh": "流体自组装实现微发光二极管集成",
+        "summary_zh": "利用熔融焊料受体阵列的流体自组装，将18×18×2 µm3微LED以99.77%良率、超12000颗/分钟速率组装并自主形成电连接，验证了自组装microLED显示器功能。",
+        "research_details_zh": "研究针对下一代半导体技术对高吞吐、高精度、可扩展的大规模并行组装方法的需求，提出将 microscopic light-emitting diodes（microLEDs）流体自组装（FSA）到基于熔融焊料的受体阵列上，芯片自主附着、自对准并形成电连接。设计策略围绕三个相互必要的标准界定高良率组装的操作窗口：第一，可移动的芯片浆料最大化芯片与焊料凸点间受体相互作用；第二，精确调节流体转移介质中的酸浓度以实现可靠焊料润湿与附着；第三，必需实现20倍氧化抑制，因为微尺度下氧化物生长动力学日益超过焊料润湿。结果18×18×2 µm3的microLEDs以99.77%良率组装，速率超过每分钟12000颗芯片，75秒时达99.92%，面积和体积分别比先前记录小五倍和十二倍。通过带透明顶部电极的自组装microLED显示器验证了器件功能。该结果将FSA推进到深微尺度，为光子与半导体集成技术开辟新途径。",
+        "methods_zh": "摘要明确出现的方法包括：流体自组装（FSA）将microLEDs组装到熔融焊料基受体阵列；使用可移动芯片浆料；调节流体转移介质中的酸浓度以控制焊料润湿；实现20倍氧化抑制；统计组装良率与速率；构建带透明顶部电极的自组装microLED显示器验证功能。摘要未报告具体焊料成分、酸种类与浓度数值及氧化抑制的实现手段。",
+        "relevance_zh": "该工作属自组装技术主线的拓展参考，展示流体自组装在深微尺度芯片集成中的高良率与高速率，其操作窗口三原则对自组装工艺设计有启发。但与介孔导电MOF、共轭框架材料及电化学合成主线关联较弱，摘要亦未涉及框架材料；对框架材料组装研究的直接价值有限，可按需选读。",
+        "evidence_note_zh": "本解读仅基于题目与摘要，属摘要级信息。焊料成分、酸种类与浓度、氧化抑制的具体实现、组装机理细节及器件性能参数等关键信息仍需全文核查。",
+        "key_findings_zh": [
+          "18×18×2 µm3 microLEDs以99.77%良率组装，速率超过12000颗/分钟，75秒时达99.92%",
+          "面积和体积分别比先前FSA记录小五倍和十二倍",
+          "高良率组装依赖三个相互必要条件：可移动芯片浆料、精确调节的酸浓度、20倍氧化抑制",
+          "通过带透明顶部电极的自组装microLED显示器验证器件功能"
+        ]
+      },
+      {
+        "title": "From Imaging to Phase and Property Engineering: Liquid‐Phase Electron Microscopy and Machine Learning of Nanoparticle Superlattices",
+        "abstract": "ABSTRACT Over decades of advancement, liquid‐phase transmission electron microscopy (TEM) has become the gold standard for imaging the reaction, interaction, self‐assembly, and performance of nanoscale objects, such as nanoparticles (NPs), proteins, polymers, micelles, and catalysts. Herein, we examine the application of liquid‐phase TEM to investigate NP superlattices whose functionality depends on their architecture for plasmonic, catalytic, and phononic properties. These systems encompass fundamental concepts of energetics, such as diffusion, interaction, and free energy at the nanoscale, which are often too expensive to predict using atomistic simulations and too convoluted for coarse‐grained modeling. Liquid‐phase TEM has emerged to address these challenges through real‐time imaging of NP dynamics in liquids. In this review, we share a much needed and timely evaluation of efforts to investigate the fundamental dynamics of NP motion before, during, and after self‐assembly. These physical properties underpin the symmetry, size, surface morphology, defect density, interfacial stiffness, and phonon dispersions of NP superlattices. We also summarize the rapidly expanding integration of machine learning (ML) approaches and conclude by outlining opportunities for non‐close‐packed, field‐driven, programmable NP superlattices, and autonomous liquid‐phase TEM experiments to push for next‐generation phase and property‐engineered nanomaterials.",
+        "authors": [
+          "Zuochen Wang",
+          "Jiahui Li",
+          "Xingzhi Wang",
+          "Erik Luijten",
+          "Qian Chen"
+        ],
+        "institutions": [],
+        "published": "2026-12-09",
+        "journal": "Advanced Materials",
+        "doi": "10.1002/adma.202523694",
+        "url": "https://doi.org/10.1002/adma.202523694",
+        "sources": [
+          "Crossref journal watch"
+        ],
+        "score": 37,
+        "scores": {
+          "topic": 6,
+          "method": 6,
+          "quality": 15,
+          "novelty": 6,
+          "network": 0,
+          "applied": 2,
+          "archive": 2,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Advanced Materials"
+        ],
+        "hits": {
+          "framework": [],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [
+            "assembly",
+            "self assembly",
+            "self-assembly"
+          ],
+          "electrochemical": [],
+          "materials": [
+            "nanomaterials",
+            "nanoparticle"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "拓展推荐",
+        "late_arrival": false,
+        "title_zh": "从成像到相与性质工程：纳米颗粒超晶格的液相电子显微镜与机器学习",
+        "summary_zh": "该综述系统评估液相透射电子显微镜在纳米颗粒超晶格自组装动力学研究中的应用，涵盖组装前后颗粒运动、对称性、缺陷与声子色散等结构-性质关联，并总结机器学习方法的快速扩展，展望非密堆积、场驱动、可编程超晶格及自主液相TEM实验。",
+        "research_details_zh": "研究问题聚焦于纳米颗粒超晶格的功能依赖其架构，而其组装过程中的能量学（扩散、相互作用、自由能）在纳米尺度上既难以用原子模拟预测，又过于复杂难以粗粒化建模。材料体系为纳米颗粒超晶格，面向等离激元、催化和声子性质。设计策略是借助液相透射电子显微镜对液体中纳米颗粒动力学进行实时成像，以弥补模拟与建模的不足。研究过程为综述性梳理：考察液相TEM在超晶格研究中的应用，评估自组装前、中、后颗粒运动基本动力学的研究工作，并将这些物理性质与超晶格的对称性、尺寸、表面形貌、缺陷密度、界面刚度和声子色散相关联；同时总结机器学习方法的整合进展。意义在于提出非密堆积、场驱动、可编程超晶格及自主液相TEM实验的发展方向，推动下一代相与性质工程纳米材料。",
+        "methods_zh": "摘要明确出现的方法为液相透射电子显微镜实时成像，用于观测液体中纳米颗粒的动力学过程；同时提及原子模拟与粗粒化建模作为对照背景，以及机器学习方法的整合。摘要未报告具体的合成方法、表征参数或性能测试数值。",
+        "relevance_zh": "该综述与自组装技术及框架材料组装主线相关，提供纳米颗粒超晶格组装动力学的实时成像视角与机器学习整合思路，对理解组装-结构-性质关系有方法学参考价值。但其对象为纳米颗粒超晶格而非MOF/COF/HOF框架，且为综述而非原始实验，与介孔导电框架主题的直接关联有限，建议按需选读组装表征与ML部分。",
+        "evidence_note_zh": "本条目为摘要级解读，仅依据题目与摘要。综述所涵盖的具体文献、液相TEM实验条件、ML模型细节、定量数据及所讨论超晶格体系的具体案例均需全文核查。",
+        "key_findings_zh": [
+          "液相TEM可实时成像液体中纳米颗粒在自组装前、中、后的动力学，用以研究扩散、相互作用与自由能等纳米尺度能量学问题",
+          "超晶格的对称性、尺寸、表面形貌、缺陷密度、界面刚度和声子色散等物理性质由上述组装动力学所支撑",
+          "机器学习方法在该领域的整合正快速扩展",
+          "未来机会包括非密堆积、场驱动、可编程纳米颗粒超晶格及自主液相TEM实验"
+        ]
+      },
+      {
+        "title": "Mesoporous Electron Transport Layer with Light‐Trapping Microstructures Enables Efficient n‐i‐p Perovskite Solar Cells",
+        "abstract": "ABSTRACT The construction of light‐trapping architectures represents a viable strategy to enhance light‐harvesting capability and power conversion efficiency of perovskite solar cells (PSCs). Here, we develop a mesoporous electron transport layer (ETL) integrated with laser‐scribed microstructures to enable simultaneous optimization of optical management and charge transport dynamics. This patterned hierarchical architecture tailors the surface topography of ETLs, enhances broadband light scattering and trapping, and mitigates optical reflection, thereby substantially boosting long‐wavelength photon absorption of PSCs. Furthermore, the constructed microstructures enlarge the interfacial contact area between ETL and perovskite photoactive layer, facilitating efficient charge extraction and suppressing detrimental charge recombination. Owing to the synergistic optimization of optical and electrical characteristics, the resulting air‐processed n‐i‐p PSCs deliver a power conversion efficiency of 26.9% (26.5% certified) and retain 97.1% of the initial efficiency after 1000 hrs of continuous 1‐sun light soaking at 45°C under ambient conditions (25% relative humidity, encapsulated devices). This work demonstrates that laser‐scribed microstructures allow co‐optimized optical management and charge dynamics, offering a scalable and practical pathway toward high‐efficiency perovskite photovoltaics.",
+        "authors": [
+          "Xinsheng Tang",
+          "Yangyang Liu",
+          "Tianxiao Liu",
+          "Lingyuan Wang",
+          "Xiaodong Hu",
+          "Yu Zhao",
+          "Zilong Wang",
+          "Zonglong Zhu",
+          "Shangshang Chen"
+        ],
+        "institutions": [],
+        "published": "2026-12-09",
+        "journal": "Advanced Functional Materials",
+        "doi": "10.1002/adfm.80171",
+        "url": "https://doi.org/10.1002/adfm.80171",
+        "sources": [
+          "Crossref journal watch"
+        ],
+        "score": 37,
+        "scores": {
+          "topic": 12,
+          "method": 4,
+          "quality": 8,
+          "novelty": 8,
+          "network": 0,
+          "applied": 2,
+          "archive": 3,
+          "penalty": 0
+        },
+        "quality_tier": "strong",
+        "quality_hits": [
+          "Advanced Functional Materials"
+        ],
+        "hits": {
+          "framework": [],
+          "conductive": [
+            "charge transport"
+          ],
+          "mesoporous": [
+            "mesoporous"
+          ],
+          "assembly": [],
+          "electrochemical": [],
+          "materials": [
+            "mesoporous"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中介孔化、导电/共轭框架，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "拓展推荐",
+        "late_arrival": false,
+        "title_zh": "具有陷光微结构的介孔电子传输层实现高效n-i-p钙钛矿太阳能电池",
+        "summary_zh": "该工作将激光刻蚀微结构集成于介孔电子传输层，协同优化光学管理与电荷传输动力学，增强宽带光散射与长波长光子吸收并扩大界面接触，使空气环境制备的n-i-p钙钛矿电池效率达26.9%（认证26.5%），1000小时光照后保持初始效率97.1%。",
+        "research_details_zh": "研究问题是如何在钙钛矿太阳能电池中同时优化光管理与电荷传输动力学以提升光捕获与效率。材料体系为介孔电子传输层与钙钛矿光活性层构成的n-i-p器件。设计策略是构建集成激光刻蚀微结构的介孔电子传输层，形成图案化分级架构：一方面调控电子传输层表面形貌，增强宽带光散射与陷光并抑制光学反射，从而提升长波长光子吸收；另一方面微结构扩大电子传输层与钙钛矿层间界面接触面积，促进电荷提取并抑制有害电荷复合。研究过程为制备该图案化介孔电子传输层并构筑空气环境加工的n-i-p钙钛矿电池，评估光学与电学协同优化效果及器件稳定性。意义在于证明激光刻蚀微结构可实现光学管理与电荷动力学的协同优化，为高效钙钛矿光伏提供可扩展且实用的路径。",
+        "methods_zh": "摘要明确出现的方法包括：构建集成激光刻蚀微结构的介孔电子传输层、空气环境加工n-i-p钙钛矿太阳能电池、光电转换效率测试（含认证效率）、以及45°C、25%相对湿度、1个太阳连续光照1000小时的封装器件稳定性测试。摘要未报告具体的激光刻蚀参数、介孔材料组成、其他表征手段与详细测试条件。",
+        "relevance_zh": "该工作与介孔材料主线直接相关，展示介孔电子传输层结合激光刻蚀微结构实现光学管理与电荷传输协同优化的策略，其分级介孔架构与界面接触调控思路对介孔材料在能源器件中的结构设计有参考价值。但研究对象为钙钛矿光伏器件而非导电MOF/COF框架，与框架材料组装主题关联较弱，若关注介孔层结构-性能关系可精读。",
+        "evidence_note_zh": "本条目为摘要级解读，仅依据题目与摘要。介孔电子传输层的具体材料组成、激光刻蚀工艺参数、器件结构细节、表征数据及稳定性测试的完整条件均需全文核查。",
+        "key_findings_zh": [
+          "空气环境制备的n-i-p钙钛矿太阳能电池获得26.9%光电转换效率，认证效率为26.5%",
+          "封装器件在45°C、25%相对湿度环境条件下连续1个太阳光照1000小时后保持初始效率的97.1%",
+          "激光刻蚀微结构增强宽带光散射与陷光、抑制光学反射，提升长波长光子吸收",
+          "微结构扩大电子传输层与钙钛矿层界面接触面积，促进电荷提取并抑制电荷复合"
+        ]
+      },
+      {
+        "title": "Hydrochloric Acid Addition Order Driven Structural Diversification between {Dy12} Cage- and {Dy6} Macrocycle-Based Metal−Organic Frameworks with Distinct Single-Molecule Magnet Behaviors",
+        "abstract": "The order of addition is a fundamental operational variable in chemical synthesis, yet its role in directing the self-assembly pathways of lanthanide cluster-based metal−organic frameworks (cMOFs) and the resulting cluster nuclearity and framework topology remains largely unexplored. Herein, we demonstrate that a simple change in the sequence of acid introduction, using identical starting materials, leads to two distinct Dy-cMOFs with dramatically different structures and single-molecule magnet (SMM) behaviors. When hydrochloric acid is added after stirring, the oxamide ligand undergoes in situ decomposition to generate oxalate ions, which bridges Dy ions into a bilayer framework (cMOF-1). cMOF-1 features {Dy12} cage cluster units, each of which hosts one protonated cyclohexanediamine counterion within its cavity. In contrast, when acid is introduced prior to stirring, hydrolysis is largely suppressed, and most ligands remain intact and cooperate with the small amount of oxalate ions generated in situ to construct a 2D framework based on {Dy6} macrocyclic clusters (cMOF-2). Both cMOF-1 and cMOF-2 exhibit field-induced dual-relaxation behavior, with the highest effective energy barrier of 58.1 and 108.6 K, respectively. This work establishes the order of addition as a critical yet underappreciated synthetic parameter, demonstrating that precise manipulation of this simple procedural variable enables deliberate structural diversification in lanthanide cMOFs.",
+        "authors": [
+          "Han-Ting Yu",
+          "Jiahao Chen",
+          "Wenqin Deng",
+          "Shu‐Ying Luo",
+          "Qing‐Hu Teng",
+          "Kai Wang",
+          "Fu‐Pei Liang"
+        ],
+        "institutions": [
+          "Guilin University of Technology",
+          "Guilin University of Technology",
+          "Guilin University of Technology",
+          "Guilin University of Technology",
+          "Guilin University of Technology",
+          "Guilin University of Technology",
+          "Guilin University of Technology"
+        ],
+        "published": "2026-12-08",
+        "journal": "Crystal Growth & Design",
+        "doi": "10.1021/acs.cgd.6c00986",
+        "openalex_id": "https://openalex.org/W7248867486",
+        "url": "https://doi.org/10.1021/acs.cgd.6c00986",
+        "sources": [
+          "OpenAlex"
+        ],
+        "score": 34,
+        "scores": {
+          "topic": 18,
+          "method": 6,
+          "quality": 0,
+          "novelty": 6,
+          "network": 0,
+          "applied": 2,
+          "archive": 2,
+          "penalty": 0
+        },
+        "quality_tier": "standard",
+        "quality_hits": [],
+        "hits": {
+          "framework": [
+            "metal-organic frameworks"
+          ],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [
+            "assembly",
+            "self assembly",
+            "self-assembly"
+          ],
+          "electrochemical": [],
+          "materials": [
+            "materials"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "核心推荐",
+        "late_arrival": true,
+        "title_zh": "盐酸加入顺序驱动{Dy12}笼基与{Dy6}大环基金属有机框架的结构分化及其差异单分子磁行为",
+        "summary_zh": "该研究以相同原料仅改变盐酸加入顺序，经草酰胺配体原位分解生成草酸根，分别构筑含{Dy12}笼簇的双层框架cMOF-1与基于{Dy6}大环簇的二维框架cMOF-2，二者均表现场诱导双弛豫，有效能垒分别为58.1 K和108.6 K。",
+        "research_details_zh": "研究问题在于加料顺序这一基本操作变量如何导向镧系簇基金属有机框架的自组装路径、簇核数与框架拓扑，此前鲜有探索。材料体系为Dy基簇基金属有机框架（cMOFs），配体为草酰胺。设计策略是利用相同起始原料，仅改变盐酸引入顺序以调控配体原位水解程度：盐酸在搅拌后加入时，草酰胺配体原位分解生成草酸根，桥连Dy离子形成双层框架cMOF-1，其{Dy12}笼簇单元空腔内各容纳一个质子化环己二胺抗衡离子；盐酸在搅拌前加入时水解被大幅抑制，多数配体保持完整，与少量原位生成的草酸根共同构筑基于{Dy6}大环簇的二维框架cMOF-2。研究过程为两种cMOF的合成、结构解析与单分子磁行为测试。意义在于确立加料顺序为关键但被低估的合成参数，可通过精确操控该简单程序变量实现镧系cMOF的可控结构多样化。",
+        "methods_zh": "摘要明确出现的方法包括：以相同起始原料通过改变盐酸加入顺序进行溶剂热/溶液自组装合成两种Dy基cMOF；配体原位分解生成草酸根的原位反应策略；单晶结构解析以确定框架拓扑与簇核数（由结构描述推断）；以及单分子磁行为测试，获得场诱导双弛豫行为与有效能垒数值。摘要未报告具体合成温度、溶剂、表征仪器参数与磁测试条件。",
+        "relevance_zh": "该工作属于框架材料自组装主线，直接展示加料顺序这一操作变量对镧系簇基MOF自组装路径、簇核数与拓扑的调控能力，并关联单分子磁性质，对框架材料的可控组装与结构多样化研究有实际参考价值。其体系为Dy簇基cMOF，非介孔或导电框架，与介孔导电MOF主题关联有限，但组装调控策略值得精读。",
+        "evidence_note_zh": "本条目为摘要级解读，仅依据题目与摘要。具体合成条件、晶体学数据、磁弛豫机制的证据细节、配体分解机理及结构-磁性质关系的完整讨论均需全文核查。",
+        "key_findings_zh": [
+          "盐酸在搅拌后加入导致草酰胺配体原位分解生成草酸根，形成含{Dy12}笼簇单元的双层框架cMOF-1，每个笼腔内含一个质子化环己二胺抗衡离子",
+          "盐酸在搅拌前加入大幅抑制水解，多数配体保持完整，与少量原位草酸根构筑基于{Dy6}大环簇的二维框架cMOF-2",
+          "cMOF-1与cMOF-2均表现场诱导双弛豫行为，最高有效能垒分别为58.1 K和108.6 K",
+          "加料顺序被确立为调控镧系簇基MOF自组装路径、簇核数与框架拓扑的关键合成参数"
+        ]
+      },
+      {
+        "title": "Temperature‐ and Pressure‐Regulated Framework Breathing in a Dynamic MOF for Tunable Propyne/Propylene Separation",
+        "abstract": "ABSTRACT The adsorptive separation of propyne (C 3 H 4 ) from propylene (C 3 H 6 ) is of considerable importance for the production of polymer‐grade C 3 H 6 but remains challenging because of their closely similar physicochemical properties. Although adsorption performance can be optimized by varying temperature, repeated heating and cooling impose additional energy and operational costs. Here, we report a dynamic pillar‐layered metal–organic framework (MOF), BUT‐116, whose adsorption‐induced structural transformation can be regulated by either temperature or pressure. The framework's cooperative breathing alters its pore architecture and adsorption environment, thereby enabling external control over C 3 H 4 /C 3 H 6 separation. In breakthrough experiments, lowering the temperature extends the collection window for high‐purity C 3 H 6 from 21 to 102 min g −1 . More interestingly, under isothermal conditions, increasing the feed pressure from 0.1 to 0.3 MPa enlarges the collection window from 35 to 77 min g −1 . These results demonstrate that pressure‐regulated framework breathing provides an effective means of optimizing separation performance without changing the adsorbent composition or operating temperature, offering a promising strategy for developing adaptable and potentially more energy‐efficient adsorption processes.",
+        "authors": [
+          "Qiang Chen",
+          "Jia‐Lin Guo",
+          "Xue‐Qian Wu",
+          "Yi Li",
+          "Ze Chang",
+          "Mei‐Hui Yu",
+          "Tao Yu",
+          "Xian‐He Bu",
+          "Jian‐Rong Li"
+        ],
+        "institutions": [],
+        "published": "2026-12-08",
+        "journal": "Angewandte Chemie International Edition",
+        "doi": "10.1002/anie.2397182",
+        "url": "https://doi.org/10.1002/anie.2397182",
+        "sources": [
+          "Crossref journal watch"
+        ],
+        "score": 32,
+        "scores": {
+          "topic": 12,
+          "method": 0,
+          "quality": 15,
+          "novelty": 4,
+          "network": 0,
+          "applied": 0,
+          "archive": 1,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Angewandte Chemie International Edition"
+        ],
+        "hits": {
+          "framework": [
+            "metal organic framework",
+            "metal-organic framework",
+            "mof"
+          ],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [],
+          "electrochemical": [],
+          "materials": [
+            "polymer"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。",
+        "selection_tier": "高质量框架推荐",
+        "late_arrival": true,
+        "title_zh": "动态MOF中温度与压力调控的框架呼吸实现可调丙炔/丙烯分离",
+        "summary_zh": "报道柱层型动态MOF BUT-116，其吸附诱导结构转变可由温度或压力调控，框架协同呼吸改变孔结构与吸附环境，从而外部调控丙炔/丙烯分离。突破实验显示降温或升压均显著延长高纯丙烯收集窗口，为不改组成与温度条件下优化分离提供压力调控新策略。",
+        "research_details_zh": "研究问题是丙炔与丙烯物化性质相近，吸附分离困难，且依赖变温优化会带来反复升降温的额外能耗与操作成本。作者报道一种柱层型金属有机框架BUT-116，其吸附诱导的结构转变可由温度或压力调控。框架的协同呼吸改变孔结构和吸附环境，从而实现对丙炔/丙烯分离的外部控制。研究通过突破实验评估分离性能：降低温度将高纯丙烯收集窗口从21延长至102 min g−1；在等温条件下将进料压力从0.1提高到0.3 MPa，收集窗口从35扩大到77 min g−1。结果表明压力调控框架呼吸可在不改变吸附剂组成或操作温度的前提下优化分离性能，为开发适应性强且潜在更节能的吸附过程提供策略。",
+        "methods_zh": "摘要明确出现的方法是突破实验，用于评估丙炔/丙烯分离性能并测定高纯丙烯收集窗口；通过改变温度以及等温条件下改变进料压力来调控框架呼吸。摘要未报告具体合成方法、表征手段及吸附测试细节。",
+        "relevance_zh": "对框架材料组装与动态孔道调控主线有参考价值：展示通过外部刺激调控框架呼吸来调节分离性能，且强调不改组成与温度的压力调控路径，契合节能吸附过程需求。但该工作侧重气体分离应用，与介孔导电MOF、共轭框架或电化学合成关联有限；若关注动态MOF结构—分离性能关系值得精读，若聚焦导电或介孔组装则相关性一般。",
+        "evidence_note_zh": "本解读仅依据题目与摘要，属摘要级解读。BUT-116的具体组成与金属/配体、合成条件、结构表征证据、呼吸机制细节、吸附等温线、选择性数值、循环稳定性及突破实验条件等关键细节仍需全文核查。",
+        "key_findings_zh": [
+          "BUT-116为柱层型动态MOF，其吸附诱导结构转变可由温度或压力调控，协同呼吸改变孔结构与吸附环境。",
+          "突破实验中降低温度使高纯丙烯收集窗口由21延长至102 min g−1。",
+          "等温条件下进料压力由0.1升至0.3 MPa使收集窗口由35扩大至77 min g−1。",
+          "压力调控框架呼吸可在不改变吸附剂组成或操作温度下优化丙炔/丙烯分离性能。"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "search_start": "2026-12-06",
     "generated_at": "2026-12-09T02:38:09Z",
@@ -53904,226 +54645,6 @@
           "通过直接一步水热法成功合成了Ti-FDU-12，其具有高度有序的面心立方介孔结构，与FDU-12一致。",
           "钛负载量影响介观结构和织构性质，但有序框架得以保持；光谱表征确认钛物种掺入介孔二氧化硅基质，仅在最高钛负载量下出现部分锐钛矿相。",
           "Ti-FDU-12在苯乙烯氧化反应中表现出可测量的催化活性，产物分布依赖于钛含量。"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-08-31",
-    "generated_at": "2026-09-01T01:47:48Z",
-    "papers": [
-      {
-        "title": "Pseudocapacitive Charge‐Transfer Interface via Polyoxometalate‐Functionalized Mesoporous MOF for Highly Reliable and High‐Fidelity Bioelectronic Hydrogels",
-        "abstract": "ABSTRACT Soft bioelectronics require conductive hydrogels with balanced mechanical–electrical performance for high‐fidelity electrophysiological recording, yet conventional ones lack a balance between stretchability and electrochemical stability due to poor interfacial charge transfer. We present a molecularly engineered polyoxometalate‐functionalized mesoporous metal–organic framework (meso‐MOF@POM) nanoarchitecture that simultaneously reinforces the hydrogel network and enhances interfacial charge kinetics. The meso‐MOF serves as a hierarchical scaffold with multiscale channels for polymer anchoring, while the sub‐nanometer Keggin‐type POM layer creates abundant redox‐mediated electron transfer pathways. Upon integration of meso‐MOF@POM into a dual‐network poly(acrylic acid)/polyacrylamide hydrogel, the composite hydrogel enables high stretchability (&gt;1000% strain), minimal electrical creep (&lt;0.13% s −1 @100% strain), and good cyclic durability (&gt;3000 cycles). Crucially, the engineered organic–inorganic interface endows the hydrogel with excellent pseudocapacitive charge‐transfer kinetics, which achieves low skin–electrode impedance (64 kΩ at 1 Hz vs. 287 kΩ at 1 Hz for Ag/AgCl gel). As a result, the skin‐interfacing electrode enables high‐fidelity recording of on‐skin electrophysiological signals, including electrocardiogram, electromyogram, and electrooculogram, with an enhanced signal‐to‐noise ratio (e.g., 23.8 dB for ECG vs. 21.3 dB for Ag/AgCl gel). This work provides a novel fabrication strategy for highly conductive interfaces, enabling long‐term applications in wearable health monitors and human–machine interfaces.",
-        "authors": [
-          "Wenjie Dong",
-          "Chen Luan",
-          "Yao Dai",
-          "Jin Yang",
-          "Jiaqi Wang",
-          "Zhanqiang Liu",
-          "Huanqian Zhang",
-          "Ruijuan Qi",
-          "Dayong Ren",
-          "Ya Yan"
-        ],
-        "institutions": [],
-        "published": "2026-08-31",
-        "journal": "Advanced Materials",
-        "doi": "10.1002/adma.74792",
-        "url": "https://doi.org/10.1002/adma.74792",
-        "sources": [
-          "Crossref"
-        ],
-        "arxiv_id": null,
-        "openalex_id": null,
-        "score": 61,
-        "scores": {
-          "topic": 29,
-          "method": 4,
-          "quality": 15,
-          "novelty": 8,
-          "network": 0,
-          "applied": 2,
-          "archive": 3,
-          "penalty": 0
-        },
-        "quality_tier": "premium",
-        "quality_hits": [
-          "Advanced Materials"
-        ],
-        "hits": {
-          "framework": [
-            "metal organic framework",
-            "metal-organic framework",
-            "mof"
-          ],
-          "conductive": [
-            "conductive"
-          ],
-          "mesoporous": [
-            "mesoporous"
-          ],
-          "assembly": [],
-          "electrochemical": [],
-          "materials": [
-            "mesoporous",
-            "polymer"
-          ]
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "同时命中介孔化、导电/共轭框架，建议优先检查其合成路径与孔结构证据。",
-        "selection_tier": "核心推荐",
-        "title_zh": "多金属氧酸盐功能化介孔MOF构建赝电容电荷转移界面用于高可靠、高保真生物电子水凝胶",
-        "summary_zh": "本研究通过将多金属氧酸盐功能化介孔金属有机框架（meso-MOF@POM）集成到双网络水凝胶中，同时增强网络力学性能和界面电荷转移动力学。所得复合水凝胶兼具高拉伸性、低电蠕变和优异循环稳定性，并实现低皮肤-电极阻抗和高信噪比电生理信号记录，为软生物电子学提供新策略。",
-        "research_details_zh": "研究针对软生物电子学中导电水凝胶在拉伸性与电化学稳定性之间难以平衡的问题，提出分子工程化meso-MOF@POM纳米结构。介孔MOF作为具有多尺度通道的分级支架用于聚合物锚定，亚纳米Keggin型POM层提供丰富的氧化还原介导电子转移路径。将meso-MOF@POM集成到聚丙烯酸/聚丙烯酰胺双网络水凝胶中，形成有机-无机界面，赋予水凝胶赝电容电荷转移动力学。该设计旨在同时强化水凝胶网络并提升界面电荷动力学，实现高保真表皮电生理记录。研究过程涵盖材料合成、复合水凝胶制备、力学与电化学性能测试以及皮肤界面电生理信号记录，展示了该策略在可穿戴健康监测和人机接口中的长期应用潜力。",
-        "methods_zh": "摘要明确提及的方法包括：meso-MOF@POM纳米结构的分子工程化合成；将meso-MOF@POM集成到聚丙烯酸/聚丙烯酰胺双网络水凝胶中；力学性能测试（拉伸应变、电蠕变、循环耐久性）；电化学阻抗谱测量皮肤-电极阻抗；电生理信号记录（心电、肌电、眼电）及信噪比分析。",
-        "relevance_zh": "该研究直接契合介孔导电MOF及框架材料组装主线，展示了介孔MOF与POM协同构建导电界面的策略，对开发高性能生物电子水凝胶具有实际价值。摘要提供了明确的定量性能数据，但缺乏合成细节和长期稳定性数据，值得全文精读以获取完整实验条件与机制验证。",
-        "evidence_note_zh": "这是摘要级解读，关键细节如meso-MOF@POM的具体合成条件、POM负载量、水凝胶组分比例、阻抗测试条件及长期使用稳定性仍需全文核查。",
-        "key_findings_zh": [
-          "复合水凝胶实现高拉伸性（>1000%应变）、低电蠕变（<0.13% s⁻¹ @100%应变）和良好循环耐久性（>3000次循环）",
-          "皮肤-电极阻抗显著降低，1 Hz下为64 kΩ，而Ag/AgCl凝胶为287 kΩ",
-          "心电信号信噪比增强至23.8 dB，优于Ag/AgCl凝胶的21.3 dB",
-          "meso-MOF@POM的介孔支架与POM氧化还原层协同增强界面电荷转移动力学"
-        ]
-      },
-      {
-        "title": "Chiral Supramolecular Electrolyte Engineering Enables Ultra‐Long‐Cycling Aqueous Zinc‐Ion Batteries",
-        "abstract": "ABSTRACT The practical application of aqueous zinc‐ion batteries (AZIBs) is severely hampered by unregulated dendrite growth and parasitic hydrogen evolution reaction at Zn anodes. Electrolyte additive engineering affords a promising strategy. Herein, a bio‐derived composite additive is fabricated via intermolecular proton transfer between chitosan and L‐ascorbic acid, yielding chiral supramolecular associations supported by a rigid macromolecular backbone. Simulations and experiments verify a dual‐regulation mechanism: the chiral configuration enables stereoselective adsorption on Zn anodes, forming a protective interphase with ultralow lattice mismatch ( δ &lt; 20%) with the Zn (101) facet, which thermodynamically favors selective nucleation and simultaneously suppresses interfacial side reactions. Meanwhile, the chiral supramolecular associations form continuous polar channels, facilitating Zn 2+ desolvation by partially displacing coordinated water and reconstructing the hydrogen‐bonding network of the electrolyte, thereby inhibiting dendrite growth. Furthermore, the strong binding affinity between Zn 2+ and chiral polar groups further facilitates uniform Zn deposition kinetics. Consequently, Zn//Zn symmetric cells achieve an ultralong cycling lifespan exceeding 4900 h at 1.0 mA cm −2 , along with the Zn//Cu asymmetric cells showing exceptional reversibility, and both Zn//NH 4 V 4 O 10 and Zn//I 2 full cells deliver exceptional cycling stability. This chirality‐driven crystal facet engineering strategy provides valuable insights for constructing advanced AZIBs.",
-        "authors": [
-          "Geng Liu",
-          "Li Li",
-          "Haochang Li",
-          "Jinmei Tian",
-          "Xiaopeng Yang",
-          "Cuihua An",
-          "Linrui Hou",
-          "Changzhou Yuan"
-        ],
-        "institutions": [],
-        "published": "2026-08-31",
-        "journal": "Advanced Functional Materials",
-        "doi": "10.1002/adfm.78089",
-        "url": "https://doi.org/10.1002/adfm.78089",
-        "sources": [
-          "Crossref"
-        ],
-        "score": 26,
-        "scores": {
-          "topic": 6,
-          "method": 2,
-          "quality": 8,
-          "novelty": 6,
-          "network": 0,
-          "applied": 2,
-          "archive": 2,
-          "penalty": 0
-        },
-        "quality_tier": "strong",
-        "quality_hits": [
-          "Advanced Functional Materials"
-        ],
-        "hits": {
-          "framework": [],
-          "conductive": [],
-          "mesoporous": [],
-          "assembly": [
-            "nucleation"
-          ],
-          "electrochemical": [],
-          "materials": [
-            "crystal",
-            "supramolecular"
-          ]
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
-        "selection_tier": "拓展推荐",
-        "title_zh": "手性超分子电解质工程实现超长循环水系锌离子电池",
-        "summary_zh": "本研究利用壳聚糖与L-抗坏血酸之间的分子间质子转移制备生物衍生复合添加剂，形成手性超分子缔合物。该添加剂通过立体选择性吸附在锌负极上构建低晶格失配保护界面，并形成连续极性通道促进Zn²⁺去溶剂化，从而抑制枝晶生长和副反应，实现超长循环寿命。",
-        "research_details_zh": "研究针对水系锌离子电池中锌负极枝晶生长和析氢反应问题，提出电解质添加剂工程策略。通过壳聚糖与L-抗坏血酸之间的分子间质子转移制备生物衍生复合添加剂，形成由刚性大分子骨架支撑的手性超分子缔合物。模拟和实验验证了双重调控机制：手性构型使添加剂在锌负极上发生立体选择性吸附，形成与Zn(101)晶面超低晶格失配（δ<20%）的保护界面，热力学上有利于选择性成核并抑制界面副反应；同时手性超分子缔合物形成连续极性通道，通过部分置换配位水并重构电解质氢键网络促进Zn²⁺去溶剂化，抑制枝晶生长。Zn²⁺与手性极性基团的强结合亲和力进一步促进均匀沉积动力学。该策略为先进水系锌离子电池提供手性驱动的晶面工程新思路。",
-        "methods_zh": "摘要明确提及的方法包括：通过壳聚糖与L-抗坏血酸间分子间质子转移制备复合添加剂；模拟计算验证手性吸附和去溶剂化机制；Zn//Zn对称电池和Zn//Cu非对称电池循环测试；Zn//NH₄V₄O₁₀和Zn//I₂全电池性能测试；晶格失配度分析及氢键网络重构表征。",
-        "relevance_zh": "该研究涉及超分子组装和晶体成核调控，与框架材料组装主线存在间接关联，但核心对象并非框架材料。其手性电解质工程策略对电池领域有参考价值，但对介孔导电MOF等主线方向参考有限，可作为拓展阅读，不必精读。",
-        "evidence_note_zh": "这是摘要级解读，关键细节如添加剂具体浓度、电解液组成、循环测试条件、晶格失配度计算方法及模拟细节仍需全文核查。",
-        "key_findings_zh": [
-          "Zn//Zn对称电池在1.0 mA cm⁻²下实现超过4900小时的超长循环寿命",
-          "手性超分子添加剂与Zn(101)晶面晶格失配度δ<20%，热力学上有利于选择性成核",
-          "手性构型实现立体选择性吸附，同时抑制界面副反应和枝晶生长",
-          "Zn//Cu非对称电池及Zn//NH₄V₄O₁₀和Zn//I₂全电池均展现优异循环稳定性"
-        ]
-      },
-      {
-        "title": "Covalent Organic Framework Polyamide Nanocomposite Membranes: From Chemical and Structural Regulation to Efficient Water Separation",
-        "abstract": "ABSTRACT Membrane‐based desalination and wastewater reclamation play an important role in addressing the global freshwater crisis. However, state‐of‐the‐art polyamide (PA) composite membranes still suffer from inherent limitations, including the trade‐off between permeability and selectivity, insufficient retention of small neutral solutes, susceptibility to fouling, and poor chemical stability. Covalent organic frameworks (COFs), with their ordered crystalline structure, tunable pore function, and chemical stability, offer unprecedented opportunities for molecular‐level regulation of PA membranes. Introducing COF nanomaterials into PA layers enables the construction of ordered transport channels for rapid water permeation and selective solute sieving. COF fillers also act as interfacial modifiers to regulate monomer diffusion and PA crosslinking during interfacial polymerization, reshaping membrane physicochemical properties. These synergistic effects simultaneously improve water permeance, solute rejection, fouling resistance, and structural stability. Given the rapid advancement of COF nanomaterials, this review summarizes progress in COF‐based PA nanocomposite membranes for water separation, focusing on COF structural design, incorporation strategies, regulatory mechanisms, and the relationship between membrane structure and separation performance. Critical challenges in interfacial chemistry, scalable fabrication, and long‐term stability are discussed, and future research directions toward practical applications are proposed. This review underscores the potential of COF‐based PA nanocomposite membranes for efficient and sustainable water purification.",
-        "authors": [
-          "Zhenxiang Pan",
-          "Adhithya Patabendige",
-          "Jian Sun",
-          "Jiang Zhan",
-          "Bizhen Zeng",
-          "Gang Han"
-        ],
-        "institutions": [],
-        "published": "2026-08-31",
-        "journal": "Advanced Functional Materials",
-        "doi": "10.1002/adfm.78012",
-        "url": "https://doi.org/10.1002/adfm.78012",
-        "sources": [
-          "Crossref"
-        ],
-        "arxiv_id": null,
-        "openalex_id": null,
-        "score": 25,
-        "scores": {
-          "topic": 12,
-          "method": 0,
-          "quality": 8,
-          "novelty": 4,
-          "network": 0,
-          "applied": 0,
-          "archive": 1,
-          "penalty": 0
-        },
-        "quality_tier": "strong",
-        "quality_hits": [
-          "Advanced Functional Materials"
-        ],
-        "hits": {
-          "framework": [
-            "cof",
-            "cofs",
-            "covalent organic framework"
-          ],
-          "conductive": [],
-          "mesoporous": [],
-          "assembly": [],
-          "electrochemical": [],
-          "materials": [
-            "crystalline",
-            "membrane",
-            "nanomaterials"
-          ]
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。",
-        "selection_tier": "拓展推荐",
-        "title_zh": "共价有机框架聚酰胺纳米复合膜：从化学与结构调控到高效水分离",
-        "summary_zh": "本文综述了COF基聚酰胺纳米复合膜在水分离领域的研究进展，聚焦COF结构设计、掺入策略、调控机制及膜结构-分离性能关系。COF的有序晶体结构和可调孔道功能为聚酰胺膜提供分子级调控机会，协同提升水渗透性、溶质截留、抗污染性和结构稳定性。",
-        "research_details_zh": "研究针对聚酰胺复合膜在脱盐和废水回收中存在的渗透性与选择性权衡、小分子中性溶质截留不足、易污染和化学稳定性差等固有局限，系统综述COF基聚酰胺纳米复合膜的研究进展。COF具有有序晶体结构、可调孔道功能和化学稳定性，为聚酰胺膜的分子级调控提供机遇。将COF纳米材料引入聚酰胺层可构建有序传输通道，实现快速水渗透和选择性溶质筛分；COF填料还作为界面改性剂，在界面聚合过程中调控单体扩散和聚酰胺交联，重塑膜物理化学性质。这些协同效应同时改善水渗透通量、溶质截留率、抗污染性和结构稳定性。综述重点讨论COF结构设计、掺入策略、调控机制以及膜结构与分离性能之间的关系，并指出界面化学、规模化制备和长期稳定性方面的关键挑战及未来研究方向。",
-        "methods_zh": "摘要明确提及的方法包括：COF纳米材料的合成与结构设计；将COF掺入聚酰胺层的方法；界面聚合过程中COF对单体扩散和交联的调控；膜结构表征与分离性能测试；水渗透性、溶质截留、抗污染性和稳定性评价。",
-        "relevance_zh": "该综述聚焦COF在聚酰胺膜中的应用，与共轭COF框架材料主线直接相关，系统总结了COF结构设计与膜性能关系，对理解COF在实际分离应用中的价值有参考意义。但作为综述，缺乏原始实验数据，适合作为背景阅读而非精读对象。",
-        "evidence_note_zh": "这是摘要级解读，关键细节如具体COF种类、掺入量、膜制备条件、性能数值及长期稳定性数据均需查阅原文综述内容。",
-        "key_findings_zh": [
-          "COF的有序晶体结构和可调孔道功能可实现聚酰胺膜的分子级调控，构建有序传输通道",
-          "COF填料作为界面改性剂可调控单体扩散和聚酰胺交联，重塑膜物理化学性质",
-          "COF引入协同提升水渗透性、溶质截留、抗污染性和结构稳定性",
-          "界面化学、规模化制备和长期稳定性仍是实际应用的关键挑战"
         ]
       }
     ]
