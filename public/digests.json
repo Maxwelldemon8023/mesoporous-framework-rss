@@ -1,5 +1,306 @@
 [
   {
+    "date": "2026-12-13",
+    "search_start": "2026-12-11",
+    "generated_at": "2026-12-14T07:03:04Z",
+    "papers": [
+      {
+        "title": "Membrane Electrode Assembly for High-Current-Density 1,4-Butanediol Electrosynthesis from Ethylene and Water",
+        "abstract": "Abstract 1,4-Butanediol (BDO) is a valuable chemical produced by energy-intensive thermochemical routes. A sustainable low-temperature alternative is paired electrolysis that couples the bromide-mediated oxidation of ethylene (C2H4) to 2-bromoethanol (2-BE) at the anode with reductive C–C coupling of 2-BE to BDO at the cathode. The cathodic 2-BE-to-BDO conversion remains the bottleneck, typically exhibiting a low BDO Faradaic efficiency (&amp;lt;48%) and a low partial current density (&amp;lt;29 mA cm–2), because of the trade-off in the H-cell between high 2-BE concentration for selectivity and low concentration for electrolyte conductivity. Here we report a membrane electrode assembly (MEA) design to resolve this limitation. In the MEA system, 2-BE in pure water is delivered to the cathode, while C2H4-saturated NaBr solution is fed to the anode. Br– released at the cathode serves as both the charge carrier across the membrane and the mediator for anodic conversion of C2H4 to 2-BE, and it circumvents the reliance on high ionic conduction. By employing a dodecanethiol-modified Cu2O as the catalyst, this MEA system achieves C2H4-to-BDO conversion with a BDO Faradaic efficiency of ∼50% and an industrially relevant partial current density of 275 mA cm–2, maintaining stable operation for 350 h.",
+        "authors": [
+          "An-Zhen Li",
+          "Sheng-Nan Sun",
+          "Hui-Lin Zheng",
+          "Ruo-Pu Li",
+          "Bo-Jun Yuan",
+          "Hao Dong",
+          "Cheng Tang",
+          "Zhuo Chen",
+          "Bi-Jie Li",
+          "Haohong Duan"
+        ],
+        "institutions": [],
+        "published": "2026-12-11",
+        "journal": "Journal of the American\nChemical Society",
+        "doi": "10.1021/jacs.6c18639",
+        "url": "https://doi.org/10.1021/jacs.6c18639",
+        "sources": [
+          "Crossref journal watch"
+        ],
+        "score": 50,
+        "scores": {
+          "topic": 12,
+          "method": 7,
+          "quality": 15,
+          "novelty": 8,
+          "network": 0,
+          "applied": 5,
+          "archive": 3,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Journal of the American Chemical Society"
+        ],
+        "hits": {
+          "framework": [],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [
+            "assembly"
+          ],
+          "electrochemical": [
+            "electrosynthesis"
+          ],
+          "materials": [
+            "membrane"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中电化学合成、组装与结晶，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "拓展推荐",
+        "late_arrival": true,
+        "title_zh": "用于乙烯与水高电流密度电合成1,4-丁二醇的膜电极组件",
+        "summary_zh": "该工作采用膜电极组件设计，将纯水中的2-溴乙醇送入阴极、乙烯饱和NaBr溶液送入阳极，利用阴极释放的Br⁻兼作跨膜电荷载体与阳极介体，配合十二硫醇修饰Cu₂O催化剂，实现约50% BDO法拉第效率与275 mA cm⁻²部分电流密度，并稳定运行350小时。",
+        "research_details_zh": "研究针对配对电解中阴极2-溴乙醇还原C–C偶联制1,4-丁二醇的瓶颈：H型电解池中高2-BE浓度利于选择性但降低电解液电导率，低浓度则相反，导致BDO法拉第效率通常低于48%、部分电流密度低于29 mA cm⁻²。作者提出膜电极组件（MEA）设计，阴极侧供给纯水中的2-BE，阳极侧供给乙烯饱和NaBr溶液；阴极释放的Br⁻同时作为跨膜电荷载体和阳极乙烯转化为2-BE的介体，从而绕开对高离子传导的依赖。催化剂采用十二硫醇修饰的Cu₂O。该体系将阳极乙烯溴介导氧化与阴极2-BE还原偶联整合，意义在于以MEA构型解耦选择性与电导率的矛盾，为低温可持续BDO电合成提供高电流密度路径。",
+        "methods_zh": "摘要明确出现的方法包括：构建膜电极组件（MEA）电解系统，阴极进料为纯水中的2-BE，阳极进料为乙烯饱和NaBr溶液；采用十二硫醇修饰的Cu₂O作为催化剂；以BDO法拉第效率、部分电流密度和运行时间评价性能。摘要未报告具体的合成步骤、表征手段及产物定量分析方法。",
+        "relevance_zh": "该工作虽非框架材料研究，但其MEA构型与介体循环设计对电化学合成中解耦选择性与传质/电导矛盾具有方法学参考价值，尤其涉及电极-膜界面组装与阴极催化剂修饰策略。与介孔导电MOF/COF主线关联较弱，属于电合成工程层面的拓展阅读；若关注电化学合成装置设计可精读全文，否则摘要级了解即可。",
+        "evidence_note_zh": "本解读仅基于题目与摘要，属摘要级信息。催化剂的合成与修饰细节、MEA具体结构参数、产物定量与法拉第效率计算方法、稳定性测试条件及Br⁻介体循环的机制证据均需全文核查。",
+        "key_findings_zh": [
+          "MEA体系中BDO法拉第效率约为50%，部分电流密度达275 mA cm⁻²，属工业相关水平",
+          "体系在350小时内保持稳定运行",
+          "阴极释放的Br⁻兼作跨膜电荷载体与阳极乙烯制2-BE的介体，使体系不依赖高离子传导",
+          "十二硫醇修饰的Cu₂O作为阴极催化剂实现上述性能"
+        ]
+      },
+      {
+        "title": "Multi‐Armed Nanostirbars With Orthogonally Tunable Arm Length and Number",
+        "abstract": "ABSTRACT Independent control over multiple geometric parameters of manipulatable nanodevices is challenging yet critical for optimizing their dynamic performance. In this study, we present the programmable fabrication of multi‐armed magnetic nanostirbars via mesogenic ordering‐driven self‐assembly of a liquid crystalline block copolymer on magnetic nanoparticle cores. Importantly, the arm length and number were orthogonally tunable by modulating polymer feed ratio and solvent composition, respectively. Rotation dynamics and perturbation volume depended strongly on arm geometry, with an optimal length maximizing fluid disturbance. The polymeric arms served as a universal platform for loading diverse functional nanoparticles via electrostatic interactions. Last, using gold nanoparticle (AuNP) loaded nanostirbars as magnetic‐responsive self‐rotating catalysts for 4‐nitrophenol reduction, we showed that catalytic efficiency peaked at the same optimal arm length, demonstrating the structure‐performance correlation. This work offers a rational and generalizable strategy to design and fabricate dynamic nanodevices with tailorable architectures and performance for potential applications.",
+        "authors": [
+          "Yiqi Chen",
+          "Qin Li",
+          "Xiahui Xiao",
+          "Yazi Wang",
+          "Bixin Jin",
+          "Yunjun Luo",
+          "Shumeng Chi",
+          "Wei Liu",
+          "Zhihong Nie",
+          "Xiaoyu Li"
+        ],
+        "institutions": [],
+        "published": "2026-12-11",
+        "journal": "Angewandte Chemie International Edition",
+        "doi": "10.1002/anie.9181872",
+        "url": "https://doi.org/10.1002/anie.9181872",
+        "sources": [
+          "Crossref journal watch"
+        ],
+        "score": 39,
+        "scores": {
+          "topic": 6,
+          "method": 8,
+          "quality": 15,
+          "novelty": 6,
+          "network": 0,
+          "applied": 2,
+          "archive": 2,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Angewandte Chemie International Edition"
+        ],
+        "hits": {
+          "framework": [],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [
+            "assembly",
+            "block copolymer",
+            "self assembly",
+            "self-assembly"
+          ],
+          "electrochemical": [],
+          "materials": [
+            "copolymer",
+            "crystalline",
+            "nanoparticle",
+            "polymer"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "拓展推荐",
+        "late_arrival": true,
+        "title_zh": "臂长与臂数可正交调控的多臂纳米搅拌棒",
+        "summary_zh": "该研究利用液晶嵌段共聚物在磁性纳米颗粒核上的介晶有序驱动自组装，可编程制备多臂磁性纳米搅拌棒；臂长与臂数分别通过聚合物投料比和溶剂组成正交调控，旋转动力学与扰动体积强烈依赖臂几何，并在金纳米颗粒负载的4-硝基苯酚还原自旋转催化中于同一最优臂长出现效率峰值。",
+        "research_details_zh": "研究问题是如何独立控制可操控纳米器件的多个几何参数以优化其动态性能。材料体系为以磁性纳米颗粒为核、液晶嵌段共聚物通过介晶有序驱动自组装形成多臂结构的磁性纳米搅拌棒。设计策略上，臂长通过调节聚合物投料比调控，臂数通过调节溶剂组成调控，实现正交可调。研究过程包括考察旋转动力学与扰动体积随臂几何的变化，发现存在使流体扰动最大的最优臂长；聚合物臂通过静电相互作用作为负载多种功能纳米颗粒的通用平台；最后以负载金纳米颗粒的纳米搅拌棒作为磁响应自旋转催化剂用于4-硝基苯酚还原，催化效率在同一最优臂长达到峰值，建立结构—性能关联。其意义在于提供一种理性且通用的可定制架构动态纳米器件设计与制备策略。",
+        "methods_zh": "摘要明确出现的方法包括：以磁性纳米颗粒为核，利用液晶嵌段共聚物的介晶有序驱动自组装制备多臂纳米搅拌棒；通过调节聚合物投料比与溶剂组成分别调控臂长与臂数；考察旋转动力学与扰动体积；通过静电相互作用负载金纳米颗粒等功能纳米颗粒；以4-硝基苯酚还原为模型反应评价磁响应自旋转催化性能。摘要未报告具体表征手段与合成条件。",
+        "relevance_zh": "该工作聚焦自组装技术对纳米器件几何参数的正交调控及结构—性能关联，对框架材料组装主线中的形貌可控自组装与动态行为研究有方法学借鉴意义，尤其体现投料比/溶剂组成作为正交调控变量的思路。但其材料体系为液晶嵌段共聚物-磁性核，与介孔导电MOF/COF无直接关联，属拓展阅读；若关注自组装形貌调控可精读全文。",
+        "evidence_note_zh": "本解读仅基于题目与摘要，属摘要级信息。液晶嵌段共聚物的具体结构、自组装条件、臂几何的定量表征、旋转动力学测量方法及催化性能数值均需全文核查。",
+        "key_findings_zh": [
+          "臂长与臂数可分别通过聚合物投料比和溶剂组成正交调控",
+          "旋转动力学与扰动体积强烈依赖臂几何，存在使流体扰动最大的最优臂长",
+          "聚合物臂可通过静电相互作用通用负载多种功能纳米颗粒",
+          "负载AuNP的自旋转催化剂在4-硝基苯酚还原中催化效率于同一最优臂长达到峰值，证实结构—性能关联"
+        ]
+      },
+      {
+        "title": "HOF‐Templated Defect‐Engineered Ag–Carbon Architectures Stabilize Conversion Chemistry for Capacitive Deionization",
+        "abstract": "ABSTRACT Conversion‐type electrodes, such as Ag/AgCl system, enable high ion‐storage capacities for capacitive deionization, fundamentally limited by structural instability, sluggish charge transport, and poor cycling stability arising from repeated phase transformations and volume fluctuations. Here, we report a generalized framework to stabilize conversion‐type systems by embedding active materials within a hierarchically structured, conductive, defect‐engineered carbon scaffold derived from hydrogen‐bonded organic frameworks (HOF). A trimesic acid‐melamine HOF is assembled and transformed into AgMOF nanorods via a temperature‐controlled HOF‐to‐MOF transformation, followed by pyrolysis, to yield ultrafine Ag nanoparticles uniformly anchored within a porous N‐doped carbon matrix (Ag@NGR‐150). This architecture buffers volumetric strain, suppresses nanoparticle aggregation, and maintains continuous electron/ion transport pathways, overcoming intrinsic limitations of conversion chemistries. Consequently, Ag@NGR‐150 delivers a high salt adsorption capacity (SAC) of 25.8 mg g − 1 with a rapid ion removal rate of 9.02 mg g − 1 min − 1 and a low energy consumption of 0.53 kWh kg NaCl −1 . Coupled with high‐entropy Prussian blue analogue, HEPBA//Ag@NGR‐150 cell achieves an enhanced SAC of 46.6 mg g − 1 with 86% capacity retention over 120 cycles. This work demonstrates how rational structural design can transform inherently unstable conversion‐type electrodes into durable, high‐performance CDI electrodes and establishes a versatile HOF‐templated strategy for next‐generation faradaic desalination systems.",
+        "authors": [
+          "Rongfang Feng",
+          "Xingyan Zhang",
+          "Fei Ye",
+          "Mats Ahmadi Götelid",
+          "Joydeep Dutta"
+        ],
+        "institutions": [],
+        "published": "2026-12-13",
+        "journal": "Advanced Science",
+        "doi": "10.1002/advs.79311",
+        "url": "https://doi.org/10.1002/advs.79311",
+        "sources": [
+          "Crossref"
+        ],
+        "score": 34,
+        "scores": {
+          "topic": 18,
+          "method": 0,
+          "quality": 8,
+          "novelty": 6,
+          "network": 0,
+          "applied": 0,
+          "archive": 2,
+          "penalty": 0
+        },
+        "quality_tier": "strong",
+        "quality_hits": [
+          "Advanced Science"
+        ],
+        "hits": {
+          "framework": [
+            "hof",
+            "hydrogen-bonded organic frameworks",
+            "mof"
+          ],
+          "conductive": [
+            "charge transport",
+            "conductive"
+          ],
+          "mesoporous": [],
+          "assembly": [],
+          "electrochemical": [],
+          "materials": [
+            "carbon",
+            "materials",
+            "nanoparticle",
+            "porous"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "核心推荐",
+        "late_arrival": false,
+        "title_zh": "HOF模板缺陷工程Ag-碳架构稳定电容去离子转化化学",
+        "summary_zh": "该工作以均苯三酸-三聚氰胺氢键有机框架为模板，经温控HOF-to-MOF转化与热解制得缺陷工程N掺杂碳限域的超细Ag纳米颗粒，缓冲体积应变并抑制团聚；Ag@NGR-150实现25.8 mg g⁻¹盐吸附容量与9.02 mg g⁻¹ min⁻¹去除速率，与高熵普鲁士蓝类似物配对后容量达46.6 mg g⁻¹、120次循环保持86%。",
+        "research_details_zh": "研究针对转化型电极（如Ag/AgCl体系）在电容去离子中因反复相变与体积波动导致的结构不稳定、电荷传输迟滞和循环稳定性差等问题。材料体系为HOF模板衍生的分级结构、导电、缺陷工程碳骨架限域超细Ag纳米颗粒（Ag@NGR-150）。设计策略为：先组装均苯三酸-三聚氰胺HOF，经温控HOF-to-MOF转化得到AgMOF纳米棒，再热解生成均匀锚定在多孔N掺杂碳基体中的超细Ag纳米颗粒。该架构缓冲体积应变、抑制纳米颗粒团聚并维持连续电子/离子传输通道，从而克服转化化学的固有局限。研究过程包括CDI性能评价及与高熵普鲁士蓝类似物（HEPBA）构建HEPBA//Ag@NGR-150电池的循环测试。意义在于将本征不稳定的转化型电极转化为耐久高性能CDI电极，并建立通用的HOF模板策略用于下一代法拉第脱盐体系。",
+        "methods_zh": "摘要明确出现的方法包括：组装均苯三酸-三聚氰胺HOF；温控HOF-to-MOF转化制备AgMOF纳米棒；热解得到Ag@NGR-150；以盐吸附容量、离子去除速率和能耗评价CDI性能；与高熵普鲁士蓝类似物组装HEPBA//Ag@NGR-150电池并进行循环稳定性测试。摘要未报告具体表征手段、热解温度与时间等条件。",
+        "relevance_zh": "该工作直接涉及HOF组装、HOF-to-MOF转化与框架模板衍生碳材料，与框架材料组装及电化学应用主线高度契合，其缺陷工程与限域策略对导电框架/碳复合电极设计有实际参考价值。局限在于应用场景为电容去离子而非电催化或储能，且未涉及介孔导电MOF本体的电荷传输机制。建议精读全文以获取模板转化与缺陷调控细节。",
+        "evidence_note_zh": "本解读仅基于题目与摘要，属摘要级信息。HOF组装条件、HOF-to-MOF转化温度控制细节、热解参数、缺陷类型与表征证据、CDI测试条件及循环稳定性机制均需全文核查。",
+        "key_findings_zh": [
+          "Ag@NGR-150实现盐吸附容量25.8 mg g⁻¹、离子去除速率9.02 mg g⁻¹ min⁻¹、能耗0.53 kWh kg NaCl⁻¹",
+          "HEPBA//Ag@NGR-150电池盐吸附容量提升至46.6 mg g⁻¹，120次循环容量保持86%",
+          "分级导电缺陷工程碳骨架缓冲体积应变、抑制纳米颗粒团聚并维持连续电子/离子传输通道",
+          "温控HOF-to-MOF转化后热解可制得均匀锚定于多孔N掺杂碳中的超细Ag纳米颗粒"
+        ]
+      },
+      {
+        "title": "Seed-Directed Recruitment and Pathway Control in Minimal Peptide Assemblies",
+        "abstract": "Abstract Pre-existing supramolecular assemblies can bias the organization of new molecular components, yet the factors governing this process are difficult to disentangle in complex systems. Here, we introduce a minimal platform of intrinsically fluorescent dipeptides that connects nanoscale condensate formation with seed-directed assembly and amino-acid recruitment. Single-residue sequence variation tunes condensate persistence and fibrillar versus nonfibrillar outcomes, while temperature modulates assembly kinetics. Preformed fibrillar seeds accelerate peptide assembly and redirect otherwise nonfibrillar dipeptide systems toward fibrillar morphologies. The same seeds promote nanofiber formation in aqueous solutions of phenylalanine and tyrosine that show no apparent fibrils in matched unseeded controls. NMR analysis of dissolved, washed fibrillar fractions identifies the added amino acids alongside the dipeptide, providing chemical evidence for their retention in the recovered material. Seed-dependent fibrillar morphologies also arise with isoleucine and valine, whereas serine shows no apparent fibril formation under the tested conditions, revealing a substrate-dependent assembly response. Together, these findings establish minimal peptide assemblies as a platform for seed-directed amino-acid recruitment and pathway control, providing a reductionist framework for investigating how assembly history and metabolite availability influence supramolecular organization.",
+        "authors": [
+          "Yong Ren",
+          "Julian Link",
+          "Jiaqi Xing",
+          "Lin Jian",
+          "Zhixuan Zhou",
+          "Patrick Roth",
+          "Nayeong Jeon",
+          "Feng Lu",
+          "Iain Harley",
+          "Shutian Si",
+          "Jiyao Yu",
+          "Ingo Lieberwirth",
+          "Kaloian Koynov",
+          "Katharina Landfester",
+          "David Y. W. Ng",
+          "Tanja Weil"
+        ],
+        "institutions": [],
+        "published": "2026-12-11",
+        "journal": "Journal of the American Chemical Society",
+        "doi": "10.1021/jacs.6c06128",
+        "url": "https://doi.org/10.1021/jacs.6c06128",
+        "sources": [
+          "Crossref journal watch"
+        ],
+        "score": 33,
+        "scores": {
+          "topic": 6,
+          "method": 2,
+          "quality": 15,
+          "novelty": 6,
+          "network": 0,
+          "applied": 2,
+          "archive": 2,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Journal of the American Chemical Society"
+        ],
+        "hits": {
+          "framework": [],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [
+            "assembly"
+          ],
+          "electrochemical": [],
+          "materials": [
+            "material",
+            "supramolecular"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "拓展推荐",
+        "late_arrival": true,
+        "title_zh": "最小肽组装体中的种子导向招募与路径控制",
+        "summary_zh": "该工作以本征荧光二肽构建最小组装平台，将纳尺度凝聚体形成与种子导向组装及氨基酸招募相连接。单残基序列变化调控凝聚体持久性与纤维/非纤维结果，温度调节组装动力学；预形成纤维种子可加速组装并重定向非纤维二肽及苯丙氨酸、酪氨酸体系形成纤维。",
+        "research_details_zh": "研究针对复杂体系中预存超分子组装体如何偏置新分子组分组织方式难以解析的问题，引入本征荧光二肽作为最小平台，连接纳尺度凝聚体形成、种子导向组装与氨基酸招募。通过单残基序列变异调控凝聚体持久性以及纤维状与非纤维状结果，并考察温度对组装动力学的调节。利用预形成纤维种子测试其对二肽组装的加速作用及对原本非纤维二肽体系的形态重定向；进一步在苯丙氨酸和酪氨酸水溶液中检验种子促进纳米纤维形成的能力，并以核磁共振分析溶解、洗涤后的纤维组分，识别外加氨基酸与二肽共存，提供其保留于回收材料中的化学证据。还比较异亮氨酸、缬氨酸与丝氨酸的响应，揭示底物依赖的组装响应。该最小化框架有助于研究组装历史与代谢物可用性如何影响超分子组织。",
+        "methods_zh": "摘要明确出现的方法包括：构建本征荧光二肽的最小组装平台；通过单残基序列变异和温度变化考察凝聚体持久性、组装动力学及纤维/非纤维形态；使用预形成纤维种子进行种子导向组装实验；在苯丙氨酸、酪氨酸、异亮氨酸、缬氨酸和丝氨酸水溶液中进行种子促进纤维形成测试；对溶解、洗涤后的纤维级分进行NMR分析以检测二肽与外加氨基酸。摘要未报告具体合成步骤、表征仪器参数和性能测试定量条件。",
+        "relevance_zh": "该文属于自组装技术与超分子组装主线，提供用最小肽平台解析组装历史、种子效应和代谢物招募的还原论框架，对理解框架材料中成核、路径选择和形貌控制有方法学参考价值。其对象为二肽及氨基酸组装，并非介孔导电MOF、共轭框架或介孔材料，与主线的直接材料关联有限；若关注自组装路径控制与种子策略，值得精读全文核查实验细节。",
+        "evidence_note_zh": "本解读仅依据题目和摘要，属于摘要级解读。具体二肽序列、荧光表征、凝聚体尺寸与寿命、组装动力学参数、种子制备与浓度、NMR定量结果、纤维形态表征手段及丝氨酸无纤维形成的边界条件等关键细节仍需全文核查。",
+        "key_findings_zh": [
+          "单残基序列变化可调控二肽凝聚体的持久性以及纤维状与非纤维状组装结果。",
+          "预形成纤维种子加速肽组装，并将原本非纤维的二肽体系重定向为纤维形态。",
+          "相同种子可促进苯丙氨酸和酪氨酸水溶液形成纳米纤维，而匹配的无种子对照中未见明显纤维。",
+          "NMR分析显示回收纤维组分中除二肽外还存在外加氨基酸，支持氨基酸被保留；异亮氨酸和缬氨酸出现种子依赖的纤维形态，丝氨酸在测试条件下无明显纤维形成。"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "search_start": "2026-12-10",
     "generated_at": "2026-12-13T06:51:37Z",
@@ -55503,498 +55804,6 @@
           "噪声分析显示低频波动增强、功率谱指数增加和瞬态事件率提高，表明生物驱动的局部电化学环境扰动",
           "四乙铵药理学抑制抑制自发电话动，提供膜相关钾依赖过程贡献信号的独立功能证据",
           "增加硅藻细胞密度产生逐渐增大的光谱指数和随机事件动力学的显著变化，证明电信号编码微生物种群密度"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-09-04",
-    "generated_at": "2026-09-05T00:53:28Z",
-    "papers": [
-      {
-        "title": "Complex Displacement Deposition: A Self‐Templating Mechanism for Forming High‐Surface‐Area Catalysts",
-        "abstract": "ABSTRACT Controlling the structure and composition of metal deposits is central to advancing electrocatalysis and functional materials. Here, we introduce Complex Displacement Deposition (CDD), a general electrodeposition framework in which an electrochemically inert displacing agent competes with a target metal for a shared complexing agent, decoupling precipitation from metal reduction and granting access to architectures unattainable by conventional electrodeposition. We demonstrate CDD using the Cu‐citrate‐Ca system, in which interfacial alkalinization drives Ca 2+ to displace Cu 2+ from its citrate complex, producing a previously unreported ternary Ca‐Cu‐citrate‐hydroxide phase. The reversible formation and electrochemical reduction of this phase establish a dynamic self‐templating cycle that generates hierarchical, high‐surface‐area copper networks. Evaluated for the electrochemical nitrate reduction reaction, these electrodes achieve partial current densities of 302 mA cm −2 and ammonia yield rates of 1.41 mmol h −1 cm −2 , exceeding comparable metallic copper and many other copper‐based catalysts. Based on these results, we identify within CDD two thermodynamically distinct displacement regimes. An indirect regime, demonstrated here, proceeds through a ternary intermediate. A direct regime, predicted thermodynamically but not demonstrated here, yields a pure metal hydroxide. CDD thus establishes a modular strategy for electrodepositing high‐surface‐area metals, metal‐oxide composites, and compositionally complex architectures.",
-        "authors": [
-          "Ariel Friedman",
-          "Stoyan Bliznakov",
-          "Leonard Bonville",
-          "Radenka Maric"
-        ],
-        "institutions": [],
-        "published": "2026-09-04",
-        "journal": "Small",
-        "doi": "10.1002/smll.75654",
-        "url": "https://doi.org/10.1002/smll.75654",
-        "sources": [
-          "Crossref"
-        ],
-        "score": 43,
-        "scores": {
-          "topic": 12,
-          "method": 7,
-          "quality": 8,
-          "novelty": 8,
-          "network": 0,
-          "applied": 5,
-          "archive": 3,
-          "penalty": 0
-        },
-        "quality_tier": "strong",
-        "quality_hits": [
-          "Small"
-        ],
-        "hits": {
-          "framework": [],
-          "conductive": [],
-          "mesoporous": [],
-          "assembly": [
-            "templating"
-          ],
-          "electrochemical": [
-            "electrodeposition"
-          ],
-          "materials": [
-            "materials",
-            "oxide"
-          ]
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "同时命中电化学合成、组装与结晶，建议优先检查其合成路径与孔结构证据。",
-        "selection_tier": "拓展推荐",
-        "title_zh": "络合物置换沉积：一种形成高比表面积催化剂的自模板机制",
-        "summary_zh": "本文提出络合物置换沉积（CDD）这一通用电沉积框架，通过惰性置换剂与目标金属竞争共享络合剂，将沉淀与金属还原解耦。在Cu-柠檬酸-Ca体系中，界面碱化驱动Ca²⁺置换Cu²⁺，形成三元Ca-Cu-柠檬酸-氢氧化物相，其可逆形成与电化学还原构成动态自模板循环，生成高比表面积铜网络，在硝酸盐电还原中性能优异。",
-        "research_details_zh": "研究问题聚焦于如何调控金属沉积物的结构与组成以推进电催化。材料体系为Cu-柠檬酸-Ca三元体系。设计策略是引入电化学惰性的置换剂Ca²⁺，使其与目标金属Cu²⁺竞争共享的柠檬酸络合剂，从而在界面碱化条件下驱动置换反应，形成此前未见报道的三元Ca-Cu-柠檬酸-氢氧化物相。该相的可逆生成与电化学还原构成动态自模板循环，生成多级结构的高比表面积铜网络。研究过程包括电沉积实验、结构表征及硝酸盐还原反应性能评估。意义在于CDD提供了一种模块化策略，可电沉积高比表面积金属、金属氧化物复合材料及成分复杂结构，并识别出间接与直接两种热力学上不同的置换区域。",
-        "methods_zh": "摘要明确提及采用电沉积框架进行材料制备，通过界面碱化驱动置换反应。表征方面提及识别出三元Ca-Cu-柠檬酸-氢氧化物相。性能测试采用电化学硝酸盐还原反应，报告了部分电流密度和氨产率。热力学分析用于区分间接与直接置换区域。具体合成参数、详细表征手段及测试条件摘要未报告。",
-        "relevance_zh": "该研究提出一种新的电沉积自模板机制，可生成高比表面积金属网络，对框架材料电化学合成及自组装技术具有方法论参考价值。其性能数据突出，但体系为无机构成而非导电MOF/COF，相关性为拓展层面。建议精读以评估CDD策略向框架材料电化学合成迁移的可能性，但需注意其与共轭框架主线的直接关联有限。",
-        "evidence_note_zh": "这是摘要级解读。具体电沉积参数、三元相的结构解析细节、比表面积数值、硝酸盐还原测试条件及稳定性数据等均需全文核查，摘要未报告相应数据。",
-        "key_findings_zh": [
-          "CDD在Cu-柠檬酸-Ca体系中通过界面碱化驱动Ca²⁺置换Cu²⁺，形成此前未见报道的三元Ca-Cu-柠檬酸-氢氧化物相。",
-          "该三元相的可逆形成与电化学还原建立动态自模板循环，生成多级高比表面积铜网络。",
-          "所得电极在电化学硝酸盐还原反应中实现302 mA cm⁻²的部分电流密度和1.41 mmol h⁻¹ cm⁻²的氨产率，超过可比金属铜及许多其他铜基催化剂。",
-          "CDD包含间接与直接两种热力学上不同的置换区域，其中间接区域经三元中间体进行，直接区域经纯金属氢氧化物进行但本文未实验验证。"
-        ]
-      },
-      {
-        "title": "Vinylene-Linked Woven Covalent Organic Frameworks for the Oxygen Reduction Reaction",
-        "abstract": "Abstract Woven covalent organic frameworks (woven COFs) represent a rare class of mechanically interlaced crystalline polymers whose synthesis is largely limited by the availability of suitable linkage chemistry. Herein, we report the first example of a vinylene-linked woven covalent organic framework, constructed through a Knoevenagel-type condensation between a Cu(I)-coordinated neocuproine node (Cu(DmPhen)2) and an extended aromatic dialdehyde linker under melt-polymerization conditions. The incorporation of a rigid copper-phenanthroline node and an elongated terphenyl-based aldehyde promotes framework interlocking, enabling the formation of a crystalline woven architecture featuring robust C═C linkages and permanent porosity. The resulting Cu-TPy COF exhibits a long-range periodicity, extended π-conjugation, and remarkable chemical stability. Owing to the synergistic combination of accessible copper centers and an ordered conjugated framework, Cu-TPy exhibits outstanding electrocatalytic activity for the oxygen reduction reaction (ORR) even in the absence of conductive additives, maintaining stable performance for more than 2 days of continuous operation. This work demonstrates the successful incorporation of vinylene linkages into the woven framework, thereby extending the conjugation pathway and broadening the structural diversity of woven porous materials.",
-        "authors": [
-          "Bidhan Kumbhakar",
-          "Sourav Ghosh",
-          "Uttam Pal",
-          "Taufique Ali",
-          "Ranjit Thapa",
-          "Pradip Pachfule"
-        ],
-        "institutions": [],
-        "published": "2026-09-04",
-        "journal": "Journal of the American\nChemical Society",
-        "doi": "10.1021/jacs.6c12376",
-        "url": "https://doi.org/10.1021/jacs.6c12376",
-        "sources": [
-          "Crossref"
-        ],
-        "score": 41,
-        "scores": {
-          "topic": 18,
-          "method": 0,
-          "quality": 15,
-          "novelty": 6,
-          "network": 0,
-          "applied": 0,
-          "archive": 2,
-          "penalty": 0
-        },
-        "quality_tier": "premium",
-        "quality_hits": [
-          "Journal of the American Chemical Society"
-        ],
-        "hits": {
-          "framework": [
-            "cof",
-            "cofs",
-            "covalent organic framework"
-          ],
-          "conductive": [
-            "conductive",
-            "conjugated"
-          ],
-          "mesoporous": [],
-          "assembly": [],
-          "electrochemical": [],
-          "materials": [
-            "crystalline",
-            "materials",
-            "porous"
-          ]
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。",
-        "selection_tier": "核心推荐",
-        "title_zh": "乙烯基连接的编织共价有机框架用于氧还原反应",
-        "summary_zh": "本文报道首例乙烯基连接的编织共价有机框架（woven COF），通过Cu(I)配位新铜试剂节点与芳香二醛在熔融聚合条件下经Knoevenagel缩合构建。所得Cu-TPy COF具有长程周期性、扩展π共轭和优异化学稳定性，在无导电添加剂条件下展现出卓越的氧还原电催化活性，可稳定运行超过2天。",
-        "research_details_zh": "研究问题在于编织COF的合成受限于合适的连接化学，此前缺乏乙烯基连接的编织结构。材料体系为Cu(I)配位的新铜试剂节点Cu(DmPhen)₂与扩展芳香二醛连接体。设计策略是引入刚性铜-菲咯啉节点和延伸三联苯基醛，促进框架互锁，在熔融聚合条件下经Knoevenagel型缩合形成具有稳健C=C连接和永久孔隙的结晶编织结构。研究过程包括合成、结构表征及氧还原性能测试。意义在于成功将乙烯基连接引入编织框架，扩展了共轭通路，拓宽了编织多孔材料的结构多样性，并展示了无导电添加剂条件下的高效电催化。",
-        "methods_zh": "合成方法为Knoevenagel型缩合，在熔融聚合条件下进行，涉及Cu(I)配位节点与芳香二醛连接体的反应。结构表征确认了结晶编织架构、C=C连接、长程周期性和永久孔隙。性能测试为氧还原反应电催化测试，在无导电添加剂条件下进行并评估了连续运行稳定性。具体合成温度、时间、孔隙率数值及电化学测试细节摘要未报告。",
-        "relevance_zh": "该工作直接面向共轭COF的导电性与电催化应用，将乙烯基连接引入编织拓扑，扩展了共轭通路，对导电框架材料设计具有核心参考价值。其无导电添加剂运行特性暗示本征导电性提升，值得全文精读以获取合成条件、结构-性能关系及电化学数据的完整细节。",
-        "evidence_note_zh": "这是摘要级解读。熔融聚合的具体条件、编织结构的详细表征证据（如PXRD、气体吸附数据）、电催化活性数值（起始电位、半波电位、电子转移数）及稳定性测试的具体条件均需全文核查，摘要未报告相应数据。",
-        "key_findings_zh": [
-          "首次报道乙烯基连接的编织COF，通过Cu(DmPhen)₂节点与芳香二醛的Knoevenagel缩合在熔融聚合条件下构建。",
-          "Cu-TPy COF具有长程周期性、扩展π共轭和显著化学稳定性。",
-          "Cu-TPy在无导电添加剂条件下对氧还原反应表现出卓越电催化活性，连续运行超过2天性能稳定。",
-          "摘要未报告过电位、电流密度、选择性等定量电催化数值。"
-        ]
-      },
-      {
-        "title": "Confined Predesolvation in a Yolk–Shell Metal–Organic Framework Interphase Enables Reversible Lithium-Metal Anodes",
-        "abstract": "Abstract Artificial interfaces for lithium-metal anodes typically regulate nucleation after Li+ desolvation, while the preceding solvation-to-interface transition remains poorly controlled. Herein, we show that a yolk–shell H-Fe3O4@ZIF-67 interphase can act as a confined predesolvation layer. The subnanometer apertures of ZIF-67 sterically constrain intact solvated Li+ complexes, forcing partial solvent removal before electron transfer takes place. Polar Fe–O/Co–N environments favor anion-derived solid electrolyte interphase (SEI) chemistry, while the internal void accommodates the deposited Li. These coupled effects lower the Li nucleation overpotential to 14.6 mV, decrease the apparent interfacial activation energy to 34.53 kJ mol–1, and increase the Li+ transference number to 0.60. Symmetric cells operate for over 2000 h. High-loading LiFePO4 full cells retain 132.6 mAh g–1 after 400 cycles at 1 C and deliver an average Coulombic efficiency of 99.88%. Confining predesolvation at the molecular scale thus provides an effective strategy for stabilizing reactive metal anodes.",
-        "authors": [
-          "Hongqin Chen",
-          "Xinshuo Li",
-          "Mengke Zhang",
-          "Xuehui Gao",
-          "Zhongwei Chen"
-        ],
-        "institutions": [],
-        "published": "2026-09-04",
-        "journal": "Nano Letters",
-        "doi": "10.1021/acs.nanolett.6c03683",
-        "url": "https://doi.org/10.1021/acs.nanolett.6c03683",
-        "sources": [
-          "Crossref"
-        ],
-        "arxiv_id": null,
-        "openalex_id": null,
-        "score": 38,
-        "scores": {
-          "topic": 18,
-          "method": 2,
-          "quality": 8,
-          "novelty": 6,
-          "network": 0,
-          "applied": 2,
-          "archive": 2,
-          "penalty": 0
-        },
-        "quality_tier": "strong",
-        "quality_hits": [
-          "Nano Letters"
-        ],
-        "hits": {
-          "framework": [
-            "metal organic framework",
-            "metal-organic framework"
-          ],
-          "conductive": [],
-          "mesoporous": [],
-          "assembly": [
-            "nucleation"
-          ],
-          "electrochemical": [],
-          "materials": []
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
-        "selection_tier": "核心推荐",
-        "title_zh": "蛋黄-壳金属有机框架界面中的限域预去溶剂化实现可逆锂金属负极",
-        "summary_zh": "本文报道蛋黄-壳H-Fe₃O₄@ZIF-67界面作为限域预去溶剂化层，其亚纳米孔径在电子转移前对溶剂化Li⁺配合物进行空间约束，迫使部分溶剂脱除。极性Fe-O/Co-N环境促进阴离子衍生SEI化学，内部空隙容纳沉积锂。协同效应将成核过电位降至14.6 mV，对称电池运行超2000小时。",
-        "research_details_zh": "研究问题在于锂金属负极人工界面通常在Li⁺去溶剂化后调控成核，而溶剂化到界面的过渡过程缺乏控制。材料体系为蛋黄-壳结构的H-Fe₃O₄@ZIF-67金属有机框架。设计策略是利用ZIF-67的亚纳米孔径对完整溶剂化Li⁺配合物进行空间约束，在电子转移前实现部分溶剂去除，即限域预去溶剂化。极性Fe-O/Co-N环境有利于阴离子衍生的SEI化学，内部空隙容纳沉积锂。研究过程包括界面设计、电化学性能测试及全电池评估。意义在于从分子尺度限域预去溶剂化，为稳定活性金属负极提供了有效策略。",
-        "methods_zh": "摘要提及构建蛋黄-壳H-Fe₃O₄@ZIF-67界面作为人工SEI层。电化学测试包括成核过电位测量、界面活化能计算、Li⁺迁移数测定及对称电池循环测试。全电池测试采用高负载LiFePO₄正极，在1 C倍率下进行400次循环并记录容量保持与库仑效率。具体合成方法、SEI表征手段及测试条件细节摘要未报告。",
-        "relevance_zh": "该研究展示了MOF在电池界面工程中的应用，通过限域效应调控离子溶剂化行为，对框架材料的组装与功能化设计具有参考价值。其核心机制涉及MOF孔道与离子传输，与导电框架材料的离子传输研究存在交集。建议精读以获取MOF界面设计的详细策略及电化学测试的完整条件。",
-        "evidence_note_zh": "这是摘要级解读。H-Fe₃O₄@ZIF-67的具体合成步骤、蛋黄-壳结构的表征证据、SEI成分分析、对称电池测试条件及全电池测试细节均需全文核查，摘要未报告相应数据。",
-        "key_findings_zh": [
-          "蛋黄-壳H-Fe₃O₄@ZIF-67界面通过亚纳米孔径约束溶剂化Li⁺，实现电子转移前的部分溶剂脱除。",
-          "Li成核过电位降至14.6 mV，表观界面活化能降至34.53 kJ mol⁻¹，Li⁺迁移数增至0.60。",
-          "对称电池连续运行超过2000小时。",
-          "高负载LiFePO₄全电池在1 C下经400次循环后保持132.6 mAh g⁻¹，平均库仑效率为99.88%。"
-        ]
-      },
-      {
-        "title": "Self‐Assembly and Molecular Recognition by Synthetic Receptors at the Oil‐Water Interface in Aqueous Microdroplets",
-        "abstract": "ABSTRACT Aqueous microdroplets in a bulk fluorous oil medium confer unique behavior on self‐folding water‐soluble synthetic receptors (deep cavitands). The lipophilic, yet water‐soluble cavitands self‐assemble at the water‐oil interface, coating the surface of the microdroplet rather than diffusing through the interior. By combining the receptors with indicator dyes that bind in the host cavity, simple optical detection of the molecular recognition event is possible, as is spatiotemporal monitoring of the receptors in the droplets. The interfacial self‐assembly of the host–guest complex is driven by hydrophobic association between the individual cavitand molecules, and controlled molecular recognition of suitable guest molecules can be observed. By exploiting droplet merging experiments, the cavity‐based and aggregative molecular recognition behaviors can be differentiated. The system provides a unique insight into supramolecular aggregation, interfacial behavior, and molecular recognition at water‐oil interfaces.",
-        "authors": [
-          "Jiayu Sun",
-          "Jinqiu Sun",
-          "Yue Chang",
-          "Lucas J. Gibson‐Elias",
-          "Yonghui Chen",
-          "Jinrong Liu",
-          "Jose L. Moreno Jr",
-          "Zhixing Shen",
-          "Jishan Li",
-          "Richard J. Hooley",
-          "Wenwan Zhong"
-        ],
-        "institutions": [],
-        "published": "2026-09-04",
-        "journal": "Angewandte Chemie",
-        "doi": "10.1002/ange.6788295",
-        "url": "https://doi.org/10.1002/ange.6788295",
-        "sources": [
-          "Crossref"
-        ],
-        "arxiv_id": null,
-        "openalex_id": null,
-        "score": 35,
-        "scores": {
-          "topic": 6,
-          "method": 4,
-          "quality": 15,
-          "novelty": 6,
-          "network": 0,
-          "applied": 2,
-          "archive": 2,
-          "penalty": 0
-        },
-        "quality_tier": "premium",
-        "quality_hits": [
-          "Angewandte Chemie"
-        ],
-        "hits": {
-          "framework": [],
-          "conductive": [],
-          "mesoporous": [],
-          "assembly": [
-            "self assembly",
-            "self-assembly"
-          ],
-          "electrochemical": [],
-          "materials": [
-            "supramolecular"
-          ]
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
-        "selection_tier": "拓展推荐",
-        "title_zh": "水相微滴中油-水界面合成受体的自组装与分子识别",
-        "summary_zh": "本研究报道了水溶性深穴受体在氟油微滴的水-油界面自组装行为，结合指示剂染料实现分子识别的光学检测，并通过液滴融合实验区分腔基识别与聚集识别，为界面超分子化学提供了新见解。",
-        "research_details_zh": "研究问题聚焦于水溶性合成受体在油-水界面上的自组装与分子识别行为。材料体系采用亲脂但水溶性的深穴空腔受体（deep cavitands），分散于氟油连续相中的水相微滴体系。设计策略是利用受体分子的疏水相互作用驱动其在微滴界面自组装，形成界面涂层而非扩散至液滴内部。研究过程包括将受体与可结合于空腔的指示剂染料联用，通过光学信号监测分子识别事件，并利用液滴融合实验区分基于空腔的分子识别与基于聚集的识别行为。该研究的意义在于揭示了水-油界面处超分子聚集、界面行为与分子识别的独特关联，为界面限域环境中的主客体化学提供了新的理解维度。",
-        "methods_zh": "摘要明确提及的方法包括：在氟油介质中制备水相微滴体系；利用自折叠水溶性深穴受体进行界面自组装；将受体与指示剂染料结合以实现光学检测；采用液滴融合实验区分不同识别机制。摘要未报告具体的合成步骤、表征手段及定量测试参数。",
-        "relevance_zh": "该研究涉及自组装与界面分子识别，与框架材料界面组装研究主线相关，但体系为合成受体而非MOF/COF，关联度有限。其界面自组装策略和光学检测方法对理解框架材料在界面上的组装行为具有参考价值，可作为拓展阅读材料，建议根据具体研究需求决定是否精读。",
-        "evidence_note_zh": "这是摘要级解读。摘要未报告受体合成细节、界面自组装的定量表征数据（如覆盖度、组装动力学）、指示剂染料的种类与结合常数、液滴尺寸及融合实验的具体条件，这些关键细节需全文核查。",
-        "key_findings_zh": [
-          "深穴受体在水-油界面自组装并包覆微滴表面，而非扩散至液滴内部",
-          "受体与指示剂染料结合可实现分子识别事件的光学检测及受体时空监测",
-          "界面自组装由受体分子间的疏水缔合驱动，并可观察到对合适客体的受控分子识别",
-          "液滴融合实验可区分腔基识别与聚集性识别行为"
-        ]
-      },
-      {
-        "title": "Programmable Soft Actuator with Multi‐Responsiveness Based on Conductive MOF‐Liquid Crystal Polymer Composite",
-        "abstract": "ABSTRACT Independent dual alignment of the anisotropic, conductive metal–organic framework (MOF) crystals and liquid‐crystal polymer (LCP) network enables a multi‐responsive soft actuator capable of both UV‐driven photothermal and electrothermal operation. In this design, LC alignment ensures reversible actuation, whereas Cu 3 (HHTP) 2 (HHTP = 2,3,6,7,10,11‐hexahydroxytriphenylene) alignment governs bilayer structure and charge transport pathways, enabling advanced functionalities including on/off switching, region‐selective actuation, and programmable directionality. In the photothermally driven mode, strong UV absorption and efficient non‐radiative relaxation of Cu 3 (HHTP) 2 , combined with a horizontal bilayer structure, induce rapid and reversible bending. A Hercules beetle‐inspired horn actuator lifted loads up to 40 times its own weight. In the electrically driven mode, Cu 3 (HHTP) 2 produced uniform Joule heating and large bending only when horizontally aligned, reflecting the creation of long‐range conductive pathways. As a proof of concept, this principle was applied to a self‐protective smart wire that autonomously disconnects under overcurrent. Collectively, these findings provide valuable insights into the alignment, manipulation, and utilization of anisotropic conductive MOFs for diverse applications, including soft grippers, adhesive/reconfigurable electrical wiring, and microelectronics.",
-        "authors": [
-          "Taegyun Hong",
-          "Geunho Kim",
-          "Changjae Lee",
-          "Sarang Lee",
-          "Jesse G. Park",
-          "Dong Ki Yoon"
-        ],
-        "institutions": [],
-        "published": "2026-09-04",
-        "journal": "Advanced Functional Materials",
-        "doi": "10.1002/adfm.78019",
-        "url": "https://doi.org/10.1002/adfm.78019",
-        "sources": [
-          "Crossref"
-        ],
-        "score": 34,
-        "scores": {
-          "topic": 18,
-          "method": 0,
-          "quality": 8,
-          "novelty": 6,
-          "network": 0,
-          "applied": 0,
-          "archive": 2,
-          "penalty": 0
-        },
-        "quality_tier": "strong",
-        "quality_hits": [
-          "Advanced Functional Materials"
-        ],
-        "hits": {
-          "framework": [
-            "metal organic framework",
-            "metal-organic framework",
-            "mof",
-            "mofs"
-          ],
-          "conductive": [
-            "charge transport",
-            "conductive"
-          ],
-          "mesoporous": [],
-          "assembly": [],
-          "electrochemical": [],
-          "materials": [
-            "crystal",
-            "polymer"
-          ]
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。",
-        "selection_tier": "核心推荐",
-        "title_zh": "基于导电MOF-液晶聚合物复合材料的可编程多响应软致动器",
-        "summary_zh": "本研究通过各向异性导电MOF晶体与液晶聚合物网络的双重独立取向，实现了兼具紫外光热与电热响应的多响应软致动器，展示了区域选择性致动、可编程方向性及过流自保护智能导线等应用。",
-        "research_details_zh": "研究问题聚焦于如何利用各向异性导电MOF实现多响应软致动器的可编程控制。材料体系为Cu3(HHTP)2导电MOF与液晶聚合物（LCP）的复合材料。设计策略的核心在于实现MOF晶体取向与LC网络取向的独立双重调控：LC取向保证可逆致动，而Cu3(HHTP)2的取向决定双层结构和电荷传输路径。研究过程涵盖光热驱动模式与电驱动模式两种工作方式。在光热模式下，Cu3(HHTP)2的强紫外吸收和高效非辐射弛豫结合水平双层结构诱导快速可逆弯曲；在电驱动模式下，仅水平取向的Cu3(HHTP)2产生均匀焦耳热和大弯曲，归因于长程导电通路的形成。作为概念验证，该原理被应用于过流时自主断开的自保护智能导线。该研究为各向异性导电MOF的取向调控与利用提供了重要见解。",
-        "methods_zh": "摘要明确提及的方法包括：Cu3(HHTP)2（HHTP = 2,3,6,7,10,11-六羟基三亚苯基）导电MOF的合成与使用；液晶聚合物网络的构建；MOF晶体与LC网络的双重取向控制；光热驱动与电热驱动的致动性能测试；负载提升实验；智能导线过流断开演示。摘要未报告具体的合成条件、取向控制工艺参数及详细的表征手段。",
-        "relevance_zh": "该研究直接涉及导电MOF（Cu3(HHTP)2）的取向调控与电荷传输应用，与介孔导电MOF及框架材料组装主线高度相关。其双重取向策略和导电通路设计对导电MOF功能化应用具有重要参考价值，属于核心推荐文献，值得全文精读以获取详细的制备与取向控制方法。",
-        "evidence_note_zh": "这是摘要级解读。摘要未报告Cu3(HHTP)2的合成条件与表征数据、液晶聚合物的具体组成与交联方式、取向控制的具体工艺参数、弯曲角度与响应时间的定量数值、电导率数据及智能导线的详细性能指标，这些关键细节需全文核查。",
-        "key_findings_zh": [
-          "Cu3(HHTP)2与LCP的双重独立取向实现了UV光热与电热双模式响应的软致动器",
-          "光热驱动模式下，甲虫角启发致动器可举起高达自身重量40倍的负载",
-          "电驱动模式下，仅水平取向的Cu3(HHTP)2产生均匀焦耳热和大弯曲，表明长程导电通路的关键作用",
-          "该原理成功应用于过流时自主断开的自保护智能导线"
-        ]
-      },
-      {
-        "title": "Conjugated Coordination Polymer Aerogels with Disordered Interfacial Water Structures for Enhanced Electrocatalytic Oxygen Evolution Kinetics",
-        "abstract": "ABSTRACT Beyond rational design of active sites, regulation of the local chemical environment of electrocatalysts to promote the reactant transport dynamics is crucial for enhancing the reaction kinetics, which faces significant limitations owing to the rigid hydrogen‐bond networks formed by interfacial water molecules. Here, an entropy‐derived regulation strategy was proposed to engineer disordered interfacial water structures, which induces a flexible and adaptive environment that can substantially enhance the reactant transport dynamics and reaction kinetics. Taking a conjugated coordination polymer aerogel with homogeneous single‐atom metal active sites as the model system, a comparative study investigating high‐entropy and low‐entropy conjugated coordination polymer aerogels (denoted as HE‐CCPA and LE‐CCPA) was carried out. Our findings reveal that, relative to LE‐CCPA, the inhomogeneity of electron density distribution and reactant adsorption across multiple different single‐atom metal sites of the HE‐CCPA profoundly disrupts the rigid hydrogen‐bond network, resulting in disordered interfacial water structures that can appreciably facilitate the transport dynamics of hydroxide ion reactants to improve the alkaline oxygen evolution kinetics. These findings highlight disordered interfacial water engineering as a promising approach for performance enhancement in widespread aqueous electrocatalysis.",
-        "authors": [
-          "Shuting Zhan",
-          "Shouhan Zhang",
-          "Xinyue Xu",
-          "Ziwei Ma",
-          "Li Hu",
-          "Yuhang Wan",
-          "Hui Zheng",
-          "Longsheng Zhang",
-          "Tianxi Liu",
-          "Yi Xie"
-        ],
-        "institutions": [],
-        "published": "2026-09-04",
-        "journal": "Advanced Functional Materials",
-        "doi": "10.1002/adfm.78268",
-        "url": "https://doi.org/10.1002/adfm.78268",
-        "sources": [
-          "Crossref"
-        ],
-        "score": 34,
-        "scores": {
-          "topic": 18,
-          "method": 0,
-          "quality": 8,
-          "novelty": 6,
-          "network": 0,
-          "applied": 0,
-          "archive": 2,
-          "penalty": 0
-        },
-        "quality_tier": "strong",
-        "quality_hits": [
-          "Advanced Functional Materials"
-        ],
-        "hits": {
-          "framework": [
-            "coordination polymer"
-          ],
-          "conductive": [
-            "conjugated"
-          ],
-          "mesoporous": [],
-          "assembly": [],
-          "electrochemical": [],
-          "materials": [
-            "coordination",
-            "polymer"
-          ]
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。",
-        "selection_tier": "核心推荐",
-        "title_zh": "具有无序界面水结构的共轭配位聚合物气凝胶用于增强电催化析氧反应动力学",
-        "summary_zh": "本研究提出熵调控策略构建无序界面水结构，以高熵共轭配位聚合物气凝胶（HE-CCPA）为模型，证明多单原子位点的电子密度不均匀性可破坏刚性氢键网络，促进氢氧根传输，显著改善碱性析氧反应动力学。",
-        "research_details_zh": "研究问题聚焦于电催化剂局部化学环境的调控，旨在通过打破界面水分子的刚性氢键网络来促进反应物传输动力学。材料体系为具有均匀单原子金属活性位点的共轭配位聚合物气凝胶，具体比较了高熵（HE-CCPA）与低熵（LE-CCPA）两种体系。设计策略为熵衍生调控策略，通过引入多种不同的单原子金属位点构建高熵环境。研究过程包括对HE-CCPA和LE-CCPA进行对比研究，考察其界面水结构、电子密度分布、反应物吸附行为及碱性析氧反应性能。研究发现，相对于LE-CCPA，HE-CCPA中多个不同单原子金属位点上的电子密度分布不均匀性和反应物吸附差异显著破坏了刚性氢键网络，形成无序界面水结构，从而促进氢氧根离子的传输动力学，改善碱性析氧反应动力学。该研究凸显了无序界面水工程作为提升水相电催化性能的潜在途径。",
-        "methods_zh": "摘要明确提及的方法包括：共轭配位聚合物气凝胶的制备（高熵HE-CCPA与低熵LE-CCPA）；单原子金属活性位点的构建；界面水结构调控（熵衍生调控策略）；对比研究不同熵态样品的电催化析氧性能。摘要未报告具体的合成步骤、单原子位点种类与含量、气凝胶结构表征及电化学测试的具体条件与数值。",
-        "relevance_zh": "该研究涉及共轭配位聚合物气凝胶的界面水结构调控与电催化性能，与共轭MOF/COF及框架材料电化学应用主线相关。其熵调控策略和界面水工程思路对框架材料电催化领域的性能优化具有借鉴意义，属于核心推荐文献，建议全文精读以获取材料制备与电化学测试的详细数据。",
-        "evidence_note_zh": "这是摘要级解读。摘要未报告HE-CCPA和LE-CCPA的具体组成与单原子金属种类及比例、气凝胶的孔径与比表面积、界面水结构的谱学表征数据、析氧反应的过电位与Tafel斜率等定量电化学数值，这些关键细节需全文核查。",
-        "key_findings_zh": [
-          "HE-CCPA中多个不同单原子金属位点的电子密度分布不均匀性显著破坏刚性氢键网络，形成无序界面水结构",
-          "无序界面水结构可显著促进氢氧根离子反应物的传输动力学，改善碱性析氧反应动力学",
-          "相对于LE-CCPA，HE-CCPA在碱性析氧反应中表现出增强的动力学性能"
-        ]
-      },
-      {
-        "title": "A Dynamic Hydrogen‐Bonded Organic Framework With Giant OFF–ON Birefringence",
-        "abstract": "ABSTRACT Birefringence, the optical property enabling materials to split light based on polarization and propagation direction, is crucial for many technological fields, spanning from telecommunications to imaging and photonics. Particularly, controlling the birefringence is vital in high‐performance applications such as nonlinear optics, adaptable spectroscopy filters, adaptive imaging, for biomedical, and space applications. Most known switchable birefringent materials suffer from either low birefringence values or narrow tuneable values, thus hindering their use in dynamic optical systems. Here, a novel approach based on a dynamic hydrogen‐bonded organic framework (HOF) capable of reversible single crystal to single crystal transformation, during guest molecule inclusion is reported. Changes in the planar conformation of the π–π stacking between layers during guest inclusion drastically alters the birefringence off–on, from negligible values to 0.73, surpassing all known switchable materials. This approach represents a novel platform for the development of high‐performance optical devices.",
-        "authors": [
-          "Christopher A. Halliwell",
-          "Mark R. J. Elsegood",
-          "Qiang Zhu",
-          "Shaun Fowler",
-          "Sandra Miguez‐Lago",
-          "Kenny Jolley",
-          "Deobrat Singh",
-          "Raquel Lizárraga",
-          "Antonio Fernandez"
-        ],
-        "institutions": [],
-        "published": "2026-09-04",
-        "journal": "Angewandte Chemie",
-        "doi": "10.1002/ange.1172928",
-        "url": "https://doi.org/10.1002/ange.1172928",
-        "sources": [
-          "Crossref"
-        ],
-        "arxiv_id": null,
-        "openalex_id": null,
-        "score": 32,
-        "scores": {
-          "topic": 12,
-          "method": 0,
-          "quality": 15,
-          "novelty": 4,
-          "network": 0,
-          "applied": 0,
-          "archive": 1,
-          "penalty": 0
-        },
-        "quality_tier": "premium",
-        "quality_hits": [
-          "Angewandte Chemie"
-        ],
-        "hits": {
-          "framework": [
-            "hof",
-            "hydrogen bonded organic framework",
-            "hydrogen-bonded organic framework"
-          ],
-          "conductive": [],
-          "mesoporous": [],
-          "assembly": [],
-          "electrochemical": [],
-          "materials": [
-            "crystal",
-            "materials"
-          ]
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。",
-        "selection_tier": "拓展推荐",
-        "title_zh": "具有巨大OFF-ON双折射响应的动态氢键有机框架",
-        "summary_zh": "该研究报道了一种动态氢键有机框架（HOF），在客体分子包合过程中发生可逆的单晶到单晶转变，通过层间π-π堆叠的平面构象变化，实现双折射从可忽略值到0.73的OFF-ON切换，性能超越所有已知可切换双折射材料，为高性能光学器件提供了新平台。",
-        "research_details_zh": "研究问题聚焦于现有可切换双折射材料普遍存在的双折射值低或可调范围窄的瓶颈，难以满足动态光学系统（如非线性光学、自适应光谱滤波、生物医学与空间成像）的需求。材料体系为一种动态氢键有机框架（HOF），其核心设计策略是利用框架的动态性，在客体分子包合过程中实现可逆的单晶到单晶转变。研究过程表明，客体包合引起层间π-π堆叠的平面构象发生显著变化，从而大幅改变材料的光学各向异性，使双折射从接近零的值跃升至0.73，实现OFF-ON式切换。该结果超越了所有已知的可切换双折射材料，证明动态HOF可作为高性能光学器件开发的新型平台。研究意义在于为动态光学材料提供了一种基于超分子框架结构转变的全新机制，拓展了框架材料在光子学领域的应用潜力。",
-        "methods_zh": "摘要明确报告的方法包括：利用动态氢键有机框架（HOF）进行客体分子包合实验，通过单晶到单晶转变过程实现结构可逆变化；采用双折射测量表征光学性能，对比客体包合前后的双折射值变化；通过结构分析关联层间π-π堆叠构象与光学性质的关系。摘要未报告具体的合成条件、晶体生长方法、客体分子种类、表征仪器细节及定量测试参数。",
-        "relevance_zh": "该研究为动态HOF在光学调控领域的应用提供了直接证据，展示了框架材料结构动态性与宏观光学性能之间的关联，对理解框架材料的结构-性能关系具有参考价值。其OFF-ON双折射切换机制可能为后续设计响应型框架材料提供新思路。但摘要未涉及电化学合成或自组装技术，与主线中框架材料组装方向的直接关联有限，建议作为拓展阅读，若需深入理解机制细节，值得全文精读。",
-        "evidence_note_zh": "这是摘要级解读，仅基于原文摘要内容。双折射值0.73、单晶到单晶转变、π-π堆叠构象变化等结论均来自摘要明确报告，但具体实验条件（如客体分子种类、温度、溶剂体系）、定量表征方法（如双折射测量波长与设备）、可逆循环次数及稳定性数据等关键细节仍需全文核查。",
-        "key_findings_zh": [
-          "动态HOF在客体分子包合过程中发生可逆的单晶到单晶转变，驱动双折射从可忽略值切换至0.73，实现OFF-ON式响应",
-          "层间π-π堆叠的平面构象变化是双折射显著改变的结构机制",
-          "该材料的双折射值0.73超越所有已知可切换双折射材料"
         ]
       }
     ]
