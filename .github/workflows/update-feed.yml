@@ -2,6 +2,11 @@ name: Update literature RSS
 
 on:
   workflow_dispatch:
+    inputs:
+      rebuild:
+        description: "Rebuild yesterday even if already published"
+        type: boolean
+        default: false
   push:
     branches: ["main"]
     paths:
@@ -32,46 +37,48 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url || steps.deployment_primary.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Check whether the daily digest already exists
+      - name: Find missing digests over the last three Beijing days
         id: guard
-        shell: bash
+        env:
+          REBUILD: ${{ inputs.rebuild && 'true' || 'false' }}
         run: |
           python - <<'PY'
           import datetime as dt
           import json
           import os
-
-          china_tz = dt.timezone(dt.timedelta(hours=8))
-          target_date = (dt.datetime.now(china_tz).date() - dt.timedelta(days=1)).isoformat()
-          digest_exists = False
-          try:
-              with open("public/digests.json", encoding="utf-8") as handle:
-                  digests = json.load(handle)
-              digest_exists = any(item.get("date") == target_date for item in digests)
-          except (FileNotFoundError, json.JSONDecodeError):
-              pass
-
-          # Manual runs and relevant code/config pushes intentionally rebuild the feed.
-          # Only redundant scheduled runs are skipped after the first one succeeds.
-          should_run = os.environ.get("GITHUB_EVENT_NAME") != "schedule" or not digest_exists
+          from pathlib import Path
+          from literature_rss import write_markdown_archive
+          
+          today = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date()
+          digests = json.loads(Path("public/digests.json").read_text(encoding="utf-8"))
+          existing = {item["date"]: item for item in digests}
+          dates = []
+          for offset in (3, 2, 1):
+              day = (today - dt.timedelta(days=offset)).isoformat()
+              if day not in existing or (offset == 1 and os.environ.get("REBUILD") == "true"):
+                  dates.append(day)
+              elif not Path("issues", day[:4], day + ".md").exists():
+                  write_markdown_archive(existing[day], "issues")
+                  print("Restored archive:", day)
+          print("Digest dates to generate:", dates)
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-              output.write(f"should_run={'true' if should_run else 'false'}\n")
-              output.write(f"target_date={target_date}\n")
-          print(
-              f"Target date: {target_date}; digest exists: {digest_exists}; "
-              f"build feed: {should_run}"
-          )
+              print("dates=" + " ".join(dates), file=output)
           PY
-      - name: Build feed
-        if: steps.guard.outputs.should_run == 'true'
-        run: python literature_rss.py --output public
+      - name: Build missing digests oldest first
+        if: steps.guard.outputs.dates != ''
         env:
+          DATES: ${{ steps.guard.outputs.dates }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: |
+          for day in $DATES; do
+            python literature_rss.py --output public --date "$day" || exit 1
+          done
       - name: Commit updated feed state
-        if: steps.guard.outputs.should_run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
