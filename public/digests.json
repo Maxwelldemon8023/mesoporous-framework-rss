@@ -1,5 +1,820 @@
 [
   {
+    "date": "2026-12-20",
+    "search_start": "2026-12-18",
+    "generated_at": "2026-12-20T20:34:46Z",
+    "papers": [
+      {
+        "title": "Pulsed Electrosynthesis of Cyclohexanone Oxime on Mesoporous Intermetallic Ga1Pt1 by Engineering Dynamic NH2OH Formation–Desorption Equilibrium",
+        "abstract": "Abstract Electrochemical synthesis of cyclohexanone oxime (CYCO) from nitrogen-containing pollutants and biomass-derived carbonyl compounds offers an important route for green caprolactam production under ambient conditions. However, how to optimize the formation of hydroxylamine intermediate (*NH2OH) and the inhibition of its further hydrogenation remains unresolved, which inevitably results in unsatisfied performance for selective CYCO synthesis. Herein, pulsed electrocatalysis (PE) is proposed to balance chemisorption properties of *NH2OH formed on mesoporous intermetallic Ga1Pt1 (i-Ga1Pt1). Mechanism studies from a series of controlled experiments and in situ characterizations reveal that the *NH2OH intermediate is favorably formed on the i-Ga1Pt1 surface and then desorbed into the near-surface solution without further hydrogenation under PE mode for the subsequent C−N coupling reaction. This route achieves highly efficient CYCO synthesis from cyclohexanone and KNO2 through dynamic NH2OH generation–desorption equilibrium, including Faradaic efficiency of 95.0%, yield rate of 0.42 mmol mgPt−1 h−1, and excellent cycling stability over 20 cycles. Meanwhile, the PE mode with mesoporous i-Ga1Pt1 as electrocatalyst is also demonstrated to be scalable in a flow cell. Our proposed PE strategy aims to optimize chemical adsorption properties of key intermediates, offering an approach for sustainable synthesis of diverse C−N coupling products.",
+        "authors": [
+          "Dongping Fan",
+          "Huiqin Yao",
+          "Lizhi Sun",
+          "Ben Liu"
+        ],
+        "institutions": [],
+        "published": "2026-12-18",
+        "journal": "ACS Applied Materials &amp; Interfaces",
+        "doi": "10.1021/acsami.6c18947",
+        "url": "https://doi.org/10.1021/acsami.6c18947",
+        "sources": [
+          "Crossref"
+        ],
+        "score": 50,
+        "scores": {
+          "topic": 12,
+          "method": 14,
+          "quality": 8,
+          "novelty": 8,
+          "network": 0,
+          "applied": 5,
+          "archive": 3,
+          "penalty": 0
+        },
+        "quality_tier": "strong",
+        "quality_hits": [
+          "ACS Applied Materials & Interfaces"
+        ],
+        "hits": {
+          "framework": [],
+          "conductive": [],
+          "mesoporous": [
+            "mesoporous"
+          ],
+          "assembly": [],
+          "electrochemical": [
+            "electrochemical synthesis",
+            "electrosynthesis"
+          ],
+          "materials": [
+            "mesoporous"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中介孔化、电化学合成，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "拓展推荐",
+        "late_arrival": true,
+        "title_zh": "通过调控动态NH2OH生成—脱附平衡在介孔金属间化合物Ga1Pt1上脉冲电合成环己酮肟",
+        "summary_zh": "该文提出脉冲电催化策略，在介孔金属间化合物Ga1Pt1上调控关键中间体*NH2OH的生成与脱附平衡，抑制其过度加氢，实现环己酮与KNO2高效C—N偶联合成环己酮肟，法拉第效率95.0%，产率0.42 mmol mgPt−1 h−1，并展示流动池可扩展性。",
+        "research_details_zh": "研究针对电化学合成环己酮肟中*NH2OH中间体生成与进一步加氢抑制难以兼顾的问题，以介孔金属间化合物Ga1Pt1（i-Ga1Pt1）为电催化剂，提出脉冲电催化（PE）模式，通过调控*NH2OH在催化剂表面的化学吸附性质，使其优先生成后脱附进入近表面溶液，避免进一步加氢，进而与环己酮发生C—N偶联。摘要报告通过系列对照实验和原位表征进行机制研究，证实PE模式下该动态生成—脱附平衡路径。该工作将脉冲电催化与介孔金属间化合物结构设计结合，为常温常压下由含氮污染物和生物质衍生羰基化合物绿色合成己内酰胺前体提供了策略，并展示了流动池中的可扩展性。",
+        "methods_zh": "摘要明确出现的方法包括：脉冲电催化（PE）合成环己酮肟；以介孔金属间化合物Ga1Pt1为电催化剂；系列对照实验与原位表征用于机制研究；法拉第效率、产率和循环稳定性（20个循环）评价；流动池中的可扩展性验证。具体表征手段名称、脉冲参数、电解液组成及流动池条件摘要未报告。",
+        "relevance_zh": "该文与介孔材料及电化学合成主线直接相关，展示了介孔金属间化合物与脉冲电催化结合调控中间体吸附—脱附平衡的思路，对C—N偶联电合成有参考价值。局限在于摘要未给出脉冲参数、原位表征细节和流动池条件，若关注介孔结构—电催化性能关系，值得全文精读核查。",
+        "evidence_note_zh": "本解读仅依据题目和摘要，属摘要级解读；脉冲电位/频率/占空比、电解液与pH、原位表征具体类型、介孔结构参数、对照实验设计及流动池放大条件等关键细节仍需全文核查。",
+        "key_findings_zh": [
+          "脉冲电催化模式下，*NH2OH在i-Ga1Pt1表面优先生成并脱附至近表面溶液，避免进一步加氢，从而促进后续C—N偶联反应。",
+          "由环己酮和KNO2合成环己酮肟的法拉第效率达95.0%，产率为0.42 mmol mgPt−1 h−1。",
+          "催化剂在20个循环中表现出优异的循环稳定性。",
+          "以介孔i-Ga1Pt1为电催化剂的PE模式在流动池中验证了可扩展性。"
+        ]
+      },
+      {
+        "title": "Electrostatically Gated MOF‐in‐cMOF Nanofluidic Synapse for Neuromorphic Learning and Sensing",
+        "abstract": "ABSTRACT Bioinspired nanofluidic synapses offer a promising platform for neuromorphic applications. Realizing multiple neuromorphic functionalities within a single nanofluidic device is highly desirable for constructing more sophisticated and versatile artificial bionic machinery, but remains elusive so far. Here, we report a MOF‐in‐cMOF nanofluidic synapse that integrates simultaneous neuromorphic learning and sensing capabilities. The synaptic device was constructed by in situ growing zeolitic imidazolate framework‐67 (ZIF‐67) within a porous conductive metal–organic framework (cMOF) that modulates ion translocation dynamics. We manage to emulate both the short‐term and long‐term synaptic plasticity by utilizing reversible charge adsorption/desorption and threshold‐voltage‐dependent redox chemistry of the cMOF, respectively. The device demonstrates Hebbian learning through spike‐timing‐dependent plasticity (STDP) and threshold‐switching neuromorphic learning. The programmable surface‐charge states also enable neuromorphic pressure sensing featuring tunable sensitivity and memory. This capability mimics the membrane‐voltage‐dependent mechanosensory response of biological cell membranes. These findings establish a multifunctional iontronic platform that integrates neuromorphic learning and mechanosensing within a single nanofluidic device.",
+        "authors": [
+          "He Zhao",
+          "Guoyuan Zhang",
+          "Yanxiao Hu",
+          "Xin Peng",
+          "Haoxuan Jiao",
+          "Wenqing Zhang",
+          "Yuegang Zhang",
+          "Caichao Ye",
+          "Yahui Xue"
+        ],
+        "institutions": [],
+        "published": "2026-12-18",
+        "journal": "Angewandte Chemie International Edition",
+        "doi": "10.1002/anie-26-24556",
+        "url": "https://doi.org/10.1002/anie-26-24556",
+        "sources": [
+          "Crossref journal watch"
+        ],
+        "score": 41,
+        "scores": {
+          "topic": 18,
+          "method": 0,
+          "quality": 15,
+          "novelty": 6,
+          "network": 0,
+          "applied": 0,
+          "archive": 2,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Angewandte Chemie International Edition"
+        ],
+        "hits": {
+          "framework": [
+            "metal organic framework",
+            "metal-organic framework",
+            "mof"
+          ],
+          "conductive": [
+            "conductive"
+          ],
+          "mesoporous": [],
+          "assembly": [],
+          "electrochemical": [],
+          "materials": [
+            "membrane",
+            "porous"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "核心推荐",
+        "late_arrival": true,
+        "title_zh": "静电门控MOF-in-cMOF纳米流体突触用于神经形态学习与传感",
+        "summary_zh": "该文在导电MOF中原位生长ZIF-67构建MOF-in-cMOF纳米流体突触，利用可逆电荷吸附/脱附和阈值电压依赖的氧化还原化学分别模拟短期与长期突触可塑性，实现STDP学习、阈值开关学习及可调灵敏度的神经形态压力传感。",
+        "research_details_zh": "研究面向在单一纳米流体器件中集成多种神经形态功能的难题，构建了MOF-in-cMOF纳米流体突触：在多孔导电金属有机框架（cMOF）中原位生长沸石咪唑酯骨架-67（ZIF-67），以调控离子迁移动力学。摘要报告利用cMOF的可逆电荷吸附/脱附模拟短期突触可塑性，利用阈值电压依赖的氧化还原化学模拟长期突触可塑性；器件通过脉冲时序依赖可塑性（STDP）实现赫布学习，并实现阈值开关神经形态学习。可编程表面电荷状态还赋予器件灵敏度与记忆可调的神经形态压力传感能力，模拟生物细胞膜电压依赖的机械感觉响应。该工作建立了在单一纳米流体器件中集成神经形态学习与机械传感的多功能离子电子平台。",
+        "methods_zh": "摘要明确出现的方法包括：在多孔导电MOF中原位生长ZIF-67构建MOF-in-cMOF纳米流体突触；通过可逆电荷吸附/脱附与阈值电压依赖的氧化还原化学调控离子迁移；以STDP和阈值开关评估神经形态学习；以可编程表面电荷状态评估压力传感的灵敏度与记忆。具体合成条件、器件结构参数、电学测试协议及传感性能数值摘要未报告。",
+        "relevance_zh": "该文涉及导电MOF与框架材料组装，展示MOF-in-cMOF异质结构在离子电子学与神经形态器件中的应用，对框架材料组装主线有拓展价值。局限在于摘要未报告合成细节、器件参数和定量性能，若关注cMOF离子传输调控或MOF异质组装，值得全文精读。",
+        "evidence_note_zh": "本解读仅依据题目和摘要，属摘要级解读；ZIF-67原位生长条件、cMOF组成与孔结构、器件几何与测试电压协议、STDP与传感的定量指标等关键细节仍需全文核查。",
+        "key_findings_zh": [
+          "通过cMOF的可逆电荷吸附/脱附与阈值电压依赖的氧化还原化学，分别模拟短期和长期突触可塑性。",
+          "器件通过脉冲时序依赖可塑性（STDP）实现赫布学习，并实现阈值开关神经形态学习。",
+          "可编程表面电荷状态使神经形态压力传感具备可调灵敏度与记忆，模拟细胞膜电压依赖的机械感觉响应。",
+          "在单一纳米流体器件中集成了神经形态学习与机械传感功能。"
+        ]
+      },
+      {
+        "title": "Exploring the Role of Structural Flexibility and Molecular Chirality of Amino Acids on the Supramolecular Assembly of Dipeptides",
+        "abstract": "ABSTRACT Peptide‐based supramolecular materials have attracted significant attention owing to their structural diversity, biocompatibility, and tunable functional properties. Among the various factors governing peptide self‐assembly, structural flexibility and molecular chirality play a crucial role in determining supramolecular organization and morphology. Here, we investigated the self‐assembling behaviour of several naphthalimide (NMI)‐conjugated dipeptides [NMI‐Xaa‐ L Phe‐OMe], containing either an achiral flexible amino acid (glycine, β‐alanine, and γ‐aminobutyric acid) or a chiral alanine residue at the first amino acid position. The self‐assembly studies were performed in dichloromethane‐methylcyclohexane (DCM‐MCH) mixed‐solvent system to investigate the interplay between the structural flexibility and molecular chirality on supramolecular organization. The achiral amino acid‐containing dipeptides readily formed supramolecular gels, whereas the alanine‐containing analogues failed to gelify. Circular dichroism (CD) studies revealed pronounced supramolecular chirality for dipeptides where an achiral amino acid present in the first position. Crystallographic analysis suggested that the methyl side chain of alanine introduced conformational rigidity and forced it to adopt different supramolecular arrangements than achiral amino acid‐based derivatives. FE‐SEM analysis showed a changeover from fibrillar to spherical morphology on replacement of achiral amino acid by the chiral one in the dipeptide. Overall, this work demonstrates that molecular rigidity exerts a stronger influence than additional chirality in directing the self‐assembly process, morphology, and chiroptical properties of the dipeptides.",
+        "authors": [
+          "Laboni Ghosh",
+          "Soumen Kuila",
+          "Kolimi Prashanth Reddy",
+          "Arpita Bagchi",
+          "Saharukh Hossain",
+          "Sayantani Khatua",
+          "Netraj Bandawar",
+          "Abujafar Sekh",
+          "Nairik Kumar Roy Choudhury",
+          "Goutam Pramanik",
+          "Poulami Jana",
+          "Pallab Datta",
+          "Jayanta Nanda"
+        ],
+        "institutions": [],
+        "published": "2026-12-20",
+        "journal": "Small",
+        "doi": "10.1002/smll.77221",
+        "url": "https://doi.org/10.1002/smll.77221",
+        "sources": [
+          "Crossref"
+        ],
+        "score": 39,
+        "scores": {
+          "topic": 12,
+          "method": 6,
+          "quality": 8,
+          "novelty": 8,
+          "network": 0,
+          "applied": 2,
+          "archive": 3,
+          "penalty": 0
+        },
+        "quality_tier": "strong",
+        "quality_hits": [
+          "Small"
+        ],
+        "hits": {
+          "framework": [],
+          "conductive": [
+            "conjugated"
+          ],
+          "mesoporous": [],
+          "assembly": [
+            "assembly",
+            "self assembly",
+            "self-assembly"
+          ],
+          "electrochemical": [],
+          "materials": [
+            "materials",
+            "supramolecular"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中导电/共轭框架、组装与结晶，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "拓展推荐",
+        "late_arrival": false,
+        "title_zh": "探究氨基酸结构柔性与分子手性对二肽超分子组装的作用",
+        "summary_zh": "该文研究萘酰亚胺共轭二肽在DCM-MCH混合溶剂中的自组装，比较非手性柔性氨基酸与手性丙氨酸对组装的影响，发现含非手性氨基酸者易成凝胶并表现显著超分子手性，而含丙氨酸者不成胶，表明分子刚性比额外手性更主导组装。",
+        "research_details_zh": "研究针对肽基超分子材料中结构柔性与分子手性如何影响自组装组织与形貌的问题，设计了一系列萘酰亚胺（NMI）共轭二肽[NMI-Xaa-LPhe-OMe]，第一位氨基酸分别为非手性柔性氨基酸（甘氨酸、β-丙氨酸、γ-氨基丁酸）或手性丙氨酸，并在二氯甲烷—甲基环己烷（DCM-MCH）混合溶剂体系中开展自组装研究。摘要报告含非手性氨基酸的二肽易形成超分子凝胶，而含丙氨酸的类似物不能成胶；圆二色谱显示第一位为非手性氨基酸的二肽具有显著超分子手性；晶体学分析表明丙氨酸的甲基侧链引入构象刚性，迫使其采取与非手性氨基酸衍生物不同的超分子排列；FE-SEM显示由非手性氨基酸替换为手性氨基酸后形貌由纤维状转变为球形。整体表明分子刚性比额外手性对自组装过程、形貌和手性光学性质的影响更强。",
+        "methods_zh": "摘要明确出现的方法包括：在二氯甲烷—甲基环己烷（DCM-MCH）混合溶剂中进行自组装与凝胶化研究；圆二色谱（CD）表征超分子手性；晶体学分析解析超分子排列；场发射扫描电镜（FE-SEM）观察纤维状至球形形貌变化。具体浓度、温度、凝胶测试标准、晶体学数据及CD定量信号摘要未报告。",
+        "relevance_zh": "该文属于自组装技术主线，以二肽超分子体系揭示结构柔性与手性对组装形貌和手性光学性质的相对作用，对肽基超分子材料设计有参考价值。局限在于摘要未报告定量组装参数与晶体学细节，若关注手性—刚性竞争机制，值得全文精读。",
+        "evidence_note_zh": "本解读仅依据题目和摘要，属摘要级解读；二肽浓度与溶剂比例、凝胶化判据、CD信号强度、晶体结构参数及FE-SEM制样条件等关键细节仍需全文核查。",
+        "key_findings_zh": [
+          "含非手性柔性氨基酸的二肽在DCM-MCH中易形成超分子凝胶，含丙氨酸的类似物不能成胶。",
+          "圆二色谱显示第一位为非手性氨基酸的二肽具有显著超分子手性。",
+          "晶体学分析表明丙氨酸甲基侧链引入构象刚性，导致与非手性氨基酸衍生物不同的超分子排列。",
+          "FE-SEM显示由非手性氨基酸替换为手性氨基酸后，形貌由纤维状转变为球形；分子刚性比额外手性对自组装的影响更强。"
+        ]
+      },
+      {
+        "title": "Hydrogen‐Bonded Organic Frameworks for Rechargeable Batteries: From Molecular Design to Energy‐Storage Functions",
+        "abstract": "ABSTRACT Hydrogen‐bonded organic frameworks (HOFs) are emerging crystalline porous materials whose reversible supramolecular networks offer unique opportunities for regulating ion transport, redox chemistry, and electrode/electrolyte interfaces in rechargeable batteries. However, the same dynamic hydrogen‐bonding interactions that enable structural adaptability and processability can also cause framework instability, polymorphism, and synthetic irreproducibility, creating an intrinsic stability–function trade‐off. This Review critically examines HOFs from a supramolecular engineering–transport–interface perspective. Their structural chemistry, assembly mechanisms, framework flexibility, synthetic strategies, and practical limitations are first discussed, together with comparisons to metal–organic and covalent organic frameworks. Molecular and supramolecular design principles governing framework robustness, ionic/electronic transport, and interfacial stability are then summarized. Recent advances in HOF‐based electrodes, functional separators/interlayers, and solid electrolytes for Li‐, Na‐, K‐, and Zn‐based batteries are evaluated through structure–property–function relationships. Interfacial interactions and computational approaches are further discussed, followed by perspectives on reproducibility, scalable processing, cost, and practical cell integration toward next‐generation rechargeable batteries.",
+        "authors": [
+          "Huishu Wu",
+          "Qifeng Shi",
+          "Dongsheng Wang",
+          "Wanli Ling",
+          "Kaikai Xu",
+          "Xinghua Liang",
+          "Shengguo Zhou",
+          "Jie Xu"
+        ],
+        "institutions": [],
+        "published": "2026-12-20",
+        "journal": "Small",
+        "doi": "10.1002/smll.77235",
+        "url": "https://doi.org/10.1002/smll.77235",
+        "sources": [
+          "Crossref"
+        ],
+        "score": 38,
+        "scores": {
+          "topic": 18,
+          "method": 2,
+          "quality": 8,
+          "novelty": 6,
+          "network": 0,
+          "applied": 2,
+          "archive": 2,
+          "penalty": 0
+        },
+        "quality_tier": "strong",
+        "quality_hits": [
+          "Small"
+        ],
+        "hits": {
+          "framework": [
+            "covalent organic frameworks",
+            "hof",
+            "hofs",
+            "hydrogen-bonded organic frameworks"
+          ],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [
+            "assembly"
+          ],
+          "electrochemical": [],
+          "materials": [
+            "crystalline",
+            "materials",
+            "porous",
+            "supramolecular"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "核心推荐",
+        "late_arrival": false,
+        "title_zh": "用于可充电电池的氢键有机框架：从分子设计到储能功能",
+        "summary_zh": "该综述从超分子工程、传输与界面视角系统评述HOFs在可充电电池中的应用，讨论其结构化学、组装机制、框架柔性与合成策略，并总结电极、隔膜/中间层和固态电解质中的结构—性能—功能关系。",
+        "research_details_zh": "本文聚焦氢键有机框架（HOFs）在可充电电池中的结构设计与储能功能。摘要指出，HOFs的可逆超分子网络可调控离子传输、氧化还原化学及电极/电解质界面，但赋予结构适应性和可加工性的动态氢键也会导致框架不稳定、多晶型和合成不可重复性，形成稳定性—功能的内在权衡。综述先讨论HOFs的结构化学、组装机制、框架柔性、合成策略与实际局限，并与金属有机框架和共价有机框架比较；随后总结调控框架稳健性、离子/电子传输和界面稳定性的分子与超分子设计原则；再通过结构—性质—功能关系评估HOFs在锂、钠、钾、锌基电池的电极、功能隔膜/中间层和固态电解质中的进展，并讨论界面相互作用、计算方法以及可重复性、可规模化加工、成本和实际电池集成等前景。",
+        "methods_zh": "摘要表明本文为综述，未报告具体实验方法。其内容涵盖HOFs结构化学、组装机制、框架柔性和合成策略的讨论，与金属有机框架和共价有机框架的比较，结构—性质—功能关系分析，界面相互作用与计算方法的讨论，以及可重复性、可规模化加工、成本和实际电池集成等视角。具体表征与测试方法摘要未报告。",
+        "relevance_zh": "该综述直接契合框架材料组装与储能应用主线，尤其涉及HOFs的组装机制、框架柔性和界面调控，可为介孔/多孔框架材料在电池中的设计提供概念框架。其局限是摘要级信息未给出具体材料体系和性能数据，建议全文精读以获取设计原则与案例细节。",
+        "evidence_note_zh": "这是摘要级解读，仅依据题目和摘要。HOFs的具体化学结构、合成条件、表征手段、电池性能数值、计算方法和对比数据均需全文核查，摘要未报告相应细节。",
+        "key_findings_zh": [
+          "HOFs的动态氢键既赋予结构适应性和可加工性，也带来框架不稳定、多晶型和合成不可重复性，构成稳定性—功能权衡。",
+          "综述从超分子工程—传输—界面视角归纳了调控框架稳健性、离子/电子传输和界面稳定性的分子与超分子设计原则。",
+          "HOFs已被评估用于锂、钠、钾、锌基电池的电极、功能隔膜/中间层和固态电解质，但摘要未报告具体性能数值。",
+          "摘要强调可重复性、可规模化加工、成本和实际电池集成仍是面向下一代可充电电池需关注的问题。"
+        ]
+      },
+      {
+        "title": "Light‐Controlled In Situ Habituation‐Like Behavior in Supramolecular Polymerization",
+        "abstract": "ABSTRACT Habituation is a simple form of nonassociative learning characterized by the progressive attenuation of a response to repeated stimulation. Although this phenomenon has inspired learning‐like functions in artificial materials and devices, the principles underlying habituation in self‐assembly remain poorly understood. Herein, we demonstrate in situ habituation‐like behavior in supramolecular polymerization by coupling persistent structural information from light‐induced disassembly with a metastable assembly pathway. We designed a photoswitchable azobenzene derivative bearing chiral bisamide motifs and solubilizing chains ( ( E )‐AzoBis ) that undergoes hierarchical supramolecular polymerization in nonpolar media through kinetically accessible metastable states. Reversible irradiation at 365 and 430 nm couples photoisomerization to disassembly and reassembly, leaving residual aggregate fragments that influence subsequent reassembly. Repeated photoirradiation cycles progressively shorten the reassembly lag without altering the final supramolecular state, thus demonstrating habituation‐like behavior. Thermal resetting removes the persistent aggregate state and restores the initial response, revealing a reversible history dependence. Our findings shed light on the supramolecular design principles for habituation‐like behavior in self‐assembly and provide a basis for implementing learning‐like functions in self‐assembled materials.",
+        "authors": [
+          "Alejandro Martínez‐Manjarrés",
+          "Franziska Helmrich",
+          "Julia Terlau",
+          "Gustavo Fernández"
+        ],
+        "institutions": [],
+        "published": "2026-12-20",
+        "journal": "Angewandte Chemie International Edition",
+        "doi": "10.1002/anie.4233814",
+        "url": "https://doi.org/10.1002/anie.4233814",
+        "sources": [
+          "Crossref journal watch"
+        ],
+        "score": 37,
+        "scores": {
+          "topic": 6,
+          "method": 6,
+          "quality": 15,
+          "novelty": 6,
+          "network": 0,
+          "applied": 2,
+          "archive": 2,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Angewandte Chemie International Edition"
+        ],
+        "hits": {
+          "framework": [],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [
+            "assembly",
+            "self assembly",
+            "self-assembly"
+          ],
+          "electrochemical": [],
+          "materials": [
+            "materials",
+            "supramolecular"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "拓展推荐",
+        "late_arrival": false,
+        "title_zh": "超分子聚合中的光控原位类习惯化行为",
+        "summary_zh": "该研究通过光开关偶氮苯衍生物的分级超分子聚合，将光致解组装留下的持久结构信息与亚稳态组装路径耦合，实现重复光照下重组装滞后期逐渐缩短的类习惯化行为，并可通过热重置恢复初始响应。",
+        "research_details_zh": "本文研究自组装中类习惯化行为的超分子原理。习惯化是重复刺激下响应逐渐减弱的非联想学习形式，但其在自组装中的机制尚不清晰。作者设计含手性双酰胺基元和增溶链的光开关偶氮苯衍生物（E）-AzoBis，其在非极性介质中经动力学可及的亚稳态进行分级超分子聚合。365和430 nm可逆光照将光异构化与解组装/重组装耦合，解组装后残留的聚集体碎片影响后续重组装。重复光照射循环使重组装滞后期逐渐缩短，而最终超分子状态不变，表现出类习惯化行为；热重置去除持久聚集体状态并恢复初始响应，显示可逆的历史依赖性。该工作为自组装材料中实现学习样功能提供超分子设计原则。",
+        "methods_zh": "摘要明确的方法包括：设计含手性双酰胺基元和增溶链的光开关偶氮苯衍生物（E）-AzoBis；在非极性介质中进行分级超分子聚合；使用365和430 nm可逆光照实现光异构化及解组装/重组装循环；通过重复光照射观察重组装滞后期变化；采用热重置去除持久聚集体状态并恢复初始响应。具体表征手段和定量动力学数据摘要未报告。",
+        "relevance_zh": "该研究属于自组装技术主线，展示了光控超分子聚合中历史依赖的类学习行为，对理解动态自组装路径和刺激响应材料设计有参考价值。其材料体系为偶氮苯衍生物而非框架材料，与介孔导电MOF/COF/HOF主线关联较间接，可作为自组装机制拓展阅读，是否精读取决于对学习样自组装功能的兴趣。",
+        "evidence_note_zh": "这是摘要级解读，仅依据题目和摘要。具体分子结构细节、溶剂种类、浓度、光照强度、聚合表征方法、滞后期定量数据和热重置条件均需全文核查，摘要未报告相应细节。",
+        "key_findings_zh": [
+          "（E）-AzoBis在非极性介质中经动力学可及的亚稳态进行分级超分子聚合。",
+          "365和430 nm可逆光照耦合光异构化与解组装/重组装，残留聚集体碎片影响后续重组装。",
+          "重复光照射循环逐渐缩短重组装滞后期，但不改变最终超分子状态，表现为类习惯化行为。",
+          "热重置可去除持久聚集体状态并恢复初始响应，表明该历史依赖行为可逆。"
+        ]
+      },
+      {
+        "title": "Solvent‐Directed Topology Divergence in Covalent Organic Frameworks for Tunable Hydrogen Peroxide Photosynthesis",
+        "abstract": "ABSTRACT Unraveling the intrinsic structure‐property relationships in covalent organic frameworks (COFs) remains a formidable challenge, as variations in framework topology are typically convoluted with changes in chemical composition. Herein, we report a solvent‐directed strategy to construct topologically distinct COF isomers from identical building blocks. By modulating the solvent environment, the framework was selectively directed toward either a sql or kgm topology, while preserving the same chemical composition and linkage chemistry. The topological isomerism provides an unprecedented platform to unambiguously decouple structural effects from chemical variables during hydrogen peroxide (H 2 O 2 ) photosynthesis. Remarkably, COF‐BDF‐BAQD‐ sql exhibits a drastically enhanced photocatalytic H 2 O 2 evolution rate in pure water without any sacrificial agent compared to its kgm counterpart. Combined experimental and theoretical studies reveal that the excellent performance of COF‐BDF‐BAQD‐ sql originates from topology‐enabled electronic advantages, including extended π‐conjugation, increased band dispersion, reduced exciton binding energy, and more continuous charge transport pathways, which collectively facilitate efficient exciton dissociation and favorable interfacial electron transfer to oxygen molecules, thereby promoting the photocatalytic performance. This work provides direct experimental evidence that topology engineering represents a powerful strategy to modulate the photocatalytic performance of COFs, offering new opportunities for the rational design of high‐performance crystalline materials for solar‐to‐chemical energy conversion.",
+        "authors": [
+          "Ke‐Hui Xie",
+          "Cong‐Xue Liu",
+          "Hao‐Yu Zhang",
+          "Jing‐Lan Kan",
+          "Yan Geng",
+          "Guang‐Bo Wang"
+        ],
+        "institutions": [],
+        "published": "2026-12-20",
+        "journal": "Small",
+        "doi": "10.1002/smll.77327",
+        "url": "https://doi.org/10.1002/smll.77327",
+        "sources": [
+          "Crossref"
+        ],
+        "score": 34,
+        "scores": {
+          "topic": 18,
+          "method": 0,
+          "quality": 8,
+          "novelty": 6,
+          "network": 0,
+          "applied": 0,
+          "archive": 2,
+          "penalty": 0
+        },
+        "quality_tier": "strong",
+        "quality_hits": [
+          "Small"
+        ],
+        "hits": {
+          "framework": [
+            "cof",
+            "cofs",
+            "covalent organic frameworks"
+          ],
+          "conductive": [
+            "charge transport"
+          ],
+          "mesoporous": [],
+          "assembly": [],
+          "electrochemical": [],
+          "materials": [
+            "crystalline",
+            "materials"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "核心推荐",
+        "late_arrival": false,
+        "title_zh": "共价有机框架中溶剂导向的拓扑分化用于可调过氧化氢光合成",
+        "summary_zh": "该研究以相同构筑单元通过溶剂调控选择性构建sql和kgm两种拓扑的COF异构体，在保持化学组成和连接化学一致的前提下解耦拓扑结构效应，发现sql拓扑COF在纯水中无牺牲剂条件下显著提升光催化过氧化氢生成速率。",
+        "research_details_zh": "本文针对COF中拓扑变化常与化学组成变化混杂、难以厘清本征结构—性能关系的问题，提出溶剂导向策略，从相同构筑单元构建拓扑不同的COF异构体。通过调控溶剂环境，框架被选择性导向sql或kgm拓扑，同时保持相同化学组成和连接化学，从而在过氧化氢光合成中解耦结构效应与化学变量。结果显示，COF-BDF-BAQD-sql在纯水中无任何牺牲剂条件下的光催化H2O2生成速率较kgm对应物显著提高。实验与理论结合研究表明，sql拓扑的性能优势源于拓扑赋予的电子优势，包括扩展的π共轭、增加的能带色散、降低的激子结合能以及更连续的电荷传输路径，共同促进激子解离和向氧分子的有利界面电子转移。该工作为通过拓扑工程调控COF光催化性能提供直接实验证据。",
+        "methods_zh": "摘要明确的方法包括：采用溶剂导向策略从相同构筑单元合成sql和kgm拓扑的COF异构体；在纯水中无牺牲剂条件下测试光催化H2O2生成性能；结合实验与理论研究分析电子结构、π共轭、能带色散、激子结合能和电荷传输路径。具体合成条件、表征手段、光源和性能测试细节摘要未报告。",
+        "relevance_zh": "该研究直接契合共轭COF框架材料主线，通过拓扑异构体解耦结构—性能关系，对COF的拓扑工程和光催化设计有明确参考价值。其局限是摘要未给出具体合成条件、表征数据和性能数值，建议全文精读以获取溶剂调控细节和定量结果。",
+        "evidence_note_zh": "这是摘要级解读，仅依据题目和摘要。溶剂种类与比例、合成温度与时间、表征方法、光催化测试条件、H2O2生成速率数值及理论计算细节均需全文核查，摘要未报告相应细节。",
+        "key_findings_zh": [
+          "通过溶剂调控，从相同构筑单元选择性构建sql和kgm两种拓扑的COF异构体，并保持相同化学组成和连接化学。",
+          "COF-BDF-BAQD-sql在纯水中无牺牲剂条件下的光催化H2O2生成速率较kgm对应物显著提高，摘要未报告具体数值。",
+          "实验与理论研究表明，sql拓扑的优势源于扩展π共轭、增加能带色散、降低激子结合能和更连续电荷传输路径，促进激子解离及向氧分子的界面电子转移。",
+          "该工作提供直接实验证据，表明拓扑工程可调控COF光催化性能。"
+        ]
+      },
+      {
+        "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
+        "abstract": "Excitonic effects govern charge-carrier dynamics in photocatalytic covalent organic frameworks (COFs), but controlling them at single-atom catalytic sites remains challenging. Here we construct β-ketoenamine-linked cobalt single-atom COFs by jointly tuning sulfonic acid functionalities and π-conjugated backbones to promote exciton dissociation. Incorporating a disulfonated stilbene skeleton strengthens the internal electric field, yielding a ght-induced surface potential of 57 mV and lowering the exciton binding energy to 14.60 meV. Enhanced exciton dissociation and charge separation facilitate peroxymonosulfate activation and the formation of high-valent cobalt-oxo species. Consequently, the optimized Co SA /DASD-COF completely degrades 4-chlorophenol (10 mg L −1 ) within 7 min, with a turnover frequency of 0.75 min −1 . It also exhibits higher apparent quantum efficiency and lower energy consumption than its monosulfonated and benzenedisulfonic counterparts. These findings connect framework-level electronic regulation with exciton dynamics and cobalt-mediated oxidation, providing a molecular design strategy for energy-efficient photo-Fenton-like water treatment.",
+        "authors": [
+          "Minghao Fan",
+          "Conghui Wang",
+          "Zhuoya Fang",
+          "Junjun Pei",
+          "Shenglian Luo",
+          "Kai Yin",
+          "Jinming Luo"
+        ],
+        "institutions": [
+          "Hunan University",
+          "Shanghai Jiao Tong University",
+          "Hunan University",
+          "Shanghai Jiao Tong University",
+          "Hunan University",
+          "Hunan University",
+          "Hunan University",
+          "Shanghai Jiao Tong University"
+        ],
+        "published": "2026-12-19",
+        "journal": "Nature Communications",
+        "doi": "10.1038/s41467-026-80998-4",
+        "openalex_id": "https://openalex.org/W7252996105",
+        "url": "https://doi.org/10.1038/s41467-026-80998-4",
+        "sources": [
+          "OpenAlex"
+        ],
+        "arxiv_id": null,
+        "score": 34,
+        "scores": {
+          "topic": 18,
+          "method": 0,
+          "quality": 8,
+          "novelty": 6,
+          "network": 0,
+          "applied": 0,
+          "archive": 2,
+          "penalty": 0
+        },
+        "quality_tier": "strong",
+        "quality_hits": [
+          "Nature Communications"
+        ],
+        "hits": {
+          "framework": [
+            "cof",
+            "cofs",
+            "covalent organic frameworks"
+          ],
+          "conductive": [
+            "conjugated",
+            "π-conjugated"
+          ],
+          "mesoporous": [],
+          "assembly": [],
+          "electrochemical": [],
+          "materials": []
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。",
+        "selection_tier": "核心推荐",
+        "late_arrival": true,
+        "title_zh": "二磺酸基芪促进钴单原子COF中的激子解离用于类光芬顿水净化",
+        "summary_zh": "该研究通过同时调控磺酸官能团与π共轭骨架，构建β-酮烯胺连接的钴单原子COF，以二磺酸基芪骨架增强内建电场、降低激子结合能，促进激子解离与过一硫酸盐活化，实现4-氯苯酚快速降解。",
+        "research_details_zh": "研究针对光催化COF中激子效应主导载流子动力学、但难以在单原子催化位点层面调控的问题，构建了β-酮烯胺连接的钴单原子COF体系，并联合调控磺酸官能团与π共轭骨架以促进激子解离。设计上引入二磺酸基芪骨架以增强内建电场，并与单磺酸化及苯二磺酸对照体系进行比较。研究过程包括光诱导表面电位与激子结合能的测定，以及过一硫酸盐活化、高价钴氧物种形成和4-氯苯酚降解性能评价，同时比较表观量子效率与能耗。该工作将框架层面的电子调控与激子动力学及钴介导氧化联系起来，为节能型类光芬顿水处理提供分子设计策略。",
+        "methods_zh": "摘要明确出现的方法包括：构建β-酮烯胺连接的钴单原子COF并进行磺酸官能团与π共轭骨架的联合调控；测定光诱导表面电位和激子结合能；评价过一硫酸盐活化、高价钴氧物种形成及4-氯苯酚降解性能；比较表观量子效率与能耗。具体合成条件、表征手段与测试参数摘要未报告。",
+        "relevance_zh": "该文直接契合共轭COF与框架材料电子调控主线，展示了通过骨架官能团设计调控激子动力学并耦合单原子催化位点的思路，对介孔导电/共轭框架的光电催化设计有参考价值。局限在于摘要未给出孔结构、导电性及稳定性数据，建议全文精读以核查合成细节与机制证据。",
+        "evidence_note_zh": "本解读仅依据题目与摘要，属摘要级解读；COF的具体合成条件、孔结构参数、表征手段、稳定性与循环性能、高价钴氧物种的直接证据及能耗数值等关键细节仍需全文核查。",
+        "key_findings_zh": [
+          "引入二磺酸基芪骨架增强内建电场，光诱导表面电位达57 mV，激子结合能降至14.60 meV。",
+          "优化的Co SA/DASD-COF在7 min内完全降解10 mg L−1的4-氯苯酚，周转频率为0.75 min−1。",
+          "激子解离与电荷分离增强促进过一硫酸盐活化及高价钴氧物种形成。",
+          "相比单磺酸化和苯二磺酸对照体系，该材料表现出更高的表观量子效率和更低的能耗。"
+        ]
+      },
+      {
+        "title": "Microwave Synthesis of Robust Tetrapyrazinoporphyrazine Covalent Organic Frameworks for Efficient Electrochemical H 2 O 2 Production",
+        "abstract": "ABSTRACT Sustainable generation of hydrogen peroxide (H 2 O 2 ) through electrocatalysis and photocatalysis with covalent organic frameworks (COFs) has garnered significant attention in recent years. However, COFs are typically imine‐linked species prepared via solvothermal synthesis, which suffers from poor chemical stability, low yield, sensitive reaction conditions, and long reaction time, thus hindering practical applications. Herein, three robust two‐dimensional functional COFs, namely USTB‐75∼USTB‐77, have been designed and synthesized via microwave synthesis within 2 h. These frameworks are polymerized from an octacarboxy‐substituted tetrapyrazinoporphyrazine cobalt(II) monomer linked by either bis(pyrrolo[1,2‐ a ]imidazolone)benzene or imide units. The resulting COFs exhibit good hydrophilicity and chemical stability, and they retain crystalline lattice under strongly acidic or basic conditions. Furthermore, they display efficient electrocatalytic activity for H 2 O 2 production. In particular, USTB‐75 delivers a high H 2 O 2 generation rate of 11 329 mmol g −1 h −1 , outperforming state‐of‐the‐art molecule‐based catalysts. It can produce H 2 O 2 at a concentration of ca . 3 wt% with a Faradaic efficiency of ∼95% under a current density of 120 mA cm − 2 after 20 h. Systematic experimental and theoretical studies reveal that the enhanced electron density of cobalt sites and good hydrophilicity of USTB‐75 significantly promote the preferential binding and easy diffusion of water to Co active sites, enhancing the electrocatalytic capability.",
+        "authors": [
+          "Xiao Wang",
+          "Xu Ding",
+          "Yucheng Jin",
+          "Zhongzhi Liu",
+          "Weiwei Zhang",
+          "Bowen Li",
+          "Miao Xu",
+          "Aleksey Chufarin",
+          "Pavel A. Stuzhin",
+          "Yongshu Xie",
+          "Hailong Wang",
+          "Jianzhuang Jiang"
+        ],
+        "institutions": [],
+        "published": "2026-12-20",
+        "journal": "Angewandte Chemie International Edition",
+        "doi": "10.1002/anie-26-24114",
+        "url": "https://doi.org/10.1002/anie-26-24114",
+        "sources": [
+          "Crossref",
+          "Crossref journal watch"
+        ],
+        "arxiv_id": null,
+        "openalex_id": null,
+        "score": 32,
+        "scores": {
+          "topic": 12,
+          "method": 0,
+          "quality": 15,
+          "novelty": 4,
+          "network": 0,
+          "applied": 0,
+          "archive": 1,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Angewandte Chemie International Edition"
+        ],
+        "hits": {
+          "framework": [
+            "cofs",
+            "covalent organic frameworks"
+          ],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [],
+          "electrochemical": [],
+          "materials": [
+            "crystalline"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。",
+        "selection_tier": "高质量框架推荐",
+        "late_arrival": false,
+        "title_zh": "微波合成稳健四吡嗪并卟啉嗪共价有机框架用于高效电化学产过氧化氢",
+        "summary_zh": "该研究以八羧基取代四吡嗪并卟啉嗪钴单体与双吡咯并咪唑酮苯或酰亚胺单元聚合，经微波合成在2 h内制备三种稳健二维COF，USTB-75实现高过氧化氢生成速率与高法拉第效率。",
+        "research_details_zh": "研究针对COF多经溶剂热合成、化学稳定性差、产率低、反应条件敏感且耗时长的问题，设计并合成了三种稳健二维功能COF（USTB-75至USTB-77）。材料由八羧基取代四吡嗪并卟啉嗪钴(II)单体与双(吡咯并[1,2-a]咪唑酮)苯或酰亚胺单元聚合而成，采用微波合成在2 h内完成。所得COF具有良好亲水性和化学稳定性，在强酸或强碱条件下仍保持晶格。研究进一步评价其电催化产过氧化氢性能，并结合系统实验与理论研究揭示钴位点电子密度增强与亲水性对水优先结合及向钴活性位点扩散的促进作用。",
+        "methods_zh": "摘要明确出现的方法包括：微波合成制备三种二维COF；在强酸和强碱条件下考察化学稳定性与晶格保持；电催化产过氧化氢性能测试（生成速率、浓度、法拉第效率、电流密度与运行时间）；系统实验与理论研究分析钴位点电子密度与亲水性作用。具体表征手段与测试条件摘要未报告。",
+        "relevance_zh": "该文契合共轭COF与框架材料电化学合成主线，展示了微波快速合成稳健卟啉嗪基COF的策略及其在电催化产过氧化氢中的应用，对框架材料合成方法学与电催化设计有实际参考价值。局限在于摘要未报告孔结构、导电性及长期稳定性细节，值得全文精读以核查合成与机制证据。",
+        "evidence_note_zh": "本解读仅依据题目与摘要，属摘要级解读；微波合成具体条件、单体与连接单元结构细节、孔结构参数、表征手段、稳定性测试条件及理论计算细节等关键信息仍需全文核查。",
+        "key_findings_zh": [
+          "三种二维COF（USTB-75至USTB-77）经微波合成在2 h内制得，具有良好亲水性和化学稳定性，在强酸或强碱条件下保持晶格。",
+          "USTB-75的过氧化氢生成速率达11 329 mmol g−1 h−1，优于现有分子基催化剂。",
+          "在120 mA cm−2电流密度下运行20 h后，可产约3 wt%过氧化氢，法拉第效率约95%。",
+          "实验与理论研究表明，钴位点电子密度增强和良好亲水性促进水优先结合并易于扩散至钴活性位点。"
+        ]
+      },
+      {
+        "title": "Hydrogen‐Bonding Isoindigo‐Based Covalent Organic Frameworks for O 2 ‐Tolerant Electrochemical CO 2 Capture",
+        "abstract": "ABSTRACT Nearly all solid‐state sorbents for electrochemically mediated CO 2 capture degrade in the presence of O 2 , limiting their use in industrial carbon capture applications. While hydrogen‐bonding redox carriers such as isoindigo molecules have shown promising O 2 stability in flow‐based devices, synthetic challenges stemming from poor monomer solubility have prevented their integration into extended porous materials. In this study, we report the first example of an isoindigo‐based covalent organic framework (COF) with free lactam N–H groups. To preserve the intramolecular hydrogen‐bond stabilization that is essential for strong CO 2 binding while maintaining high solubility during COF synthesis, tert ‐butyloxycarbonyl (Boc) groups were used to reversibly mask the isoindigo lactam N–H sites. Robust CO 2 capture performance under aerobic conditions (5% O 2 and 10% CO 2 ) was observed, with both CO 2 release/capture and Coulombic efficiencies exceeding 90% over 15 cycles and ∼60 h of operation. Together, these results reaffirm hydrogen‐bonding interactions as a key design principle for coupling strong CO 2 binding with high O 2 stability. More broadly, this work highlights the importance of expanding beyond traditional redox carrier designs for advancing solid‐state electrochemical CO 2 capture.",
+        "authors": [
+          "Phuong H. Le",
+          "Andong Liu",
+          "A. Wang",
+          "Long Chen",
+          "Nathaniel J. Schuster",
+          "Phoebe Chu",
+          "Yayuan Liu",
+          "Dianne J. Xiao"
+        ],
+        "institutions": [
+          "University of Washington",
+          "Johns Hopkins University",
+          "University of Washington",
+          "Johns Hopkins University",
+          "University of Washington",
+          "University of Washington",
+          "Johns Hopkins University",
+          "University of Washington"
+        ],
+        "published": "2026-12-19",
+        "journal": "Angewandte Chemie",
+        "doi": "10.1002/ange.5974856",
+        "openalex_id": "https://openalex.org/W7252980235",
+        "url": "https://doi.org/10.1002/ange.5974856",
+        "sources": [
+          "Crossref journal watch",
+          "OpenAlex"
+        ],
+        "arxiv_id": null,
+        "score": 32,
+        "scores": {
+          "topic": 12,
+          "method": 0,
+          "quality": 15,
+          "novelty": 4,
+          "network": 0,
+          "applied": 0,
+          "archive": 1,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Angewandte Chemie"
+        ],
+        "hits": {
+          "framework": [
+            "cof",
+            "covalent organic framework",
+            "covalent organic frameworks"
+          ],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [],
+          "electrochemical": [],
+          "materials": [
+            "carbon",
+            "materials",
+            "porous"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。",
+        "selection_tier": "高质量框架推荐",
+        "late_arrival": true,
+        "title_zh": "氢键型异靛蓝基共价有机框架用于耐氧电化学二氧化碳捕集",
+        "summary_zh": "该研究首次报道含游离内酰胺N–H的异靛蓝基COF，通过Boc基团可逆掩蔽内酰胺N–H以兼顾溶解性与分子内氢键稳定，在有氧条件下实现高CO2捕集与释放效率及库仑效率。",
+        "research_details_zh": "研究针对固态电化学介导CO2捕集吸附剂在O2存在下易降解、而氢键型氧化还原载体异靛蓝分子因单体溶解度差难以整合进扩展多孔材料的问题，报道了首个含游离内酰胺N–H的异靛蓝基COF。设计上采用叔丁氧羰基（Boc）可逆掩蔽异靛蓝内酰胺N–H位点，以在COF合成过程中保持高溶解度，同时保留对强CO2结合至关重要的分子内氢键稳定作用。研究在有氧条件（5% O2和10% CO2）下评价CO2捕集性能，并在15次循环、约60 h运行中考察CO2释放/捕集效率与库仑效率。结果重申氢键相互作用是耦合强CO2结合与高O2稳定性的关键设计原则。",
+        "methods_zh": "摘要明确出现的方法包括：采用Boc基团可逆掩蔽异靛蓝内酰胺N–H位点以解决单体溶解度问题并合成COF；在有氧条件（5% O2和10% CO2）下评价CO2捕集与释放性能；在15次循环、约60 h运行中测定CO2释放/捕集效率与库仑效率。具体合成条件、表征手段与电化学测试参数摘要未报告。",
+        "relevance_zh": "该文契合共轭COF与框架材料组装主线，展示了通过保护基策略将氢键型氧化还原载体整合进多孔COF的设计思路，对框架材料在电化学气体捕集中的应用有参考价值。局限在于摘要未报告孔结构、导电性及O2稳定性定量对比数据，建议全文精读以核查合成与性能细节。",
+        "evidence_note_zh": "本解读仅依据题目与摘要，属摘要级解读；COF合成条件、Boc脱保护细节、孔结构参数、表征手段、电化学测试条件及与对照材料的O2稳定性定量比较等关键信息仍需全文核查。",
+        "key_findings_zh": [
+          "首次报道含游离内酰胺N–H的异靛蓝基COF，采用Boc基团可逆掩蔽内酰胺N–H以兼顾合成溶解度与分子内氢键稳定。",
+          "在5% O2和10% CO2的有氧条件下表现出稳健CO2捕集性能。",
+          "15次循环、约60 h运行中，CO2释放/捕集效率与库仑效率均超过90%。",
+          "结果重申氢键相互作用是耦合强CO2结合与高O2稳定性的关键设计原则。"
+        ]
+      },
+      {
+        "title": "Synergistic Electrolyte Self‐Purifying and Li + Desolvation Regulation via a Permselective MOF‐Tethered‐Polyacrylamide Separator",
+        "abstract": "ABSTRACT Trace moisture triggers LiPF 6 hydrolysis and accelerates electrolyte degradation, generating corrosive HF that severely compromises the stability of high‐energy lithium batteries. Conventional mitigation strategies, such as sacrificial additives or physically blended coatings, suffer from limited benefits and inherent structural defects. Herein, we report a molecularly engineered, covalently integrated metal‐organic framework‐polyacrylamide network (c‐MPN) separator that concurrently enables high‐efficiency electrolyte self‐purification and permselective ion transport. By in situ copolymerization of polyacrylamide (PAM) with vinyl‐functionalized UiO‐66 nanocrystals, the polymer covalently bridges inter‐crystalline gaps, constructing an ultrathin, robust and defect‐free interlayer. This tailored microenvironment operates via a synergistic dual‐site self‐purification mechanism: amide domains actively trap H 2 O via hydrogen bonding, while nitrogen sites in MOFs sequester HF. Concurrently, the confined polar channels induce partial Li + desolvation and redistribute anions, delivering an exceptionally high Li + transference number of 0.83. Consequently, high‐voltage Li||NCM811 cells equipped with c‐MPN@PP separator exhibit remarkable cycling stability, retaining 80.2% capacity after 200 cycles under 1000 ppm H 2 O contamination, and 91.4% after 100 cycles under 1000 ppm HF contamination, demonstrating robust chemical self‐purifying capability. This covalent strategy establishes a pioneering paradigm for highly self‐purifying, permselective MOF‐based separators, redefining them from passive barriers to active chemical regulators for high‐energy batteries in the post‐lithium period.",
+        "authors": [
+          "Yuwei Jin",
+          "Xihan Lin",
+          "Bin Wang",
+          "Jinying Liu",
+          "Zhiwei Fang",
+          "Wenming Li",
+          "Yafeng Li",
+          "Yang Sun",
+          "Songyan Bai"
+        ],
+        "institutions": [],
+        "published": "2026-12-19",
+        "journal": "Angewandte Chemie International Edition",
+        "doi": "10.1002/anie-26-24591",
+        "url": "https://doi.org/10.1002/anie-26-24591",
+        "sources": [
+          "Crossref journal watch"
+        ],
+        "score": 32,
+        "scores": {
+          "topic": 12,
+          "method": 0,
+          "quality": 15,
+          "novelty": 4,
+          "network": 0,
+          "applied": 0,
+          "archive": 1,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Angewandte Chemie International Edition"
+        ],
+        "hits": {
+          "framework": [
+            "metal organic framework",
+            "metal-organic framework",
+            "mof",
+            "mofs"
+          ],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [],
+          "electrochemical": [],
+          "materials": [
+            "crystalline",
+            "polymer"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。",
+        "selection_tier": "高质量框架推荐",
+        "late_arrival": true,
+        "title_zh": "通过选择性渗透MOF系留聚丙烯酰胺隔膜实现电解质自净化与Li+去溶剂化的协同调控",
+        "summary_zh": "该研究通过原位共聚将乙烯基功能化UiO-66与聚丙烯酰胺共价集成，构建超薄无缺陷隔膜中间层，实现水分与HF的双位点自净化及Li+选择性传输，显著提升高电压锂金属电池在污染条件下的循环稳定性。",
+        "research_details_zh": "针对痕量水分引发LiPF6水解并生成腐蚀性HF、进而损害高能锂电池稳定性的问题，该研究提出分子工程化的共价集成MOF-聚丙烯酰胺网络（c-MPN）隔膜。通过聚丙烯酰胺（PAM）与乙烯基功能化UiO-66纳米晶的原位共聚，聚合物共价桥接晶间间隙，形成超薄、坚固且无缺陷的中间层。该微环境通过双位点协同自净化机制工作：酰胺域通过氢键主动捕获H2O，MOF中的氮位点螯合HF；同时受限极性通道诱导Li+部分去溶剂化并重新分布阴离子。研究意义在于将MOF基隔膜从被动屏障重新定义为主动化学调节器。",
+        "methods_zh": "摘要明确报告的方法包括：聚丙烯酰胺与乙烯基功能化UiO-66纳米晶的原位共聚合成c-MPN网络；构建c-MPN@PP隔膜；在高电压Li||NCM811电池中进行循环性能测试，条件包括1000 ppm H2O污染下200次循环和1000 ppm HF污染下100次循环；测定Li+迁移数。摘要未报告具体表征手段、合成温度、时间及电解液组成等细节。",
+        "relevance_zh": "该工作直接涉及MOF-聚合物共价集成隔膜的设计与电化学应用，对框架材料组装和电化学合成主线具有实际参考价值，展示了共价桥接策略构建无缺陷MOF基功能层的思路。局限在于摘要未提供微观结构表征和机制的直接证据细节，建议全文精读以核查共价连接证据、通道结构及污染条件下的长期稳定性数据。",
+        "evidence_note_zh": "这是摘要级解读，仅依据题目和摘要内容。关键细节如共价键合的直接表征证据、UiO-66负载量、隔膜厚度、电解液配方、循环倍率、温度条件及自净化机制的谱学证据等均需全文核查。",
+        "key_findings_zh": [
+          "c-MPN@PP隔膜实现高达0.83的Li+迁移数",
+          "在1000 ppm H2O污染下，高电压Li||NCM811电池200次循环后容量保持率为80.2%",
+          "在1000 ppm HF污染下，100次循环后容量保持率为91.4%",
+          "双位点自净化机制：酰胺域通过氢键捕获H2O，MOF氮位点螯合HF"
+        ]
+      },
+      {
+        "title": "Hydrogen‐Bonding Isoindigo‐Based Covalent Organic Frameworks for O 2 ‐Tolerant Electrochemical CO 2 Capture",
+        "abstract": "ABSTRACT Nearly all solid‐state sorbents for electrochemically mediated CO 2 capture degrade in the presence of O 2 , limiting their use in industrial carbon capture applications. While hydrogen‐bonding redox carriers such as isoindigo molecules have shown promising O 2 stability in flow‐based devices, synthetic challenges stemming from poor monomer solubility have prevented their integration into extended porous materials. In this study, we report the first example of an isoindigo‐based covalent organic framework (COF) with free lactam N–H groups. To preserve the intramolecular hydrogen‐bond stabilization that is essential for strong CO 2 binding while maintaining high solubility during COF synthesis, tert ‐butyloxycarbonyl (Boc) groups were used to reversibly mask the isoindigo lactam N–H sites. Robust CO 2 capture performance under aerobic conditions (5% O 2 and 10% CO 2 ) was observed, with both CO 2 release/capture and Coulombic efficiencies exceeding 90% over 15 cycles and ∼60 h of operation. Together, these results reaffirm hydrogen‐bonding interactions as a key design principle for coupling strong CO 2 binding with high O 2 stability. More broadly, this work highlights the importance of expanding beyond traditional redox carrier designs for advancing solid‐state electrochemical CO 2 capture.",
+        "authors": [
+          "Phuong H. Le",
+          "Andong Liu",
+          "Alison Wang",
+          "Long Chen",
+          "Nathaniel J. Schuster",
+          "Phoebe Chu",
+          "Yayuan Liu",
+          "Dianne J. Xiao"
+        ],
+        "institutions": [],
+        "published": "2026-12-19",
+        "journal": "Angewandte Chemie International Edition",
+        "doi": "10.1002/anie.5974856",
+        "url": "https://doi.org/10.1002/anie.5974856",
+        "sources": [
+          "Crossref journal watch"
+        ],
+        "score": 32,
+        "scores": {
+          "topic": 12,
+          "method": 0,
+          "quality": 15,
+          "novelty": 4,
+          "network": 0,
+          "applied": 0,
+          "archive": 1,
+          "penalty": 0
+        },
+        "quality_tier": "premium",
+        "quality_hits": [
+          "Angewandte Chemie International Edition"
+        ],
+        "hits": {
+          "framework": [
+            "cof",
+            "covalent organic framework",
+            "covalent organic frameworks"
+          ],
+          "conductive": [],
+          "mesoporous": [],
+          "assembly": [],
+          "electrochemical": [],
+          "materials": [
+            "carbon",
+            "materials",
+            "porous"
+          ]
+        },
+        "network_hits": [],
+        "excluded_hits": [],
+        "reading_depth": "摘要",
+        "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。",
+        "selection_tier": "高质量框架推荐",
+        "late_arrival": true,
+        "title_zh": "用于耐O2电化学CO2捕集的氢键型异靛蓝基共价有机框架",
+        "summary_zh": "该研究报道了首个含游离内酰胺N–H基团的异靛蓝基共价有机框架，通过Boc基团可逆掩蔽解决单体溶解度难题，在有氧条件下实现CO2捕集与释放效率及库仑效率均超过90%的稳定循环。",
+        "research_details_zh": "针对几乎所有固态电化学CO2捕集吸附剂在O2存在下会降解、限制工业应用的问题，该研究聚焦具有O2稳定性的氢键氧化还原载体异靛蓝分子，但单体溶解度差阻碍其集成到扩展多孔材料中。研究采用叔丁氧羰基（Boc）可逆掩蔽异靛蓝内酰胺N–H位点，在保持COF合成所需高溶解度的同时，保留对强CO2结合至关重要的分子内氢键稳定作用，从而制备出首个含游离内酰胺N–H基团的异靛蓝基COF。该工作重申氢键相互作用是耦合强CO2结合与高O2稳定性的关键设计原则，并强调超越传统氧化还原载体设计对推进固态电化学CO2捕集的重要性。",
+        "methods_zh": "摘要明确报告的方法包括：使用Boc基团可逆掩蔽异靛蓝内酰胺N–H位点以改善单体溶解度并合成COF；在有氧条件（5% O2和10% CO2）下进行电化学CO2捕集与释放循环测试，评估CO2释放/捕集效率和库仑效率，运行15次循环约60小时。摘要未报告具体合成条件、表征手段、电极结构和电解液等细节。",
+        "relevance_zh": "该工作属于共轭COF框架材料在电化学CO2捕集中的应用，对框架材料组装和电化学合成主线有参考价值，展示了保护基策略解决单体溶解度与功能位点保留矛盾的设计思路。局限在于摘要未提供COF结构表征、孔隙数据和O2稳定性机制的直接证据，建议全文精读以核查COF结晶性、Boc脱除完整性及长期运行稳定性。",
+        "evidence_note_zh": "这是摘要级解读，仅依据题目和摘要内容。关键细节如COF的结晶性与孔隙表征、Boc脱除效率、单体溶解度改善的定量数据、电化学测试装置与电位条件、O2稳定性机制证据及更长循环的稳定性等均需全文核查。",
+        "key_findings_zh": [
+          "首次报道含游离内酰胺N–H基团的异靛蓝基COF",
+          "在5% O2和10% CO2的有氧条件下，15次循环、约60小时运行中CO2释放/捕集效率和库仑效率均超过90%",
+          "Boc基团可逆掩蔽内酰胺N–H位点，兼顾单体溶解度与分子内氢键稳定作用",
+          "氢键相互作用被确认为耦合强CO2结合与高O2稳定性的关键设计原则"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "search_start": "2026-12-17",
     "generated_at": "2026-12-19T20:16:00Z",
@@ -55724,531 +56539,6 @@
           "PAF-486的比表面积达到5690 m2 g−1，为摘要明确报告的超高孔隙率定量结果。",
           "PAF-486在浓硫酸后合成磺化处理中保持骨架完整性，而PAF-1和Cr基MOF在相同条件下降解，表明Csp2–Csp2骨架赋予其优异化学稳定性。",
           "PAF-486高度开放且互连的孔结构使其表现出优异的气体存储性能，摘要未报告具体氢气与甲烷存储数值。"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-09-11",
-    "search_start": "2026-09-09",
-    "generated_at": "2026-09-12T01:04:13Z",
-    "papers": [
-      {
-        "title": "The Multi‐Scale Paradigm: An Integrated Design Logic for Nonlinear Optical Crystals",
-        "abstract": "ABSTRACT Nonlinear optical (NLO) crystals are essential for laser frequency conversion, yet rational crystal design remains challenging due to intrinsic trade‐offs among key performance parameters. This review establishes a multi‐scale design paradigm to unify fragmented knowledge of NLO materials by correlating microscopic, mesoscopic, and macroscopic structural features, delivering a chemistry‐based framework to recognize cross‐scale constraints and direct NLO crystal exploration. At the microscopic level, the intrinsic optical responses of planar π‐conjugated units, non‐π‐conjugated tetrahedral motifs, and distorted polyhedra are systematically analyzed at the atomic scale, with emphasis on the chemical substitution, functional‐group modification, and multi‐unit assembly strategies that directly manipulate the microscopic electronic structures of these functional building blocks. At the mesoscopic scale, cation‐regulated coordination, dimensionality engineering, hydrogen bonding, domain manipulation, and interfacial coupling are discussed for ordered functional unit arrangement and constructive polarization accumulation. At the macroscopic scale, we discuss converting small‐scale designs into usable bulk crystals, focusing on mitigating layered growth via strengthened interlayer interactions to improve crystal dimension, quality, and device compatibility. Representative NLO crystal examples validate this coherent logic. This framework clarifies structure‐property correlations and supplies guidelines for new NLO materials, advancing this field from empirical screening toward rational, application‐driven design.",
-        "authors": [
-          "Xiangqing Cao",
-          "Haotian Qiu",
-          "Juanjuan Lu",
-          "Yun Yang",
-          "Xueling Hou",
-          "Junjie Li",
-          "Shilie Pan",
-          "Miriding Mutailipu"
-        ],
-        "institutions": [],
-        "published": "2026-09-10",
-        "journal": "Angewandte Chemie International Edition",
-        "doi": "10.1002/anie.1508038",
-        "url": "https://doi.org/10.1002/anie.1508038",
-        "sources": [
-          "Crossref journal watch"
-        ],
-        "score": 42,
-        "scores": {
-          "topic": 12,
-          "method": 2,
-          "quality": 15,
-          "novelty": 8,
-          "network": 0,
-          "applied": 2,
-          "archive": 3,
-          "penalty": 0
-        },
-        "quality_tier": "premium",
-        "quality_hits": [
-          "Angewandte Chemie International Edition"
-        ],
-        "hits": {
-          "framework": [],
-          "conductive": [
-            "conjugated",
-            "π-conjugated"
-          ],
-          "mesoporous": [],
-          "assembly": [
-            "assembly"
-          ],
-          "electrochemical": [],
-          "materials": [
-            "coordination",
-            "crystal",
-            "materials"
-          ]
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "同时命中导电/共轭框架、组装与结晶，建议优先检查其合成路径与孔结构证据。",
-        "selection_tier": "拓展推荐",
-        "late_arrival": true,
-        "title_zh": "多尺度范式：非线性光学晶体的集成设计逻辑",
-        "summary_zh": "该综述提出多尺度设计范式，将非线性光学晶体的微观、介观与宏观结构特征关联，统一碎片化知识，建立基于化学的框架以识别跨尺度约束，推动该领域从经验筛选走向理性、应用驱动的设计。",
-        "research_details_zh": "非线性光学晶体对激光频率转换至关重要，但关键性能参数之间存在内在权衡，理性晶体设计仍具挑战。本文建立多尺度设计范式，关联微观、介观与宏观结构特征，提供基于化学的框架以识别跨尺度约束并指导晶体探索。微观层面系统分析平面π共轭单元、非π共轭四面体基元和畸变多面体的本征光学响应，强调化学取代、官能团修饰和多单元组装策略对功能构筑单元微观电子结构的直接调控。介观层面讨论阳离子调控配位、维度工程、氢键、畴操控和界面耦合，以实现功能单元有序排列和建设性极化积累。宏观层面讨论将小尺度设计转化为可用块体晶体，聚焦通过增强层间相互作用缓解层状生长，以改善晶体尺寸、质量和器件兼容性。代表性晶体实例验证了该逻辑，框架阐明了结构—性能关联并为新材料提供指南。",
-        "methods_zh": "摘要未报告具体实验方法。该文为综述，摘要明确提及的分析框架包括：在原子尺度系统分析平面π共轭单元、非π共轭四面体基元和畸变多面体的本征光学响应；讨论化学取代、官能团修饰和多单元组装策略；在介观尺度讨论阳离子调控配位、维度工程、氢键、畴操控和界面耦合；在宏观尺度讨论通过增强层间相互作用缓解层状生长。摘要未报告具体合成、表征或性能测试方法。",
-        "relevance_zh": "该综述与框架材料组装及结构—性能关联主线相关，其多尺度设计逻辑可为介孔导电MOF、共轭框架材料的跨尺度结构调控提供方法论借鉴。但该文聚焦非线性光学晶体，未涉及MOF、COF、HOF或介孔材料，也未报告电化学合成或自组装实验。对关注框架材料理性设计的读者有参考价值，是否精读取决于对多尺度设计范式的兴趣。",
-        "evidence_note_zh": "本解读仅依据提供的题目和摘要，属于摘要级解读。摘要未报告具体实验条件、表征手段、数值结果及代表性晶体实例的详细信息，这些关键细节仍需全文核查。",
-        "key_findings_zh": [
-          "提出统一微观、介观、宏观三个尺度的多尺度设计范式，用于关联非线性光学晶体的结构特征与性能。",
-          "微观层面强调化学取代、官能团修饰和多单元组装可直接调控平面π共轭单元、非π共轭四面体基元和畸变多面体的电子结构。",
-          "介观层面通过阳离子调控配位、维度工程、氢键、畴操控和界面耦合实现功能单元有序排列与极化积累。",
-          "宏观层面通过增强层间相互作用缓解层状生长，改善晶体尺寸、质量和器件兼容性。"
-        ]
-      },
-      {
-        "title": "Rylene Diimides Featuring Quadruple C─H···(O═C) Locking for High‐Mobility Organic Semiconductors",
-        "abstract": "ABSTRACT Polycyclic aromatic hydrocarbons with large conjugated planes and low reorganization energy serve as an ideal molecular platform for organic semiconductors; however, precisely controlling their aggregated structures to achieve large transfer integrals and thus excellent charge transport efficiency remains a significant challenge. Herein, we design and synthesize a sila‐annulated hexarylene diimide ( 2Si‐HDI ) featuring imide units at both peri ‐positions and two silole rings at the central bay ‐positions. Through the quadruple C─H···(O═C) locking between carbonyls of the diimide groups and the hydrogen atoms of the 1,1'‐diethylsilyl groups at the silole rings, we realized the first 1D slipped π – π stacking of ultra‐long rylenes (naphthalene unit ≥ 6), providing groundbreaking guidance for the well‐ordered π – π self‐assembly of large planar PAHs relevant to armchair graphene nanoribbons. The single‐crystalline organic field‐effect transistor properties of 2Si‐HDI exhibit hole/electron mobilities up to 3.08/0.06 cm 2 V −1 s −1 . Theoretical calculations reveal hole/electron transfer integrals of 2Si‐HDI as high as 110.08/78.08 meV along the π – π stacking direction, rationalizing its superior charge transport performance.",
-        "authors": [
-          "Shunlong Hu",
-          "Zijie Dai",
-          "Xin Jin",
-          "Mengying Tian",
-          "Yu Zhai",
-          "Fengjiao Liu",
-          "Guogang Liu",
-          "Aifeng Lv",
-          "Zhaohui Wang"
-        ],
-        "institutions": [
-          "East China University of Science and Technology",
-          "Shanghai University of Engineering Science",
-          "East China University of Science and Technology",
-          "East China University of Science and Technology",
-          "Shanghai University of Engineering Science",
-          "Shanghai University of Engineering Science",
-          "East China University of Science and Technology",
-          "Shanghai University of Engineering Science",
-          "East China University of Science and Technology",
-          "Tsinghua University"
-        ],
-        "published": "2026-09-09",
-        "journal": "Small",
-        "doi": "10.1002/smll.75645",
-        "openalex_id": "https://openalex.org/W7212049773",
-        "url": "https://doi.org/10.1002/smll.75645",
-        "sources": [
-          "OpenAlex"
-        ],
-        "arxiv_id": null,
-        "score": 39,
-        "scores": {
-          "topic": 12,
-          "method": 6,
-          "quality": 8,
-          "novelty": 8,
-          "network": 0,
-          "applied": 2,
-          "archive": 3,
-          "penalty": 0
-        },
-        "quality_tier": "strong",
-        "quality_hits": [
-          "Small"
-        ],
-        "hits": {
-          "framework": [],
-          "conductive": [
-            "charge transport",
-            "conjugated"
-          ],
-          "mesoporous": [],
-          "assembly": [
-            "assembly",
-            "self assembly",
-            "self-assembly"
-          ],
-          "electrochemical": [],
-          "materials": [
-            "crystalline"
-          ]
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "同时命中导电/共轭框架、组装与结晶，建议优先检查其合成路径与孔结构证据。",
-        "selection_tier": "拓展推荐",
-        "late_arrival": true,
-        "title_zh": "具有四重C─H···(O═C)锁定的萘二酰亚胺类高迁移率有机半导体",
-        "summary_zh": "该研究设计合成含硅杂环稠合六联萘二酰亚胺2Si-HDI，通过四重C─H···(O═C)锁定实现超长萘二酰亚胺的一维滑移π–π堆积，单晶有机场效应晶体管空穴/电子迁移率最高达3.08/0.06 cm² V⁻¹ s⁻¹。",
-        "research_details_zh": "大共轭平面和低重组能的多环芳烃是有机半导体的理想分子平台，但精确控制其聚集结构以获得大转移积分和优异电荷传输效率仍是重大挑战。本文设计并合成了一种含硅杂环稠合的六联萘二酰亚胺2Si-HDI，其peri位具有酰亚胺单元，中心bay位具有两个硅杂环戊二烯环。通过二酰亚胺基团羰基与硅杂环上1,1'-二乙基硅基氢原子之间的四重C─H···(O═C)锁定，实现了超长萘二酰亚胺（萘单元≥6）的首例一维滑移π–π堆积，为与扶手椅型石墨烯纳米带相关的大平面多环芳烃的有序π–π自组装提供了开创性指导。2Si-HDI的单晶有机场效应晶体管表现出高达3.08/0.06 cm² V⁻¹ s⁻¹的空穴/电子迁移率。理论计算揭示2Si-HDI沿π–π堆积方向的空穴/电子转移积分高达110.08/78.08 meV，合理解释了其优异电荷传输性能。",
-        "methods_zh": "摘要明确报告的方法包括：设计并合成含硅杂环稠合的六联萘二酰亚胺2Si-HDI；利用四重C─H···(O═C)锁定实现一维滑移π–π堆积；制备单晶有机场效应晶体管并测试其空穴/电子迁移率；进行理论计算获得沿π–π堆积方向的空穴/电子转移积分。摘要未报告具体合成条件、表征手段和器件制备细节。",
-        "relevance_zh": "该研究涉及共轭分子自组装和电荷传输，与共轭框架材料及自组装技术主线相关。其通过非共价锁定调控π–π堆积的策略可为共轭MOF/COF的组装设计提供借鉴。但该文聚焦有机半导体分子晶体，未涉及框架材料、介孔结构或电化学合成。对关注共轭体系自组装与电荷传输的读者有参考价值。",
-        "evidence_note_zh": "本解读仅依据提供的题目和摘要，属于摘要级解读。摘要未报告具体合成条件、表征手段、器件制备细节及理论计算方法，这些关键细节仍需全文核查。",
-        "key_findings_zh": [
-          "通过四重C─H···(O═C)锁定实现了超长萘二酰亚胺（萘单元≥6）的首例一维滑移π–π堆积。",
-          "2Si-HDI单晶有机场效应晶体管空穴/电子迁移率分别高达3.08和0.06 cm² V⁻¹ s⁻¹。",
-          "理论计算显示沿π–π堆积方向的空穴/电子转移积分分别高达110.08和78.08 meV，合理解释了优异电荷传输性能。"
-        ]
-      },
-      {
-        "title": "Synergy of Cobalt Single Atoms and Mesoporous Single-Layered Molybdenum Sulfide/Carbon Composites for Enhanced Sodium Ion Storage",
-        "abstract": "Abstract Molybdenum disulfide (MoS2)-based nanomaterials are considered promising anodes for sodium-ion batteries (SIBs), but their practical application remains constrained by sluggish electrochemical kinetics and structural degradation induced by irreversible compositional conversion. Herein, we propose a synergistic interfacial engineering strategy that integrates atomically dispersed cobalt single-atom catalytic sites within a nitrogen-doped, mesoporous single-layered molybdenum sulfide/carbon hybrid architecture (SA Co-MoS2/C) via a versatile dual-template synthesis. Advanced structural characterizations and X-ray absorption spectroscopy reveal that the incorporation of Co single-atom sites triggers a partial semiconducting 2H-to-metallic 1T phase transition and drives substantial electron transfer from Co sites to the MoS2/C substrate. Consequently, the optimized SA Co-MoS2/C electrode delivers exceptional electrochemical performance, featuring a superior rate capability of 130 mAh g−1 at 6.0 A g−1 and robust cycling stability with a retained capacity of ∼300 mAh g−1 after 1000 cycles at 2.0 A g−1. These substantial performance enhancements are fundamentally attributed to the synergistic effects of single-atom catalytic sites and single-layered MoS2/C nanostructure, which collectively accelerate reaction kinetics and ensure highly reversible conversion chemistry. This work provides a compelling paradigm for precise interfacial regulation in transition metal dichalcogenides, offering valuable insights for designing high-performance energy storage materials.",
-        "authors": [
-          "Xing Zhang",
-          "Mengyao Guo",
-          "Bei Lv",
-          "Hao Gu",
-          "Jiaxi Yang",
-          "Qing Li",
-          "Xiaoyan Pei",
-          "Ming Chen",
-          "Chao Li",
-          "Yuhao Peng"
-        ],
-        "institutions": [
-          "Xinyang Normal University",
-          "Henan Normal University",
-          "Xinyang Normal University",
-          "Xinyang Normal University",
-          "Torrington Hospital",
-          "University College London",
-          "Xinyang Normal University",
-          "Xinyang Normal University",
-          "Xinyang Normal University",
-          "Xinyang Normal University",
-          "Xinyang Normal University",
-          "Wuhan University"
-        ],
-        "published": "2026-09-10",
-        "journal": "ACS Applied Materials & Interfaces",
-        "doi": "10.1021/acsami.6c10944",
-        "openalex_id": "https://openalex.org/W7212194267",
-        "url": "https://doi.org/10.1021/acsami.6c10944",
-        "sources": [
-          "OpenAlex"
-        ],
-        "score": 37,
-        "scores": {
-          "topic": 12,
-          "method": 4,
-          "quality": 8,
-          "novelty": 8,
-          "network": 0,
-          "applied": 2,
-          "archive": 3,
-          "penalty": 0
-        },
-        "quality_tier": "strong",
-        "quality_hits": [
-          "ACS Applied Materials & Interfaces"
-        ],
-        "hits": {
-          "framework": [],
-          "conductive": [
-            "semiconducting"
-          ],
-          "mesoporous": [
-            "mesoporous"
-          ],
-          "assembly": [],
-          "electrochemical": [],
-          "materials": [
-            "carbon",
-            "materials",
-            "mesoporous",
-            "nanomaterials"
-          ]
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "同时命中介孔化、导电/共轭框架，建议优先检查其合成路径与孔结构证据。",
-        "selection_tier": "拓展推荐",
-        "late_arrival": true,
-        "title_zh": "钴单原子与介孔单层硫化钼/碳复合材料的协同作用增强钠离子存储",
-        "summary_zh": "该研究通过双模板法构建氮掺杂介孔单层MoS₂/C复合材料并集成原子分散钴单原子，Co单原子触发部分2H向1T相转变并驱动电子转移，优化电极在6.0 A g⁻¹下比容量达130 mAh g⁻¹，2.0 A g⁻¹循环1000次后保持约300 mAh g⁻¹。",
-        "research_details_zh": "MoS₂基纳米材料被认为是钠离子电池有前景的负极，但缓慢的电化学动力学和不可逆组分转化引起的结构退化限制了实际应用。本文提出一种协同界面工程策略，通过通用双模板合成法将原子分散的钴单原子催化位点集成到氮掺杂介孔单层硫化钼/碳杂化结构（SA Co-MoS₂/C）中。先进结构表征和X射线吸收谱揭示，Co单原子位点的引入触发部分半导体2H向金属1T相转变，并驱动从Co位点到MoS₂/C基底的大量电子转移。优化后的SA Co-MoS₂/C电极表现出优异电化学性能：在6.0 A g⁻¹下倍率容量达130 mAh g⁻¹，在2.0 A g⁻¹下循环1000次后容量保持约300 mAh g⁻¹。性能提升归因于单原子催化位点与单层MoS₂/C纳米结构的协同效应，共同加速反应动力学并确保高度可逆的转化化学。该工作为过渡金属二硫属化物的精确界面调控提供了范式。",
-        "methods_zh": "摘要明确报告的方法包括：通过通用双模板合成法构建氮掺杂介孔单层硫化钼/碳杂化结构并集成原子分散钴单原子；采用先进结构表征和X射线吸收谱分析Co单原子的引入对相转变和电子转移的影响；对优化后的SA Co-MoS₂/C电极进行电化学性能测试，包括倍率性能（6.0 A g⁻¹）和循环稳定性（2.0 A g⁻¹，1000次循环）。摘要未报告具体模板种类、合成条件和表征参数。",
-        "relevance_zh": "该研究涉及介孔材料、单层MoS₂/碳复合结构和电化学储能，与介孔材料及电化学合成主线相关。其双模板合成策略和单原子界面调控方法可为介孔导电框架材料的构建提供借鉴。但该文聚焦过渡金属二硫属化物负极，未涉及MOF、COF、HOF或框架材料组装。对关注介孔材料界面工程和电化学应用的读者有参考价值。",
-        "evidence_note_zh": "本解读仅依据提供的题目和摘要，属于摘要级解读。摘要未报告具体模板种类、合成条件、表征参数及电化学测试细节，这些关键细节仍需全文核查。",
-        "key_findings_zh": [
-          "Co单原子位点引入触发MoS₂部分从半导体2H相向金属1T相转变，并驱动从Co位点到MoS₂/C基底的大量电子转移。",
-          "优化SA Co-MoS₂/C电极在6.0 A g⁻¹下倍率容量达130 mAh g⁻¹。",
-          "在2.0 A g⁻¹下循环1000次后容量保持约300 mAh g⁻¹。",
-          "性能提升归因于单原子催化位点与单层MoS₂/C纳米结构的协同效应，共同加速反应动力学并确保高度可逆的转化化学。"
-        ]
-      },
-      {
-        "title": "NH2-MIL-53(Al) with Hierarchical Micro–Mesoporosity for Highly Efficient Capture of Direct Scarlet Anionic Dye: Insights into Structure–Property Correlations",
-        "abstract": "Fabricating nanoscale metal–organic frameworks (MOFs) with hierarchical pores is an effective strategy to engineer high-performance adsorbents. Herein, hierarchically porous NH2-MIL-53(Al) nanorods were synthesized through a straightforward one-pot solvothermal approach, featuring inherently interconnected micro-/mesoporous with an average pore width of 19.51 nm and abundant amino-functionalized active sites. Toward the anionic Direct Scarlet dye, the material delivers a Langmuir maximum adsorption capacity of 694.99 mg·g−1, with its adsorption kinetics and isotherms well described by the pseudo-second-order kinetics and Langmuir isotherm model. Combined spectroscopic, thermodynamic, and diffusion analyses suggest monolayer electrostatic chemisorption between protonated –NH3+ and dye sulfonate groups. The material exhibits favorable reusability, retaining over 85% of its original dye removal efficiency after five adsorption–desorption cycles, and PXRD and SEM results verify well-preserved morphology and crystalline lattice. This work clarifies the intrinsic correlation between structure and adsorption performance of NH2-MIL-53(Al), offering a facile nanoscale pore-tuning strategy for the design and fabrication of high-performance MOF adsorbents.",
-        "authors": [
-          "Ruiming Zhao",
-          "Lingling Li"
-        ],
-        "institutions": [
-          "Guangdong University of Petrochemical Technology",
-          "Guangdong University of Petrochemical Technology"
-        ],
-        "published": "2026-09-10",
-        "journal": "Nanomaterials",
-        "doi": "10.3390/nano16181135",
-        "openalex_id": "https://openalex.org/W7212169610",
-        "url": "https://doi.org/10.3390/nano16181135",
-        "sources": [
-          "OpenAlex"
-        ],
-        "score": 36,
-        "scores": {
-          "topic": 18,
-          "method": 8,
-          "quality": 0,
-          "novelty": 6,
-          "network": 0,
-          "applied": 2,
-          "archive": 2,
-          "penalty": 0
-        },
-        "quality_tier": "standard",
-        "quality_hits": [],
-        "hits": {
-          "framework": [
-            "mof",
-            "mofs"
-          ],
-          "conductive": [],
-          "mesoporous": [
-            "hierarchically porous",
-            "mesoporous"
-          ],
-          "assembly": [],
-          "electrochemical": [],
-          "materials": [
-            "crystalline",
-            "material",
-            "mesoporous",
-            "porous"
-          ]
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "同时命中介孔化，建议优先检查其合成路径与孔结构证据。",
-        "selection_tier": "核心推荐",
-        "late_arrival": true,
-        "title_zh": "具有分级微孔-介孔结构的NH2-MIL-53(Al)用于高效捕获直接猩红阴离子染料：结构-性能关联研究",
-        "summary_zh": "本研究通过一锅溶剂热法合成具有互连微孔-介孔的分级多孔NH2-MIL-53(Al)纳米棒，平均孔径19.51 nm，对阴离子直接猩红染料Langmuir最大吸附容量达694.99 mg·g−1，五次循环后去除效率保持85%以上，并阐明质子化氨基与染料磺酸基之间的单层静电化学吸附机制。",
-        "research_details_zh": "针对高性能吸附剂的设计需求，本研究旨在通过纳米尺度孔结构调控提升MOF对阴离子染料的捕获能力。以NH2-MIL-53(Al)为材料体系，采用简便的一锅溶剂热法合成具有本征互连微孔-介孔结构的分级多孔纳米棒，平均孔宽为19.51 nm，并富含氨基功能化活性位点。研究以阴离子直接猩红染料为目标污染物，系统考察吸附动力学、等温线、热力学及扩散行为，并结合光谱分析揭示吸附机制。结果表明吸附动力学符合准二级动力学模型，等温线符合Langmuir模型，最大吸附容量为694.99 mg·g−1。光谱、热力学与扩散分析共同表明，质子化–NH3+与染料磺酸基之间发生单层静电化学吸附。材料经五次吸附-脱附循环后仍保持85%以上去除效率，PXRD和SEM验证了形貌与晶格的保持。该工作阐明了NH2-MIL-53(Al)结构与吸附性能之间的内在关联，为高性能MOF吸附剂的纳米孔调控提供了简便策略。",
-        "methods_zh": "采用一锅溶剂热法合成分级多孔NH2-MIL-53(Al)纳米棒。通过吸附动力学、等温线和热力学分析评估对阴离子直接猩红染料的吸附性能，并利用扩散分析辅助机制研究。结合光谱分析探究吸附作用机制。通过五次吸附-脱附循环测试可重复使用性，并采用PXRD和SEM表征循环前后材料的形貌与晶格保持情况。摘要未报告具体光谱类型、温度条件及染料浓度等细节。",
-        "relevance_zh": "该研究属于介孔MOF吸附剂方向，展示了通过一锅溶剂热法构建分级微孔-介孔NH2-MIL-53(Al)纳米棒以高效捕获阴离子染料的策略，结构-性能关联分析对框架材料孔工程具有参考价值。定量吸附容量与循环稳定性数据明确，机制证据较充分。局限在于仅针对单一染料体系，未涉及电化学合成或导电框架。对介孔MOF吸附主线有实际参考价值，值得全文精读以核查合成参数与表征细节。",
-        "evidence_note_zh": "本解读仅依据摘要内容，未补充摘要未报告的实验条件、表征手段、数值或机制。摘要未报告具体溶剂热温度、时间、溶剂组成、染料初始浓度、pH条件、光谱类型及热力学参数等关键细节，需查阅全文核实。",
-        "key_findings_zh": [
-          "分级多孔NH2-MIL-53(Al)纳米棒具有互连微孔-介孔结构，平均孔径为19.51 nm，并含丰富氨基功能化活性位点。",
-          "对阴离子直接猩红染料的Langmuir最大吸附容量为694.99 mg·g−1，吸附动力学符合准二级动力学模型，等温线符合Langmuir模型。",
-          "光谱、热力学与扩散分析表明吸附机制为质子化–NH3+与染料磺酸基之间的单层静电化学吸附。",
-          "五次吸附-脱附循环后染料去除效率保持85%以上，PXRD和SEM证实形貌与晶格保持良好。"
-        ]
-      },
-      {
-        "title": "Fe‐Regulated Coupled 2e − /4e − ORR Pathway in a Conductive Co‐Fe HITP Framework for Rechargeable Zinc‐Air Batteries",
-        "abstract": "ABSTRACT Zinc‐air batteries based on non‐precious‐metal catalysts are promising for sustainable energy conversion, yet their performance is hindered by sluggish oxygen reduction reaction (ORR) kinetics and limited understanding of pathway regulation in metal–organic framework (MOF)‐based catalysts. Herein, we report a bimetallic electron‐conductive Co‐Fe framework based on 2,3,6,7,10,11‐hexaiminotriphenylene (HITP), in which Fe incorporation shifts the ORR toward a greater four‐electron contribution. Structural, electrochemical, and density functional theory (DFT) analyses reveal complementary dual‐site roles: Co sites favor peroxide formation via the 2e − pathway, whereas Fe sites promote O─O bond activation and subsequent reduction of peroxide intermediates. Peroxide intermediates generated on Co sites can be further converted to OH − at Fe sites. As a result, the Co 2.2 Fe 0.8 (HITP) 2 catalyst exhibits enhanced ORR activity and enables a rechargeable zinc‐air battery with an open‐circuit voltage of 1.37 V, a peak power density of 154.2 mW cm −2 , and a high specific capacity of 843 mAh g Zn −1 along with enhanced cycling stability. This work establishes electron‐conductive MOFs as a well‐defined platform for probing ORR mechanisms and highlights dual‐metal site engineering as an effective strategy for modulating ORR pathways and improving electrocatalytic performance.",
-        "authors": [
-          "Qiucheng Xu",
-          "Xiaoyu Fang",
-          "Wenhan Ou",
-          "Tianyi Cheng",
-          "Alec Kolodziejczyk",
-          "Zemin Sun",
-          "Hongxuan Chen",
-          "Michael F. Toney",
-          "Wei Zhang"
-        ],
-        "institutions": [],
-        "published": "2026-09-10",
-        "journal": "Small",
-        "doi": "10.1002/smll.75677",
-        "url": "https://doi.org/10.1002/smll.75677",
-        "sources": [
-          "Crossref"
-        ],
-        "score": 34,
-        "scores": {
-          "topic": 18,
-          "method": 0,
-          "quality": 8,
-          "novelty": 6,
-          "network": 0,
-          "applied": 0,
-          "archive": 2,
-          "penalty": 0
-        },
-        "quality_tier": "strong",
-        "quality_hits": [
-          "Small"
-        ],
-        "hits": {
-          "framework": [
-            "metal organic framework",
-            "metal-organic framework",
-            "mof",
-            "mofs"
-          ],
-          "conductive": [
-            "conductive"
-          ],
-          "mesoporous": [],
-          "assembly": [],
-          "electrochemical": [],
-          "materials": []
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。",
-        "selection_tier": "核心推荐",
-        "late_arrival": true,
-        "title_zh": "导电Co-Fe HITP框架中Fe调控的耦合2e−/4e− ORR路径用于可充电锌空气电池",
-        "summary_zh": "本研究报道基于HITP的双金属电子导电Co-Fe框架，Fe掺入使ORR向四电子路径偏移。Co位点倾向2e−路径生成过氧化物，Fe位点促进O─O键活化及过氧化物还原，Co2.2Fe0.8(HITP)2催化剂使锌空气电池实现1.37 V开路电压、154.2 mW cm−2峰值功率密度和843 mAh gZn−1比容量。",
-        "research_details_zh": "针对锌空气电池中非贵金属催化剂ORR动力学迟缓及MOF基催化剂路径调控理解不足的问题，本研究设计并报道了基于2,3,6,7,10,11-六氨基三亚苯（HITP）的双金属电子导电Co-Fe框架。通过Fe掺入调控ORR向更大四电子贡献偏移。结构、电化学与DFT分析揭示互补双位点作用：Co位点倾向通过2e−路径生成过氧化物，Fe位点促进O─O键活化及后续过氧化物中间体还原；Co位点生成的过氧化物中间体可在Fe位点进一步转化为OH−。所得Co2.2Fe0.8(HITP)2催化剂表现出增强的ORR活性，并构建可充电锌空气电池，实现开路电压1.37 V、峰值功率密度154.2 mW cm−2、比容量843 mAh gZn−1及增强的循环稳定性。该工作确立电子导电MOF作为探测ORR机制的良好定义平台，并突出双金属位点工程作为调控ORR路径与提升电催化性能的有效策略。",
-        "methods_zh": "合成基于HITP的双金属电子导电Co-Fe框架，通过结构分析、电化学测试和密度泛函理论（DFT）计算揭示双位点作用机制。将Co2.2Fe0.8(HITP)2催化剂用于可充电锌空气电池，测试开路电压、峰值功率密度、比容量及循环稳定性。摘要未报告具体合成条件、电化学测试参数及DFT计算细节。",
-        "relevance_zh": "该研究属于导电MOF电催化方向，直接关联介孔导电MOF与框架材料电化学应用主线。通过双金属位点工程调控ORR路径的机制清晰，定量电池性能数据明确，对导电MOF在能源器件中的应用有重要参考价值。局限在于摘要未报告孔径或介孔结构信息，且未涉及自组装或电化学合成方法。对导电MOF与电催化主线价值高，值得全文精读以核查合成与表征细节。",
-        "evidence_note_zh": "本解读仅依据摘要内容，未补充摘要未报告的实验条件、表征手段、数值或机制。摘要未报告具体合成条件、HITP框架的孔结构参数、电化学测试条件及DFT计算细节，需查阅全文核实。",
-        "key_findings_zh": [
-          "Fe掺入使导电Co-Fe HITP框架的ORR向更大四电子贡献偏移。",
-          "Co位点倾向2e−路径生成过氧化物，Fe位点促进O─O键活化及过氧化物中间体还原，Co位点生成的过氧化物可在Fe位点进一步转化为OH−。",
-          "Co2.2Fe0.8(HITP)2催化剂使可充电锌空气电池实现开路电压1.37 V、峰值功率密度154.2 mW cm−2、比容量843 mAh gZn−1及增强的循环稳定性。"
-        ]
-      },
-      {
-        "title": "Mixed-Linker Metal–Organic Frameworks Modified Separators as Li+-Transport Accelerators for Wide-Temperature and Long-Cycling Lithium Metal Batteries",
-        "abstract": "Abstract The inherent interfacial instability and severe dendritic growth of lithium (Li) metal anodes pose significant challenges to the operational safety and cycling stability of rechargeable Li metal batteries. Herein, we report three mixed-linker metal–organic frameworks (MOFs) by integrating tetrathiafulvalene (TTF)-based ligands and benzene/trimethylbenzene/triazine-based tritopic linkers with robust zirconium-oxo (Zr6) clusters, and utilize them to functionalize conventional polypropylene separators. The incorporated TTF-based functional sites are demonstrated to serve as efficient ion-transport channels to facilitate rapid Li+ migration and homogeneous Li+ flux distribution at the molecular level. Compared with benzene- and trimethylbenzene-based linkers, the integration of electron-deficient triazine linkers with N-rich sites results in more effective interactions with PF6– anions in electrolytes to enhance Li+ transference number and inhibit PF6– decomposition, thereby improving Li+ concentration gradient and inhibiting Li dendrite growth. Consequently, the Li||LiFePO4 and Li||LiNi0.8Co0.1Mn0.1O2 batteries with MOF-functionalized separators demonstrate impressive redox reversibility, rate performance, and cycling stability. Even within a wide temperature range from −15 to 100 °C, the upgraded Li||LiNi0.8Co0.1Mn0.1O2 batteries can still cycle stably for over 500 cycles with ultrahigh Coulombic efficiency and considerable capacity retentions. This study presents a feasible and scalable MOF-based separator modification strategy, paving the way for developing practical wide-temperature Li metal batteries.",
-        "authors": [
-          "Yaoda Wang",
-          "Xiao-Cheng Zhou",
-          "Jingjie Sun",
-          "Yu-Hao Gu",
-          "Tianyu Shen",
-          "Zuoxiu Tie",
-          "Shuai Yuan",
-          "Jing-Lin Zuo",
-          "Zhong Jin"
-        ],
-        "institutions": [],
-        "published": "2026-09-11",
-        "journal": "Journal of the American Chemical Society",
-        "doi": "10.1021/jacs.6c11237",
-        "url": "https://doi.org/10.1021/jacs.6c11237",
-        "sources": [
-          "Crossref journal watch"
-        ],
-        "score": 32,
-        "scores": {
-          "topic": 12,
-          "method": 0,
-          "quality": 15,
-          "novelty": 4,
-          "network": 0,
-          "applied": 0,
-          "archive": 1,
-          "penalty": 0
-        },
-        "quality_tier": "premium",
-        "quality_hits": [
-          "Journal of the American Chemical Society"
-        ],
-        "hits": {
-          "framework": [
-            "mof",
-            "mofs"
-          ],
-          "conductive": [],
-          "mesoporous": [],
-          "assembly": [],
-          "electrochemical": [],
-          "materials": []
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。",
-        "selection_tier": "高质量框架推荐",
-        "late_arrival": false,
-        "title_zh": "混合连接体金属-有机框架修饰隔膜作为锂离子传输加速器用于宽温域长循环锂金属电池",
-        "summary_zh": "本研究报道三种混合连接体MOF，将四硫富瓦烯（TTF）基配体与苯/三甲苯/三嗪基三齿连接体及Zr6簇整合，用于功能化聚丙烯隔膜。TTF功能位点作为离子传输通道促进Li+快速迁移，三嗪连接体的缺电子N位点增强与PF6−相互作用，提升Li+迁移数并抑制PF6−分解，使电池在−15至100 °C宽温域稳定循环超500次。",
-        "research_details_zh": "针对锂金属负极界面不稳定与枝晶生长严重制约电池安全性和循环稳定性的问题，本研究设计并报道三种混合连接体金属-有机框架（MOF），通过将四硫富瓦烯（TTF）基配体与苯、三甲苯或三嗪基三齿连接体及稳健的锆氧（Zr6）簇整合，并将其用于功能化传统聚丙烯隔膜。研究证明引入的TTF基功能位点可作为高效离子传输通道，在分子层面促进Li+快速迁移和均匀Li+通量分布。与苯基和三甲苯基连接体相比，缺电子三嗪连接体与富氮位点的整合可更有效地与电解液中PF6−阴离子相互作用，从而提升Li+迁移数并抑制PF6−分解，进而改善Li+浓度梯度并抑制锂枝晶生长。采用MOF功能化隔膜的Li||LiFePO4和Li||LiNi0.8Co0.1Mn0.1O2电池表现出优异的氧化还原可逆性、倍率性能和循环稳定性。在−15至100 °C宽温域内，升级后的Li||LiNi0.8Co0.1Mn0.1O2电池仍可稳定循环超过500次，具有超高库仑效率和可观容量保持率。该研究提出了一种可行且可扩展的MOF基隔膜改性策略，为开发实用化宽温域锂金属电池铺平道路。",
-        "methods_zh": "合成三种混合连接体MOF，将TTF基配体与苯/三甲苯/三嗪基三齿连接体及Zr6簇整合，用于功能化聚丙烯隔膜。通过电化学测试评估Li+迁移数、PF6−分解抑制及Li+浓度梯度改善情况。组装Li||LiFePO4和Li||LiNi0.8Co0.1Mn0.1O2电池，测试氧化还原可逆性、倍率性能、循环稳定性及宽温域（−15至100 °C）循环性能。摘要未报告具体合成条件、MOF孔结构参数及电化学测试细节。",
-        "relevance_zh": "该研究属于MOF隔膜改性方向，与框架材料组装及电化学应用主线相关。通过混合连接体策略调控MOF与电解液阴离子相互作用，机制清晰，宽温域长循环数据明确，对MOF在锂金属电池中的实际应用有参考价值。局限在于摘要未报告MOF孔结构或介孔性信息，且未涉及自组装或电化学合成方法。对框架材料电化学应用主线有实际价值，值得全文精读以核查合成与表征细节。",
-        "evidence_note_zh": "本解读仅依据摘要内容，未补充摘要未报告的实验条件、表征手段、数值或机制。摘要未报告具体合成条件、MOF孔结构参数、电化学测试条件及容量保持率具体数值，需查阅全文核实。",
-        "key_findings_zh": [
-          "TTF基功能位点作为高效离子传输通道，促进Li+快速迁移和均匀Li+通量分布。",
-          "缺电子三嗪连接体与富氮位点比苯基和三甲苯基连接体更有效地与PF6−相互作用，提升Li+迁移数并抑制PF6−分解，改善Li+浓度梯度并抑制锂枝晶生长。",
-          "采用MOF功能化隔膜的Li||LiFePO4和Li||LiNi0.8Co0.1Mn0.1O2电池表现出优异氧化还原可逆性、倍率性能和循环稳定性。",
-          "在−15至100 °C宽温域内，Li||LiNi0.8Co0.1Mn0.1O2电池稳定循环超过500次，具有超高库仑效率和可观容量保持率。"
-        ]
-      },
-      {
-        "title": "Formation of Highly Selective Binding Pockets in UiO‐Type MOFs From Bridged Linkers",
-        "abstract": "ABSTRACT Metal–organic frameworks (MOFs) with precisely modified pore environments are essential for applications in catalysis, gas capture, and gas sensing. However, creating these highly selective sites through straightforward synthetic routes remains a challenge. Herein, we present a design strategy for UiO‐type MOFs that enables control over the precise placement of functional groups within the tetrahedral pores of the framework, distinguishing it from less precise post‐synthetic modification methods. By crosslinking two linker molecules with a short functional urea bridge pre‐synthetically, the combination of the resulting linker geometry and the UiO‐66 framework confines the crosslink to the trigonal pore windows. This results in pocket‐like arrangements, as the urea bridges effectively “wall off” some of the pore windows. The structural implications are supported by modelling and electron crystallography. To demonstrate the functional versatility, we probe the selectivity of the obtained MOF toward aliphatic nitro compounds at low concentrations using vapor sorption measurements and compare it with other UiO‐66 derivatives.",
-        "authors": [
-          "Tobias Hennig",
-          "Erik Rohloff",
-          "Verena Drewes",
-          "Adrian Hannebauer",
-          "Sergi Plana‐Ruiz",
-          "Yaşar Krysiak",
-          "Andreas M. Schneider",
-          "Andreas Schaate"
-        ],
-        "institutions": [],
-        "published": "2026-09-10",
-        "journal": "Angewandte Chemie International Edition",
-        "doi": "10.1002/anie.5435518",
-        "url": "https://doi.org/10.1002/anie.5435518",
-        "sources": [
-          "Crossref journal watch"
-        ],
-        "score": 32,
-        "scores": {
-          "topic": 12,
-          "method": 0,
-          "quality": 15,
-          "novelty": 4,
-          "network": 0,
-          "applied": 0,
-          "archive": 1,
-          "penalty": 0
-        },
-        "quality_tier": "premium",
-        "quality_hits": [
-          "Angewandte Chemie International Edition"
-        ],
-        "hits": {
-          "framework": [
-            "mof",
-            "mofs"
-          ],
-          "conductive": [],
-          "mesoporous": [],
-          "assembly": [],
-          "electrochemical": [],
-          "materials": []
-        },
-        "network_hits": [],
-        "excluded_hits": [],
-        "reading_depth": "摘要",
-        "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。",
-        "selection_tier": "高质量框架推荐",
-        "late_arrival": true,
-        "title_zh": "通过桥联连接体在UiO型MOF中形成高选择性结合口袋",
-        "summary_zh": "该研究提出一种预合成桥联策略，用短功能化尿素桥将两个连接体交联，在UiO型MOF中精准构筑结合口袋。桥联受几何与框架限制定位于三角孔窗，形成口袋状结构。模型与电子晶体学支持结构，并展示对低浓度脂肪族硝基化合物的选择性吸附。",
-        "research_details_zh": "研究针对MOF孔环境精准修饰难题，尤其是后合成修饰精度不足的问题，提出一种预合成设计策略。作者将两个连接体分子通过短的功能化尿素桥预先交联，再用于构建UiO型MOF。由于所得连接体几何与UiO-66框架的协同限制，交联被限定在三角孔窗位置，尿素桥有效“封堵”部分孔窗，从而形成口袋状排列。结构推论由建模和电子晶体学支持。为展示功能多样性，作者用蒸气吸附测量考察所得MOF在低浓度下对脂肪族硝基化合物的选择性，并与其他UiO-66衍生物比较。该工作意义在于提供一种无需后合成修饰即可在UiO型框架中精准放置官能团、构筑高选择性结合位点的合成路线，并初步验证其在选择性吸附中的潜力。",
-        "methods_zh": "摘要明确出现的方法包括：预合成法将两个连接体分子用短功能化尿素桥交联；以此构建UiO型MOF；采用建模和电子晶体学支持结构解析；通过蒸气吸附测量评估所得MOF在低浓度下对脂肪族硝基化合物的选择性，并与其它UiO-66衍生物比较。摘要未报告具体合成条件、表征仪器参数及吸附测试细节。",
-        "relevance_zh": "该工作属于框架材料孔环境精准工程主线，对介孔导电MOF、共轭框架及自组装研究有方法学参考价值：其预合成桥联与孔窗限域思路可用于设计选择性结合位点。局限在于摘要仅给出定性选择性结论，未提供定量吸附数据与导电或电化学相关信息，是否值得全文精读取决于对UiO型MOF孔道精准功能化的关注程度。",
-        "evidence_note_zh": "本文为摘要级解读，仅依据题目与摘要。关键细节如具体连接体结构、尿素桥化学、合成条件、电子晶体学数据、建模方法、吸附等温线、选择性数值及对照衍生物信息均需全文核查。",
-        "key_findings_zh": [
-          "预合成尿素桥联两个连接体后，交联受连接体几何与UiO-66框架共同限制，定位于三角孔窗，形成口袋状排列并封堵部分孔窗。",
-          "建模与电子晶体学结果支持所提出的结构模型。",
-          "所得MOF在低浓度下对脂肪族硝基化合物表现出选择性，并与其它UiO-66衍生物进行了比较。",
-          "摘要未报告具体吸附容量、选择性数值或检测限等定量数据。"
         ]
       }
     ]
