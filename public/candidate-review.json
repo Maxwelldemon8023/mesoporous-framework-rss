@@ -60,53 +60,53 @@
     "recommendation": "同时命中介孔化、组装与结晶，建议优先检查其合成路径与孔结构证据。"
   },
   {
-    "title": "Design of 𝝅‑Conjugated Mesostructured Conductive Polymers as Novel Dual‐Mode Matrices for MALDI‐MS",
-    "abstract": "ABSTRACT Accurate detection of small‐molecule metabolites is critical for early cancer screening. Matrix‐assisted laser desorption/ionization mass spectrometry (MALDI‐MS) is a powerful tool for metabolic fingerprinting, yet conventional matrices suffer from background interference and insufficient sensitivity for metabolites in biofluids. Herein, we designed 𝝅‐conjugated mesostructured conductive polymers (𝝅‐CMCPs) as novel MALDI matrices. The delocalized 𝝅‐frameworks endow them with superior photoelectric properties, enabling the efficient dual‐ionization of metabolites. Meanwhile, the mesostructured wrinkled surface provides abundant sites for metabolite enrichment, thereby significantly enhancing the MALDI‐MS signal. It demonstrates a 3‐4‐fold signal enhancement over conventional MALDI matrices in dual‐ion mode and shows high reproducibility with coefficients of variation ≤ 10%. Furthermore, 𝝅‐CMCPs‐derived plasma metabolic fingerprints discriminated breast cancer patients from healthy controls (AUC 0.96), and a seven‐metabolite panel achieved an AUC of 0.93 in a validation cohort. This study offers critical insights for designing novel MALDI matrices for non‐invasive cancer screening through metabolic fingerprinting.",
+    "title": "Asymmetric Donor–Acceptor and π-Conjugation Engineering in Covalent Organic Frameworks for Boosted Photocatalytic Uranium Extraction",
+    "abstract": "Abstract Photocatalytic uranium extraction from natural waters by covalent organic frameworks (COFs) is a promising approach to support nuclear fuel supply. Here, we report a multicomponent thiazole-linked covalent organic framework (S-TBD-COF) simultaneously featuring an asymmetric donor–acceptor (D-A) architecture and extended π-conjugation, which couples photocatalytic H2O2 production with uranium extraction. Electron-deficient thiazole moieties from the postcyclization reaction promote long-range intraframework electron delocalization and strengthen framework structural stability. Moreover, by integrating benzotrithiophene and triphenylamine units with distinct electron-donating capacities, the resulting conjugated frameworks form an asymmetric D1-A-D2 architecture. The resulting internal potential gradient lowers the exciton-binding energy, prolongs the excited-state lifetime, and promotes directional charge migration. S-TBD-COF consequently exhibits a H2O2 production rate of 13,209 μmol g–1 h–1 in pure water under O2 without a sacrificial reagent, with a solar-to-chemical conversion efficiency of 0.39%. Accordingly, the generated reactive species endow the COFs with antibacterial activity and enable high uranium extraction capacities of 119.1 mg g–1 and 225.4 mg g–1 after 10 days in waters from natural Chaka Salt Lake and Gas Hure Lake, respectively, ranking among the highest reported for uranium extraction from salt-lake brines. These findings offer a molecular-level design principle for COF photocatalysts to extract uranium from saline waters.",
     "authors": [
-      "Qi Zhao",
-      "Yanxi Yang",
-      "Jiayu Wang",
-      "Zhonghua Tao",
-      "Kun Qian",
-      "Xue Zhao",
-      "Rui Zhang",
-      "Jian Liu"
+      "Dingyang Chen",
+      "Mengfei Sun",
+      "Zixu Ren",
+      "Zhiqi Zhu",
+      "Feifei Zhou",
+      "Yu Yu",
+      "Chaofan Wang",
+      "Guangli Yu",
+      "Rui Zhao"
     ],
     "institutions": [],
-    "published": "2026-12-19",
-    "journal": "Angewandte Chemie",
-    "doi": "10.1002/ange.5045168",
-    "url": "https://doi.org/10.1002/ange.5045168",
+    "published": "2026-12-22",
+    "journal": "Journal of the American\nChemical Society",
+    "doi": "10.1021/jacs.6c20734",
+    "url": "https://doi.org/10.1021/jacs.6c20734",
     "sources": [
-      "Crossref",
       "Crossref journal watch"
     ],
-    "arxiv_id": null,
-    "openalex_id": null,
-    "score": 44,
+    "score": 41,
     "scores": {
-      "topic": 12,
-      "method": 4,
+      "topic": 18,
+      "method": 0,
       "quality": 15,
-      "novelty": 8,
+      "novelty": 6,
       "network": 0,
-      "applied": 2,
-      "archive": 3,
+      "applied": 0,
+      "archive": 2,
       "penalty": 0
     },
     "quality_tier": "premium",
     "quality_hits": [
-      "Angewandte Chemie"
+      "Journal of the American Chemical Society"
     ],
     "hits": {
-      "framework": [],
+      "framework": [
+        "cof",
+        "cofs",
+        "covalent organic framework",
+        "covalent organic frameworks"
+      ],
       "conductive": [
-        "conductive",
         "conjugated"
       ],
-      "mesoporous": [
-        "mesostructured"
-      ],
+      "mesoporous": [],
       "assembly": [],
       "electrochemical": [],
       "materials": []
@@ -114,7 +114,7 @@
     "network_hits": [],
     "excluded_hits": [],
     "reading_depth": "摘要",
-    "recommendation": "同时命中介孔化、导电/共轭框架，建议优先检查其合成路径与孔结构证据。"
+    "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。"
   },
   {
     "title": "Exploring the Role of Structural Flexibility and Molecular Chirality of Amino Acids on the Supramolecular Assembly of Dipeptides",
@@ -204,16 +204,22 @@
       "Kang Liang",
       "Jieying Liang"
     ],
-    "institutions": [],
+    "institutions": [
+      "UNSW Sydney",
+      "UNSW Sydney",
+      "UNSW Sydney",
+      "UNSW Sydney"
+    ],
     "published": "2026-12-21",
     "journal": "Small",
     "doi": "10.1002/smll.77372",
+    "openalex_id": "https://openalex.org/W7253915677",
     "url": "https://doi.org/10.1002/smll.77372",
     "sources": [
-      "Crossref"
+      "Crossref",
+      "OpenAlex"
     ],
     "arxiv_id": null,
-    "openalex_id": null,
     "score": 38,
     "scores": {
       "topic": 18,
@@ -466,6 +472,192 @@
     "recommendation": "同时命中组装与结晶、关注作者/机构，建议优先检查其合成路径与孔结构证据。"
   },
   {
+    "title": "Dynamic Janus Network Stabilizes Electrode/Electrolyte Interfaces for Highly Durable Aqueous Zinc-Ion Batteries",
+    "abstract": "Abstract Rechargeable aqueous zinc-ion batteries are considered one of the most promising candidates for large-scale energy storage applications due to their high safety, cost-effectiveness, and environmental friendliness. Whereas zinc anodes in half-cells routinely demonstrate cyclic stability exceeding 4,000 h, full cells rarely reach 1,000 h due to interfacial instability arising from byproduct accumulation and irreversible cathode dissolution. Here, an amphiphilic zwitterion-based dynamic Janus network is introduced via molecular self-assembly of n-dodecylphosphocholine (DPC) to simultaneously stabilize both electrodes and thus enhance overall battery performance. The Janus network features two “faces” (surfaces)-a hydrophobic face that repels water to inhibit byproduct formation, and a hydrophilic zwitterionic face that adsorbs on both electrodes to enrich Zn2+ and trifluoromethanesulfonate anions-thereby establishing Zn2+ migration channels for reversible charge/discharge. Notably, the dynamic network layer spontaneously strips passivating byproducts and reactivates isolated “dead” zinc on the anode, delivering a recovered Coulombic efficiency exceeding 100%. This enables Zn||VO2 full cells to achieve a record-breaking cyclability over 7,000 h (∼10 months) with almost 100% capacity retention. The practicality is further validated by 6 Ah-level pouch cells, demonstrating that dynamic interface design is key to resolving electrode performance mismatches, paving the way toward large-scale aqueous zinc-ion battery applications.",
+    "authors": [
+      "Zimin Yang",
+      "Siting Deng",
+      "Jianwei Li",
+      "Zhufeng Hou",
+      "Yilun Sun",
+      "Han Xiao",
+      "Chunsen Li",
+      "Haobo Dong",
+      "Pengyang Hu",
+      "Huanxin Li",
+      "Guanjie He",
+      "Zhengxiao Guo",
+      "Guoliang Chai"
+    ],
+    "institutions": [],
+    "published": "2026-12-22",
+    "journal": "Journal of the American\nChemical Society",
+    "doi": "10.1021/jacs.6c24694",
+    "url": "https://doi.org/10.1021/jacs.6c24694",
+    "sources": [
+      "Crossref journal watch"
+    ],
+    "score": 37,
+    "scores": {
+      "topic": 6,
+      "method": 6,
+      "quality": 15,
+      "novelty": 6,
+      "network": 0,
+      "applied": 2,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "premium",
+    "quality_hits": [
+      "Journal of the American Chemical Society"
+    ],
+    "hits": {
+      "framework": [],
+      "conductive": [],
+      "mesoporous": [],
+      "assembly": [
+        "assembly",
+        "self assembly",
+        "self-assembly"
+      ],
+      "electrochemical": [],
+      "materials": []
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
+  },
+  {
+    "title": "Ligand-Induced Electronic Regulation of Cobalt(II) Phthalocyanine Enables Selective Hydroxylamine Electrosynthesis from Flue Gas",
+    "abstract": "Abstract Selective electroreduction of nitric oxide (NO) into hydroxylamine (NH2OH) provides an attractive route to couple NO removal with value-added nitrogen utilization. Unfortunately, the over-reduction pathways induced by uncontrolled adsorption remain formidable challenges for transition-metal catalysts. Herein, we report a ligand-modified cobalt(II) phthalocyanine (CoPc) platform that enables precise regulation of NO adsorption and reaction selectivity. By tuning peripheral functional groups (−COOH, −NH2, and −H), we systematically modulated the electronic structure of Co centers without altering the coordination geometry. Experimental investigation revealed that −COOH functionalization weakened NO binding, suppressing N–O cleavage and deep protonation pathways. As a result, a faradaic efficiency (FE) for NH2OH of 98.3% was achieved at −0.5 V versus reversible hydrogen electrode with the feeding gas of 5 vol % NO. Mechanistic studies depicted that the modification of −COOH lowers the d-band center of Co sites and weakens Co–NO frontier orbital alignment, thereby favoring selective NH2OH formation. When directly fed with simulated flue gas containing only 1000 ppm NO, −COOH-modified CoPc retained an FE for NH2OH of 68.9%. This work establishes a ligand-mediated electronic structure modulation strategy for selective NO electroreduction and highlights its potential for value-added conversion of dilute NO in flue gas.",
+    "authors": [
+      "Xia Zhu",
+      "Zhimin Song",
+      "Renquan Lv",
+      "Zhihua Shi",
+      "Wenxiao Du",
+      "Jiangchen Zhu",
+      "Ming-Hui Fan",
+      "Zhi Zhao",
+      "Xiangdong Kong",
+      "Zhigang Geng"
+    ],
+    "institutions": [],
+    "published": "2026-12-22",
+    "journal": "Journal of the American\nChemical Society",
+    "doi": "10.1021/jacs.6c21147",
+    "url": "https://doi.org/10.1021/jacs.6c21147",
+    "sources": [
+      "Crossref journal watch"
+    ],
+    "score": 37,
+    "scores": {
+      "topic": 6,
+      "method": 5,
+      "quality": 15,
+      "novelty": 6,
+      "network": 0,
+      "applied": 3,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "premium",
+    "quality_hits": [
+      "Journal of the American Chemical Society"
+    ],
+    "hits": {
+      "framework": [],
+      "conductive": [],
+      "mesoporous": [],
+      "assembly": [],
+      "electrochemical": [
+        "electrosynthesis"
+      ],
+      "materials": [
+        "coordination",
+        "oxide"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中电化学合成，建议优先检查其合成路径与孔结构证据。"
+  },
+  {
+    "title": "5-Fold-Symmetry-Directed Assembly of Giant Molybdenum Red Clusters with Hollow Architectures and High Proton Conductivity",
+    "abstract": "Abstract 5-fold-symmetric units have shown significant potential in molecular self-assembly, nanomaterials design, and construction of functional molecules. However, their application in metal-oxo clusters, particularly in giant polyoxomolybdates (POMos), remains a significant challenge owing to demanding symmetry matching. In this study, we propose a strategy to controllably induce structural evolution in giant POMos by capturing transferable 5-fold-symmetric {Mo50} or {Mo55} building blocks. Specifically, combination of five rigid, 2-connected {MoVI4} linkers with two {Mo50} panels, the POMo assembly is directed into a {Mo120} cluster with a pentagonal-prismatic skeleton. In contrast, employing ten flexible {MoVI1} linkers to bridge two pentagonal {Mo55} bases with five additional {MoVI1} antenna centres yields a {Mo125} cluster exhibiting a distinct pentagonal antiprismatic architecture. The two assemblies not only represent highly reduced molybdenum red clusters with hollow configurations but also enrich the structural diversity of 5-fold-symmetric clusters. Benefiting from their open architecture and high surface oxygen density, both {Mo120} and {Mo125} exhibit excellent proton conductivity, reaching peak values of 2.12 × 10–2 and 1.17 × 10–2 S cm–1, respectively. This work provides a new approach for the controlled construction of hollow, giant POMos via the direction of 5-fold-symmetric units and underscores their potential as high-performance solid-state proton conductors.",
+    "authors": [
+      "Xiaodan Jia",
+      "Vishal Lakhanpal",
+      "Melanie Guillén‐Soler",
+      "Chunmei Zhu",
+      "Yubin Ma",
+      "Rongqing Tang",
+      "Xuanze Meng",
+      "De‐Liang Long",
+      "Leroy Cronin",
+      "Weimin Xuan"
+    ],
+    "institutions": [
+      "Donghua University",
+      "University of Glasgow",
+      "University of Glasgow",
+      "University of Glasgow",
+      "Donghua University",
+      "Donghua University",
+      "Donghua University",
+      "Donghua University",
+      "University of Glasgow",
+      "University of Glasgow",
+      "Donghua University"
+    ],
+    "published": "2026-12-21",
+    "journal": "Journal of the American Chemical Society",
+    "doi": "10.1021/jacs.6c12996",
+    "openalex_id": "https://openalex.org/W7253923811",
+    "url": "https://doi.org/10.1021/jacs.6c12996",
+    "sources": [
+      "Crossref journal watch",
+      "OpenAlex"
+    ],
+    "arxiv_id": null,
+    "score": 37,
+    "scores": {
+      "topic": 6,
+      "method": 6,
+      "quality": 15,
+      "novelty": 6,
+      "network": 0,
+      "applied": 2,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "premium",
+    "quality_hits": [
+      "Journal of the American Chemical Society"
+    ],
+    "hits": {
+      "framework": [],
+      "conductive": [],
+      "mesoporous": [],
+      "assembly": [
+        "assembly",
+        "self assembly",
+        "self-assembly"
+      ],
+      "electrochemical": [],
+      "materials": [
+        "nanomaterials"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
+  },
+  {
     "title": "Edge-Sharing Pt(IV)-Cu(II) Oxide Configuration-Induced Antiplanar Adsorption for Selective Electrooxidation of Aromatic Alcohols",
     "abstract": "Abstract The electrosynthesis of high value-added organic molecules remains fundamentally challenged due to the unfavorable reactant adsorption configuration and competitive overoxidation on conventional electrocatalysts. Herein, we report a rationally designed two-dimensional metastable trigonal phase platinum(IV)-copper(II) bimetallic oxide (Tri-PtCuO3) (space group: P-3m1 (164)), consisting of edge-sharing [PtO6] and [CuO6] octahedral architectures for the selective electroconversion of benzyl alcohol (BA). Detailed kinetic studies reveal that the O–H bond cleavage in BA is the rate-determining step over Tri-PtCuO3, and the key oxygen-centered radical intermediates (Ph–CH2O·) are validated by high-resolution mass spectrometry (HR-MS). For comparison, the stable phase PtO2 (α-PtO2) proceeds through the cleavage of the C–H bond in BA to generate a carbon-centered radical (Ph–C·H–OH). Density functional theory (DFT) calculations elucidate a critical transition from the planar adsorption on α-PtO2 to the σ-hydroxyl adsorption on Tri-PtCuO3, which facilitates the proton-coupled electron transfer (PCET) kinetics and suppresses aldehyde overoxidation. When employing 0.5 M H2SO4 as the electrolyte, the Tri-PtCuO3 electrocatalyst delivers 98.2% BA conversion with 96.0% benzaldehyde (BAD) selectivity. Additionally, such a system also exhibits broad substrate compatibility, efficiently converting 25 kinds of aromatic alcohols to the corresponding aldehydes with high to excellent yields. Our research establishes metastable-phase engineering as a new paradigm for manipulating adsorption configurations in highly selective electrocatalytic reactions.",
     "authors": [
@@ -523,63 +715,6 @@
     "excluded_hits": [],
     "reading_depth": "摘要",
     "recommendation": "同时命中电化学合成，建议优先检查其合成路径与孔结构证据。"
-  },
-  {
-    "title": "5-Fold-Symmetry-Directed Assembly of Giant Molybdenum Red Clusters with Hollow Architectures and High Proton Conductivity",
-    "abstract": "Abstract 5-fold-symmetric units have shown significant potential in molecular self-assembly, nanomaterials design, and construction of functional molecules. However, their application in metal-oxo clusters, particularly in giant polyoxomolybdates (POMos), remains a significant challenge owing to demanding symmetry matching. In this study, we propose a strategy to controllably induce structural evolution in giant POMos by capturing transferable 5-fold-symmetric {Mo50} or {Mo55} building blocks. Specifically, combination of five rigid, 2-connected {MoVI4} linkers with two {Mo50} panels, the POMo assembly is directed into a {Mo120} cluster with a pentagonal-prismatic skeleton. In contrast, employing ten flexible {MoVI1} linkers to bridge two pentagonal {Mo55} bases with five additional {MoVI1} antenna centres yields a {Mo125} cluster exhibiting a distinct pentagonal antiprismatic architecture. The two assemblies not only represent highly reduced molybdenum red clusters with hollow configurations but also enrich the structural diversity of 5-fold-symmetric clusters. Benefiting from their open architecture and high surface oxygen density, both {Mo120} and {Mo125} exhibit excellent proton conductivity, reaching peak values of 2.12 × 10–2 and 1.17 × 10–2 S cm–1, respectively. This work provides a new approach for the controlled construction of hollow, giant POMos via the direction of 5-fold-symmetric units and underscores their potential as high-performance solid-state proton conductors.",
-    "authors": [
-      "Xiaodan Jia",
-      "Vishal Lakhanpal",
-      "Melanie Guillén-Soler",
-      "Chunmei Zhu",
-      "Yubin Ma",
-      "Rongqing Tang",
-      "Xuanze Meng",
-      "De-Liang Long",
-      "Leroy Cronin",
-      "Weimin Xuan"
-    ],
-    "institutions": [],
-    "published": "2026-12-21",
-    "journal": "Journal of the American\nChemical Society",
-    "doi": "10.1021/jacs.6c12996",
-    "url": "https://doi.org/10.1021/jacs.6c12996",
-    "sources": [
-      "Crossref journal watch"
-    ],
-    "score": 37,
-    "scores": {
-      "topic": 6,
-      "method": 6,
-      "quality": 15,
-      "novelty": 6,
-      "network": 0,
-      "applied": 2,
-      "archive": 2,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Journal of the American Chemical Society"
-    ],
-    "hits": {
-      "framework": [],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [
-        "assembly",
-        "self assembly",
-        "self-assembly"
-      ],
-      "electrochemical": [],
-      "materials": [
-        "nanomaterials"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
   },
   {
     "title": "Light‐Controlled In Situ Habituation‐Like Behavior in Supramolecular Polymerization",
@@ -700,57 +835,62 @@
     "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
   },
   {
-    "title": "Nanoconfinement Redefines Oxygen Solvation in Water",
-    "abstract": "Abstract Oxygen solubility in water is conventionally regarded as an intrinsic property of bulk water, limited by the energetic cost of accommodating nonpolar O2 within water’s cohesive hydrogen-bonded network. Yet in natural and engineered systems, water is ubiquitously confined within nanopores, where its structure and properties differ from those of bulk water, leaving the intrinsic O2 solvation behavior of confined water unresolved. Here we demonstrate that nanoconfinement redefines the oxygen solvation thermodynamics of water. At 20 °C and 0.21 atm O2, oxygen solubility in water confined within 2.1 nm hydrophilic mesoporous silica reaches 456 mg L–1, approximately 50 times the bulk-water value predicted by Henry’s law (9.1 mg L–1). Spectroscopic analyses and molecular dynamics simulations reveal that nanoconfinement reorganizes the hydrogen-bond network, weakens water–water cohesion, and lowers the free-energy cost of forming cavities for O2 accommodation. These findings establish oxygen solubility as a solvent-state-dependent property that can be modulated through nanoconfinement, rather than a fixed thermodynamic characteristic of bulk water. This work offers a conceptual framework for understanding oxygen-dependent processes in nanoscale environments across geochemistry, energy conversion, and aerobic ecosystems.",
+    "title": "Imidazole-Rich Two-Dimensional Conjugated Metal−Organic Frameworks for High-Performance Proton Conduction",
+    "abstract": "Abstract Metal−organic frameworks (MOFs) have garnered significant attention for their potential applications as proton-conducting materials. However, establishing well-defined proton transport pathways and elucidating the underlying conduction mechanisms remain challenging in many conventional proton-conducting materials. In this context, two-dimensional conjugated metal−organic frameworks (2D c-MOFs) exhibit unique potential for proton conduction, owing to their remarkable advantages, including high specific surface area, regularly ordered pore structures, precisely tunable active sites, and excellent structural stability. Herein, planar rigid 2D c-MOFs (Cu-BDIBN-MOF and Cu-TTIBN-MOF) were synthesized in situ via a one-pot route using imidazole-functionalized flexible nonplanar ligands and metal ions. This strategy addresses the drawbacks of poor ligand solubility and limited ligand functionalization, while enabling precise fabrication of highly crystalline functionalized 2D c-MOFs. Both 2D c-MOFs exhibit outstanding proton conductivities (1.89 × 10−3 S cm−1 for Cu-BDIBN-MOF and 3.56 × 10−3 S cm−1 for Cu-TTIBN-MOF at 95 °C and 98% relative humidity (RH)). This study provides insights into the rational design of imidazole-functionalized 2D c-MOFs with multiple proton-transport sites and demonstrates the promise of such frameworks toward proton-exchange membrane applications.",
     "authors": [
-      "Ziyao Liu",
-      "Wanyi Fu",
-      "Gengshan Huang",
-      "Hongjun Zhang",
-      "Wei Li",
-      "Lizhe Liu",
-      "Bingcai Pan"
+      "Yuzhao Guo",
+      "Meiling Qi",
+      "Zhaohui Zhang",
+      "Shaoshu Zhang",
+      "Wanfeng Gao",
+      "Hui Ding",
+      "Long Chen"
     ],
     "institutions": [],
-    "published": "2026-12-19",
-    "journal": "Journal of the American\nChemical Society",
-    "doi": "10.1021/jacs.6c18779",
-    "url": "https://doi.org/10.1021/jacs.6c18779",
+    "published": "2026-12-22",
+    "journal": "Chemistry of Materials",
+    "doi": "10.1021/acs.chemmater.6c03098",
+    "url": "https://doi.org/10.1021/acs.chemmater.6c03098",
     "sources": [
-      "Crossref journal watch"
+      "Crossref"
     ],
-    "score": 35,
+    "score": 34,
     "scores": {
-      "topic": 6,
-      "method": 4,
-      "quality": 15,
+      "topic": 18,
+      "method": 0,
+      "quality": 8,
       "novelty": 6,
       "network": 0,
-      "applied": 2,
+      "applied": 0,
       "archive": 2,
       "penalty": 0
     },
-    "quality_tier": "premium",
+    "quality_tier": "strong",
     "quality_hits": [
-      "Journal of the American Chemical Society"
+      "Chemistry of Materials"
     ],
     "hits": {
-      "framework": [],
-      "conductive": [],
-      "mesoporous": [
-        "mesoporous"
+      "framework": [
+        "metal-organic frameworks",
+        "mof",
+        "mofs"
       ],
+      "conductive": [
+        "conjugated"
+      ],
+      "mesoporous": [],
       "assembly": [],
       "electrochemical": [],
       "materials": [
-        "mesoporous",
-        "silica"
+        "crystalline",
+        "materials",
+        "membrane"
       ]
     },
     "network_hits": [],
     "excluded_hits": [],
     "reading_depth": "摘要",
-    "recommendation": "同时命中介孔化，建议优先检查其合成路径与孔结构证据。"
+    "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。"
   },
   {
     "title": "Design Principles of Covalent Organic Frameworks as Metal‐Free Photocatalysts for Organic Oxidative and Reductive Transformations",
@@ -824,8 +964,6 @@
     "sources": [
       "Crossref"
     ],
-    "arxiv_id": null,
-    "openalex_id": null,
     "score": 34,
     "scores": {
       "topic": 18,
@@ -864,70 +1002,58 @@
     "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。"
   },
   {
-    "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
-    "abstract": "Excitonic effects govern charge-carrier dynamics in photocatalytic covalent organic frameworks (COFs), but controlling them at single-atom catalytic sites remains challenging. Here we construct β-ketoenamine-linked cobalt single-atom COFs by jointly tuning sulfonic acid functionalities and π-conjugated backbones to promote exciton dissociation. Incorporating a disulfonated stilbene skeleton strengthens the internal electric field, yielding a ght-induced surface potential of 57 mV and lowering the exciton binding energy to 14.60 meV. Enhanced exciton dissociation and charge separation facilitate peroxymonosulfate activation and the formation of high-valent cobalt-oxo species. Consequently, the optimized Co SA /DASD-COF completely degrades 4-chlorophenol (10 mg L −1 ) within 7 min, with a turnover frequency of 0.75 min −1 . It also exhibits higher apparent quantum efficiency and lower energy consumption than its monosulfonated and benzenedisulfonic counterparts. These findings connect framework-level electronic regulation with exciton dynamics and cobalt-mediated oxidation, providing a molecular design strategy for energy-efficient photo-Fenton-like water treatment.",
+    "title": "Diboride-Derived Boron Templates for Borophene: Metal-Tunable Interfaces and Precursor Response to Metal Extraction",
+    "abstract": "Abstract Borophene allotropes are highly sensitive to their supporting environment, with their stabilization conventionally understood through metal templating. Here, we investigate diboride-derived boron layers as candidate supports and examine reorganization of the native frameworks during metal-removal processing. Across 21 idealized B-terminated MB2-derived systems, selected relaxed configurations retain an upper β12 framework with metal-dependent distortion and interlayer separation. Layer-resolved electronic analysis reveals an electron-rich B contact layer adjoining an upper sheet with little net electron excess in most configurations. Under a common proton-assisted ion-exchange treatment, the MgB2-derived product shows no discernible Mg 1s signal in X-ray photoelectron spectroscopy (XPS) and no detectable parent-phase reflections in X-ray diffraction (XRD). The recovered material is predominantly disordered, with localized periodicities tentatively consistent with β12-like motifs. AlB2 and β-MoB2 retain parent-phase diffraction and detectable metal signals. MgB2 combines the lowest calculated upper-sheet distortion with susceptibility to Mg depletion, prioritizing it for further interface and processing studies. Its disordered extraction product highlights the need to control structural reorganization when pursuing extended ordered boron phases. Together, the calculations show how the retained metal-containing scaffold tunes boron-contact interfaces, while the experiments reveal contrasting chemical and structural responses of selected native diboride precursors to metal-removal treatment.",
     "authors": [
-      "Minghao Fan",
-      "Conghui Wang",
-      "Zhuoya Fang",
-      "Junjun Pei",
-      "Shenglian Luo",
-      "Kai Yin",
-      "Jinming Luo"
+      "Yu Li",
+      "Ozden Gunes Yildiz",
+      "Paul Simon",
+      "Yongfeng Guo",
+      "Xiao Ma",
+      "Ming Yao",
+      "Honglin Li",
+      "Umut Aydemir",
+      "Wan-Lu Li"
     ],
-    "institutions": [
-      "Hunan University",
-      "Shanghai Jiao Tong University",
-      "Hunan University",
-      "Shanghai Jiao Tong University",
-      "Hunan University",
-      "Hunan University",
-      "Hunan University",
-      "Shanghai Jiao Tong University"
-    ],
-    "published": "2026-12-19",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-80998-4",
-    "openalex_id": "https://openalex.org/W7252996105",
-    "url": "https://doi.org/10.1038/s41467-026-80998-4",
+    "institutions": [],
+    "published": "2026-12-22",
+    "journal": "Journal of the American\nChemical Society",
+    "doi": "10.1021/jacs.6c17607",
+    "url": "https://doi.org/10.1021/jacs.6c17607",
     "sources": [
-      "OpenAlex"
+      "Crossref journal watch"
     ],
-    "arxiv_id": null,
-    "score": 34,
+    "score": 33,
     "scores": {
-      "topic": 18,
-      "method": 0,
-      "quality": 8,
+      "topic": 6,
+      "method": 2,
+      "quality": 15,
       "novelty": 6,
       "network": 0,
-      "applied": 0,
+      "applied": 2,
       "archive": 2,
       "penalty": 0
     },
-    "quality_tier": "strong",
+    "quality_tier": "premium",
     "quality_hits": [
-      "Nature Communications"
+      "Journal of the American Chemical Society"
     ],
     "hits": {
-      "framework": [
-        "cof",
-        "cofs",
-        "covalent organic frameworks"
-      ],
-      "conductive": [
-        "conjugated",
-        "π-conjugated"
-      ],
+      "framework": [],
+      "conductive": [],
       "mesoporous": [],
-      "assembly": [],
+      "assembly": [
+        "templating"
+      ],
       "electrochemical": [],
-      "materials": []
+      "materials": [
+        "material"
+      ]
     },
     "network_hits": [],
     "excluded_hits": [],
     "reading_depth": "摘要",
-    "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。"
+    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
   },
   {
     "title": "In Vitro Assembly of Structurally Intact Semisynthetic [Fe]-Hydrogenase",
@@ -1029,157 +1155,6 @@
         "membrane",
         "polymer",
         "porous"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
-  },
-  {
-    "title": "Interrogating Site-Dependent Glycan Function in Intact Protein Assemblies by Limited Deglycosylation and Native Ion Mobility-Mass Spectrometry",
-    "abstract": "Abstract Glycosylation plays critical roles in protein stability and assembly, yet the structural roles of individual glycans remain difficult to investigate due to glycan heterogeneity. Here, we integrate native ion mobility-mass spectrometry (IM-MS), gas-phase charge reduction, and limited deglycosylation to interrogate site-dependent glycan contributions to assembly integrity and conformational stability at the intact protein level, without genetic manipulation. Using the heavily glycosylated angiotensin-converting enzyme 2 (ACE2) homodimer, the cell-surface receptor for SARS-CoV-2 invasion, as a model, electron capture charge reduction (ECCR) enabled efficient, nondestructive spectral decongestion, facilitating accurate mass determination and reliable collision cross section (CCS) measurements. Limited deglycosylation with increasing concentrations of PNGase F (PNGF) under native conditions revealed hierarchical glycan accessibility, with surface glycans readily removed, whereas interfacial glycans (N690 and N53) were markedly protected. Despite minimal changes in the global structure, with CCS values varying by &amp;lt;2.5%, glycan removal produced pronounced and site-dependent effects on structural stability. Orthogonal analysis by collision-induced unfolding (CIU) and temperature-controlled nanoelectrospray ionization (TC-nESI) revealed the critical role of the interfacial N690 glycans in stabilizing the ACE2 dimer, demonstrating a direct link between site-dependent glycosylation and assembly integrity. In contrast, surface glycan removal produced distinct stability responses by CIU and TC-nESI, highlighting environment-dependent glycan effects on protein assembly stability.",
-    "authors": [
-      "Yuye Zhou",
-      "Congrui Tan",
-      "Julian A. Harrison",
-      "Huilin Xie",
-      "Haoqing Wang",
-      "Ri Wu",
-      "Renato Zenobi"
-    ],
-    "institutions": [],
-    "published": "2026-12-19",
-    "journal": "Journal of the American\nChemical Society",
-    "doi": "10.1021/jacs.6c18735",
-    "url": "https://doi.org/10.1021/jacs.6c18735",
-    "sources": [
-      "Crossref journal watch"
-    ],
-    "score": 33,
-    "scores": {
-      "topic": 6,
-      "method": 2,
-      "quality": 15,
-      "novelty": 6,
-      "network": 0,
-      "applied": 2,
-      "archive": 2,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Journal of the American Chemical Society"
-    ],
-    "hits": {
-      "framework": [],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [
-        "assembly"
-      ],
-      "electrochemical": [],
-      "materials": []
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
-  },
-  {
-    "title": "Assembly of High‐Nuclearity Mixed‐Valent Iron Clusters Bearing Magnetite‐like {Fe 4 O 4 } Cubane Cores toward CO 2 Photomethanation",
-    "abstract": "ABSTRACT High‐nuclearity mixed‐valent iron clusters remain rarely reported, and the general principles governing their controllable assembly are poorly understood. In this work, a series of N, S‐heterocyclic polydentate ligands were utilized to isolate a family of iron(II), iron(III), and mixed‐valent iron(II, III) clusters ( 1 ‐ 5 ). Notably, complexes 2 and 5 feature mixed‐valent {Fe 4 O 4 } cubane cores that closely resemble the iron‐containing structural motifs in natural magnetite. Moreover, cluster 5 {Fe II 8 Fe III 38 } represents the highest‐nuclearity mixed‐valent Fe(II, III) cluster reported to date and acts as a photocatalyst capable of continuous converting CO 2 to CH 4 under visible‐light irradiation without external photosensitizers. The observable selectivity toward CH 4 is near unity, outperforming many previously reported photocatalysts. We attribute this superior catalytic performance to the mixed‐valent Fe(II, III) centers, which facilitate the multi‐electron transfer processes demanded by these redox reactions. This work offers fundamental insights into the controllable assembly of high‐nuclearity mixed‐valent iron clusters and broadens the scope of catalytic exploration for iron cluster materials.",
-    "authors": [
-      "Man‐Ting Lv",
-      "Yu‐Xin Li",
-      "Wei‐Peng Chen",
-      "Qian‐Cheng Luo",
-      "Xin‐Yu Guo",
-      "Yuan‐Qi Zhai",
-      "Yan‐Zhen Zheng"
-    ],
-    "institutions": [],
-    "published": "2026-12-19",
-    "journal": "Angewandte Chemie International Edition",
-    "doi": "10.1002/anie-26-23752",
-    "url": "https://doi.org/10.1002/anie-26-23752",
-    "sources": [
-      "Crossref journal watch"
-    ],
-    "score": 33,
-    "scores": {
-      "topic": 6,
-      "method": 2,
-      "quality": 15,
-      "novelty": 6,
-      "network": 0,
-      "applied": 2,
-      "archive": 2,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Angewandte Chemie International Edition"
-    ],
-    "hits": {
-      "framework": [],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [
-        "assembly"
-      ],
-      "electrochemical": [],
-      "materials": [
-        "materials"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
-  },
-  {
-    "title": "Chiral Co‐Assembly of Dual‐Emission Luminophore‐Based Polymer for High‐Performance White Circularly Polarized Electroluminescence",
-    "abstract": "ABSTRACT White circularly polarized organic light‐emitting diodes (CP‐WOLEDs) have attracted considerable attention for emerging applications, including VR/AR and 3D displays. However, conventional approaches face challenges in simultaneously achieving high dissymmetry factors and high‐quality white emission. Herein, a white‐emitting polymer WP was designed and constructed by incorporating a dual‐emission luminophore arising from conformational isomerization donors into an alkyl‐fluorene backbone. The polymer WP film exhibited high‐efficiency white emission with CIE coordinates of (0.30, 0.32) and a PLQY of 72%. Specially, the chiral co‐assemblies formed by combining WP and chiral inducer R/S ‐ 5011 displayed intense white circularly polarized luminescence with a | g lum | value of 0.82. Furthermore, solution‐processed CP‐WOLEDs were fabricated with the chiral co‐assemblies as the sole emissive layer, affording white circularly polarized electroluminescence with CIE coordinates of (0.30, 0.32), CRI of 81 and EQE max of 1.9%. More importantly, a record‐high | g EL | value of 1.17 was achieved in the blue emission band, together with a high | g EL | value of 0.28 in the yellow band, representing the highest | g EL | values reported for CP‐WOLEDs and ranking among the highest reported values for CP‐OLEDs without external polarizing optics. This work not only provides a new design strategy for white‐emitting polymers, but also opens a new avenue for realizing highly circularly polarized electroluminescence in CP‐OLEDs.",
-    "authors": [
-      "Meng‐Xue Yu",
-      "Pei Zhao",
-      "Hai‐Yan Lu",
-      "Chuan‐Feng Chen"
-    ],
-    "institutions": [],
-    "published": "2026-12-19",
-    "journal": "Angewandte Chemie International Edition",
-    "doi": "10.1002/anie.3226413",
-    "url": "https://doi.org/10.1002/anie.3226413",
-    "sources": [
-      "Crossref journal watch"
-    ],
-    "score": 33,
-    "scores": {
-      "topic": 6,
-      "method": 2,
-      "quality": 15,
-      "novelty": 6,
-      "network": 0,
-      "applied": 2,
-      "archive": 2,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Angewandte Chemie International Edition"
-    ],
-    "hits": {
-      "framework": [],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [
-        "assembly"
-      ],
-      "electrochemical": [],
-      "materials": [
-        "polymer"
       ]
     },
     "network_hits": [],
@@ -1307,6 +1282,61 @@
     "recommendation": "同时命中介孔化，建议优先检查其合成路径与孔结构证据。"
   },
   {
+    "title": "Porous Material for Controlled Delivery of Essential Oils in Active Food Packaging and Stored Grain Protection: Antimicrobial and Insect-Repellent Applications",
+    "abstract": "Essential oils (EOs) have attracted increasing interest as natural antimicrobial, insecticidal, and preservative agents due to their broad-spectrum bioactivity and favorable environmental profile. However, their practical deployment remains limited by high volatility, chemical instability, poor water solubility, and rapid loss of efficacy under real use conditions. In recent years, porous materials have emerged as versatile carriers to overcome these limitations by enabling efficient encapsulation, stabilization, and controlled release of EOs. This review critically examines recent advances in porous carrier systems for EO delivery, with particular emphasis on their dual application in active food packaging and stored-grain protection. Structure–function relationships, encapsulation strategies, and application-driven performance are systematically analyzed. Inorganic porous materials such as mesoporous silica, clays, and zeolites are discussed alongside emerging platforms including metal–organic frameworks and biopolymer-based porous systems. Key encapsulation mechanisms such as physical adsorption, confinement, surface functionalization, hybrid composite formation, and responsive release are systematically analyzed in relation to EO chemistry and target applications. The antimicrobial and insecticidal performance of EO-loaded porous systems is evaluated across food safety, active packaging, and stored grain protection contexts, highlighting synergistic effects, prolonged efficacy, and reduced dosage requirements. Comparative assessment reveals that no single carrier is universally optimal; rather, rational selection must balance release control, safety, scalability, and regulatory considerations. Finally, current challenges and future research directions are outlined, focusing on standardization, long-term stability, green synthesis, and translation to real-world environments. Collectively, this review provides a consolidated framework to guide the design and application of porous EO delivery systems as sustainable alternatives to synthetic antimicrobials and pesticides.",
+    "authors": [
+      "Arpita Kumari",
+      "Vipin Kumar Saini"
+    ],
+    "institutions": [
+      "Doon University",
+      "Doon University"
+    ],
+    "published": "2026-12-21",
+    "journal": "ACS Food Science & Technology",
+    "doi": "10.1021/acsfoodscitech.6c00667",
+    "openalex_id": "https://openalex.org/W7253845504",
+    "url": "https://doi.org/10.1021/acsfoodscitech.6c00667",
+    "sources": [
+      "OpenAlex"
+    ],
+    "score": 32,
+    "scores": {
+      "topic": 18,
+      "method": 4,
+      "quality": 0,
+      "novelty": 6,
+      "network": 0,
+      "applied": 2,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "standard",
+    "quality_hits": [],
+    "hits": {
+      "framework": [
+        "metal-organic frameworks"
+      ],
+      "conductive": [],
+      "mesoporous": [
+        "mesoporous"
+      ],
+      "assembly": [],
+      "electrochemical": [],
+      "materials": [
+        "material",
+        "materials",
+        "mesoporous",
+        "porous",
+        "silica"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中介孔化，建议优先检查其合成路径与孔结构证据。"
+  },
+  {
     "title": "Reciprocal-Space Genetic Algorithm Coupled with Self-Consistent Field Theory for Computational Phase Discovery in Block Copolymer Systems",
     "abstract": "Abstract Polymer self-assembly provides a versatile route for designing ordered nanostructured materials, and self-consistent field theory (SCFT) has become a powerful computational framework for predicting thermodynamically stable self-assembled states. However, identifying the globally stable state within a given design space remains challenging because the SCFT free-energy landscape often contains many metastable local minima that can trap the optimization process. Moreover, existing hybrid optimization strategies are not always naturally aligned with the reciprocal-space and symmetry characteristics of SCFT, which can limit search efficiency. To address these challenges, we develop a reciprocal-space genetic algorithm coupled with variable-cell-shape SCFT, termed RSGA−SCFT, for stable-morphology discovery in diblock copolymer melts. The framework combines a symmetry-informed reciprocal-space gene representation with a lattice-aware island-migration strategy, enabling efficient symmetry-guided exploration while reducing the need for prior knowledge of lattice shape and manual cell-size tuning. Systematic tests show that RSGA−SCFT recovers classical phases and complex network phases, including gyroid and Fddd structures. With modest space-group-based initialization and sufficient representational power, the framework further captures the asymmetric Frank−Kasper σ phase. These results establish RSGA−SCFT as an efficient and flexible framework for stable-phase discovery and structural exploration, with potential extensions to multicomponent and architecturally complex polymeric systems.",
     "authors": [
@@ -1421,133 +1451,6 @@
     "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。"
   },
   {
-    "title": "Hydrogen‐Bonding Isoindigo‐Based Covalent Organic Frameworks for O 2 ‐Tolerant Electrochemical CO 2 Capture",
-    "abstract": "ABSTRACT Nearly all solid‐state sorbents for electrochemically mediated CO 2 capture degrade in the presence of O 2 , limiting their use in industrial carbon capture applications. While hydrogen‐bonding redox carriers such as isoindigo molecules have shown promising O 2 stability in flow‐based devices, synthetic challenges stemming from poor monomer solubility have prevented their integration into extended porous materials. In this study, we report the first example of an isoindigo‐based covalent organic framework (COF) with free lactam N–H groups. To preserve the intramolecular hydrogen‐bond stabilization that is essential for strong CO 2 binding while maintaining high solubility during COF synthesis, tert ‐butyloxycarbonyl (Boc) groups were used to reversibly mask the isoindigo lactam N–H sites. Robust CO 2 capture performance under aerobic conditions (5% O 2 and 10% CO 2 ) was observed, with both CO 2 release/capture and Coulombic efficiencies exceeding 90% over 15 cycles and ∼60 h of operation. Together, these results reaffirm hydrogen‐bonding interactions as a key design principle for coupling strong CO 2 binding with high O 2 stability. More broadly, this work highlights the importance of expanding beyond traditional redox carrier designs for advancing solid‐state electrochemical CO 2 capture.",
-    "authors": [
-      "Phuong H. Le",
-      "Andong Liu",
-      "A. Wang",
-      "Long Chen",
-      "Nathaniel J. Schuster",
-      "Phoebe Chu",
-      "Yayuan Liu",
-      "Dianne J. Xiao"
-    ],
-    "institutions": [
-      "University of Washington",
-      "Johns Hopkins University",
-      "University of Washington",
-      "Johns Hopkins University",
-      "University of Washington",
-      "University of Washington",
-      "Johns Hopkins University",
-      "University of Washington"
-    ],
-    "published": "2026-12-19",
-    "journal": "Angewandte Chemie International Edition",
-    "doi": "10.1002/anie.5974856",
-    "openalex_id": "https://openalex.org/W7253044421",
-    "url": "https://doi.org/10.1002/anie.5974856",
-    "sources": [
-      "Crossref journal watch",
-      "OpenAlex"
-    ],
-    "arxiv_id": null,
-    "score": 32,
-    "scores": {
-      "topic": 12,
-      "method": 0,
-      "quality": 15,
-      "novelty": 4,
-      "network": 0,
-      "applied": 0,
-      "archive": 1,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Angewandte Chemie International Edition"
-    ],
-    "hits": {
-      "framework": [
-        "cof",
-        "covalent organic framework",
-        "covalent organic frameworks"
-      ],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [],
-      "electrochemical": [],
-      "materials": [
-        "carbon",
-        "materials",
-        "porous"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。"
-  },
-  {
-    "title": "Synergistic Electrolyte Self‐Purifying and Li + Desolvation Regulation via a Permselective MOF‐Tethered‐Polyacrylamide Separator",
-    "abstract": "ABSTRACT Trace moisture triggers LiPF 6 hydrolysis and accelerates electrolyte degradation, generating corrosive HF that severely compromises the stability of high‐energy lithium batteries. Conventional mitigation strategies, such as sacrificial additives or physically blended coatings, suffer from limited benefits and inherent structural defects. Herein, we report a molecularly engineered, covalently integrated metal‐organic framework‐polyacrylamide network (c‐MPN) separator that concurrently enables high‐efficiency electrolyte self‐purification and permselective ion transport. By in situ copolymerization of polyacrylamide (PAM) with vinyl‐functionalized UiO‐66 nanocrystals, the polymer covalently bridges inter‐crystalline gaps, constructing an ultrathin, robust and defect‐free interlayer. This tailored microenvironment operates via a synergistic dual‐site self‐purification mechanism: amide domains actively trap H 2 O via hydrogen bonding, while nitrogen sites in MOFs sequester HF. Concurrently, the confined polar channels induce partial Li + desolvation and redistribute anions, delivering an exceptionally high Li + transference number of 0.83. Consequently, high‐voltage Li||NCM811 cells equipped with c‐MPN@PP separator exhibit remarkable cycling stability, retaining 80.2% capacity after 200 cycles under 1000 ppm H 2 O contamination, and 91.4% after 100 cycles under 1000 ppm HF contamination, demonstrating robust chemical self‐purifying capability. This covalent strategy establishes a pioneering paradigm for highly self‐purifying, permselective MOF‐based separators, redefining them from passive barriers to active chemical regulators for high‐energy batteries in the post‐lithium period.",
-    "authors": [
-      "Yuwei Jin",
-      "Xihan Lin",
-      "Bin Wang",
-      "Jinying Liu",
-      "Zhiwei Fang",
-      "Wenming Li",
-      "Yafeng Li",
-      "Yang Sun",
-      "Songyan Bai"
-    ],
-    "institutions": [],
-    "published": "2026-12-19",
-    "journal": "Angewandte Chemie International Edition",
-    "doi": "10.1002/anie-26-24591",
-    "url": "https://doi.org/10.1002/anie-26-24591",
-    "sources": [
-      "Crossref journal watch"
-    ],
-    "score": 32,
-    "scores": {
-      "topic": 12,
-      "method": 0,
-      "quality": 15,
-      "novelty": 4,
-      "network": 0,
-      "applied": 0,
-      "archive": 1,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Angewandte Chemie International Edition"
-    ],
-    "hits": {
-      "framework": [
-        "metal organic framework",
-        "metal-organic framework",
-        "mof",
-        "mofs"
-      ],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [],
-      "electrochemical": [],
-      "materials": [
-        "crystalline",
-        "polymer"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。"
-  },
-  {
     "title": "Rare-Earth Metal−Organic Frameworks Based on 4,4'-(Anthracene-9,10-diyl)dibenzoic Acid: Syntheses, Crystal Structures, and Use in Lanthanide Separations",
     "abstract": "Rare-earth metal-organic frameworks provide a platform for examining how small differences in lanthanide ionic radius influence framework assembly and selective crystallization. Herein, we report the synthesis of twenty-seven rare-earth metal-organic frameworks prepared from 4,4'-(anthracene-9,10-diyl)dibenzoic acid under two solvothermal solvent systems and evaluate how solvent identity and lanthanide size influence metal incorporation and structure. Single-crystal X-ray diffraction revealed two broad structural families in each of the N,N-dimethylformamide- and N,N-diethylformamide-derived products. Across the series, the linker adopts bridging carboxylate coordination modes that generate extended three-dimensional coordination frameworks with variations in metal coordination environment, coordinated solvent and nitrate, and ligand binding mode. Bulk phase formation and framework composition were supported by powder X-ray diffraction, Fourier-transform IR spectroscopy, elemental analysis, and thermogravimetric analysis. To determine if this structural sensitivity is translatable to selective crystallization, binary La/Ln crystallization experiments were performed, and the isolated crystalline products were analyzed for metal content. In both solvent systems, frameworks were enriched in the smaller trivalent ion relative to LaIII, with separation factors up to 20.1. These results demonstrate that 4,4'-(anthracene-9,10-diyl)dibenzoic acid-based rare-earth metal-organic frameworks formation is sensitive to both lanthanide ionic radius and solvent environment and can promote selective incorporation of lanthanide ions during crystallization.",
     "authors": [
@@ -1610,65 +1513,171 @@
     "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
   },
   {
-    "title": "Predicting Supramolecular Self-Assembly of Peptide Structures with AlphaFold3",
-    "abstract": "Abstract Self-assembled peptide-based nanostructures have diverse applications in the pharmaceutical and materials fields, but accurately predicting their self-assembly behavior without time-intensive organic synthesis and characterization remains a significant challenge. Here, we assess the effectiveness of AlphaFold3 (AF3), a deep learning model for protein structure prediction in modeling peptide-based nanostructures and the interactions driving supramolecular self-assembly. We designed amphiphilic peptides composed of alternating hydrophobic residues (valine, leucine, isoleucine, phenylalanine) and hydrophilic residues (glutamic acid), varying both sequence length and residue order. Using AF3’s multimer mode, we modeled assemblies of 10–1000 identical peptides, generating diverse morphologies, including micelles and nanotubes. We qualitatively analyzed hydrophobic regions, secondary structures, and intermolecular interactions, while also calculating radii of gyration, packing scores, and aspect ratios using PyRosetta. Our results indicate that AF3 predicts morphologies consistent with hydrophobic driving forces and steric constraints. Increased hydrophobicity correlates with smaller radii of gyration, while a higher number of identical peptide repeats (copy number) corresponds to smaller aspect ratios (more compact structures). Longer hydrophobic segments lead to disordered structures, whereas longer hydrophilic segments promote organization. While AF3 captures systemic trends consistent with biophysical principles, comparisons to literature reveal discrepancies driven by charge effects and secondary structure bias, including an overemphasis on helical propensity (e.g., alanine-rich sequences) and sensitivity to terminal charge repulsion. Additionally, since AF3 is predisposed to predict a single assembled entity rather than higher-order assemblies such as multiple micelles or fibers, finding the optimal copy number for the best prediction requires system-specific iteration. These limitations highlight the need for complementary approaches with controlled chemical potential and environmental conditions, though qualitative agreement with experimental trends in morphology and compactness supports AF3’s utility for initial structure generation. Our findings highlight AF3’s potential as a user-friendly first-pass screening tool for peptide design, enabling rapid generation and prioritization of candidate assemblies for subsequent evaluation using coarse-grained or all-atom molecular simulations toward the efficient development of functional self-assembled peptide nanomaterials.",
+    "title": "Spatiotemporal programming for sustainable urea electrosynthesis via electrochemical carbon capture",
+    "abstract": "Electrocatalytic coupling of carbon dioxide and nitrate offers a sustainable route to urea synthesis, yet carbon-nitrogen bond formation depends on sufficient local carbon dioxide availability and the timing of reactive intermediate generation. Herein, we report an electrochemical carbon capture reactor with enhanced carbon dioxide affinity, guided by insights from in situ differential electrochemical mass spectrometry. The reactor promotes carbon dioxide adsorption and enrichment within the nitrogen-rich layer under pulsed potentials, facilitating the generation of the reactive intermediate *COOH and its coupling with pre-generated *NO intermediate, thereby enabling a spatiotemporally programmed reaction pathway. The electrochemical carbon capture strategy enables a urea yield of up to 42182 μg h−1 mg−1 while reducing energy consumption by 31% compared with static electrolysis. It offers potential economic benefits within the considered system boundaries and is estimated to reduce carbon emissions by 53%. This work shows the potential of electrochemical carbon capture driven spatiotemporal programming as a strategy toward sustainable urea electrosynthesis. Electrocatalytic coupling of carbon dioxide and nitrate offers a sustainable route to urea synthesis. Here, the authors report a pulsed electrochemical carbon capture strategy to enrich carbon dioxide near active sites and coordinate reactive intermediate generation for urea synthesis.",
     "authors": [
-      "Claire Sklar",
-      "Sunjoo Huh",
-      "Sabrina Chen",
-      "Jeffrey J. Gray"
+      "Qingshuo Li",
+      "Bincheng Xu",
+      "Yahui Li",
+      "Jinli Fan",
+      "Ying Wang"
     ],
     "institutions": [
-      "Johns Hopkins University",
-      "Johns Hopkins University",
-      "Johns Hopkins University",
-      "Johns Hopkins University"
+      "Tongji University",
+      "Shanghai Institute of Pollution Control and Ecological Security",
+      "Tongji University",
+      "Shanghai Institute of Pollution Control and Ecological Security",
+      "Tongji University",
+      "Shanghai Institute of Pollution Control and Ecological Security",
+      "Tongji University",
+      "Shanghai Institute of Pollution Control and Ecological Security",
+      "Tongji University",
+      "Shanghai Institute of Pollution Control and Ecological Security"
     ],
-    "published": "2026-12-19",
-    "journal": "Langmuir",
-    "doi": "10.1021/acs.langmuir.6c05405",
-    "openalex_id": "https://openalex.org/W7160136080",
-    "url": "https://doi.org/10.1021/acs.langmuir.6c05405",
+    "published": "2026-12-21",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80780-6",
+    "openalex_id": "https://openalex.org/W7253871941",
+    "url": "https://doi.org/10.1038/s41467-026-80780-6",
     "sources": [
-      "Crossref",
       "OpenAlex"
     ],
-    "arxiv_id": null,
     "score": 30,
     "scores": {
       "topic": 6,
-      "method": 6,
+      "method": 5,
       "quality": 8,
+      "novelty": 6,
+      "network": 0,
+      "applied": 3,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "strong",
+    "quality_hits": [
+      "Nature Communications"
+    ],
+    "hits": {
+      "framework": [],
+      "conductive": [],
+      "mesoporous": [],
+      "assembly": [],
+      "electrochemical": [
+        "electrosynthesis"
+      ],
+      "materials": [
+        "carbon"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中电化学合成，建议优先检查其合成路径与孔结构证据。"
+  },
+  {
+    "title": "NEXHEDRA: A Python toolkit for automated face-, edgeand hybrid-connectivity construction of polyhedral molecular architectures",
+    "abstract": "Discrete molecular architectures, including polyhedral cages, zeolite-like architectures, and core–shell nanostructures, share a common abstraction: a polyhedral mesh whose vertices, edges, and faces are populated by building blocks of defined topicity, i.e. number of connection sites. Existing building tools provide a general vertex-to-edge assembly engine but do not natively support face-based or hybrid face/edge vertex connectivity and their libraries cover only a handful of polyhedral meshes. Here we present NEXHEDRA, an open-source Python toolkit built on RDKit, Open Babel, and stk, that addresses such limitations. Given a set of capped atomic and/or molecular fragments, NEXHEDRA classifies each fragment by topicity and matches the inventory against a library of 290+ mesh-topology combinations spanning between face-, edge-, and hybrid face/edge vertex connectivity, including 80+ hierarchical core–shell and zeolite-like architectures generated by NEXHEDRA built-in composite-geometry engine. For multicomponent assemblies, NEXHEDRA supports both index- and ratio-based stoichiometric assignment, with the latter combinatorially expanded and reduced to the symmetry-unique set using the full automorphism group of the mesh graph. Candidate geometries are refined by an iterative internal optimizer targeting junction bond lengths and steric clashes, with infeasible structures rejected and the remaining refined via Universal force field minimization. The full workflow is exposed through an HTML-based interface, and new topologies can be defined and registered through internal modules. For computational chemists, NEXHEDRA turns porous organic cages, metallocages, metal-organic frameworks, zeolites, into simulation-ready inputs for high-throughput property calculation and screening; for experimentalists, it provides an immediate readout of a conceived design. NEXHEDRA is freely available under the GNU LGPL.",
+    "authors": [
+      "Simone Zucchelli",
+      "Paola Posocco"
+    ],
+    "institutions": [
+      "University of Trieste",
+      "University of Trieste"
+    ],
+    "published": "2026-12-21",
+    "journal": "ChemRxiv",
+    "doi": "10.26434/chemrxiv.15014561/v1",
+    "openalex_id": "https://openalex.org/W7253871271",
+    "url": "https://doi.org/10.26434/chemrxiv.15014561/v1",
+    "sources": [
+      "OpenAlex"
+    ],
+    "score": 30,
+    "scores": {
+      "topic": 18,
+      "method": 2,
+      "quality": 0,
       "novelty": 6,
       "network": 0,
       "applied": 2,
       "archive": 2,
       "penalty": 0
     },
-    "quality_tier": "strong",
-    "quality_hits": [
-      "Langmuir"
-    ],
+    "quality_tier": "standard",
+    "quality_hits": [],
     "hits": {
-      "framework": [],
+      "framework": [
+        "metal-organic frameworks"
+      ],
       "conductive": [],
       "mesoporous": [],
       "assembly": [
-        "assembly",
-        "self assembly",
-        "self-assembly"
+        "assembly"
       ],
       "electrochemical": [],
       "materials": [
-        "materials",
-        "nanomaterials",
-        "supramolecular"
+        "porous"
       ]
     },
     "network_hits": [],
     "excluded_hits": [],
     "reading_depth": "摘要",
     "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
+  },
+  {
+    "title": "Supramolecular Programming of Single‐Molecule Electronic Functions",
+    "abstract": "ABSTRACT Accessing distinct electronic functions from a common molecular platform is an important goal for compact information technologies, yet remains challenging when device behavior is predetermined by the structure of a single active component. At the molecular scale, this constraint is particularly severe because transport functions are typically encoded by covalent design, leaving limited freedom to alter the operation of a formed junction. Here we demonstrate that host–guest recognition provides an alternative strategy for selecting distinct charge‐transport functions within a common single‐molecule scaffold. Using pyridine‐anchored calix[4]pyrrole (C4P) as a common covalent framework, we investigate three guest‐defined junction systems. The guest‐free junction shows memristive switching, bromide binding produces rectification and pyridine N‐oxide binding gives negative differential resistance, all within low‐bias windows of ±1.0 V. Scanning tunneling microscope break‐junction measurements, voltage‐operation protocols and theoretical calculations associate these functions with electric‐field‐assisted conformational switching, field‐induced host–anion symmetry breaking and guest‐associated transmission features potentially involving quantum interference, respectively. The resulting junctions translate molecular responses into storage, signal‐transmission, and nonlinear signal processing without covalent redesign. These results establish supramolecular recognition as a programmable interface for accessing distinct electronic functions from a common molecular scaffold without covalent redesign.",
+    "authors": [
+      "Xiaolong Chen",
+      "Wenxin Chu",
+      "Shuyao Zhou",
+      "Cheng Liu",
+      "Chen Yang"
+    ],
+    "institutions": [],
+    "published": "2026-12-21",
+    "journal": "Angewandte Chemie International Edition",
+    "doi": "10.1002/anie-26-24265",
+    "url": "https://doi.org/10.1002/anie-26-24265",
+    "sources": [
+      "Crossref",
+      "Crossref journal watch"
+    ],
+    "arxiv_id": null,
+    "openalex_id": null,
+    "score": 29,
+    "scores": {
+      "topic": 6,
+      "method": 0,
+      "quality": 15,
+      "novelty": 6,
+      "network": 0,
+      "applied": 0,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "premium",
+    "quality_hits": [
+      "Angewandte Chemie International Edition"
+    ],
+    "hits": {
+      "framework": [],
+      "conductive": [
+        "charge transport"
+      ],
+      "mesoporous": [],
+      "assembly": [],
+      "electrochemical": [],
+      "materials": [
+        "oxide",
+        "supramolecular"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。"
   },
   {
     "title": "Heterodimerized Acceptors Enable Stable Organic Solar Cells Beyond 20% Efficiency",
@@ -1720,167 +1729,58 @@
     "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。"
   },
   {
-    "title": "Conductive Mechanically Interlocked Polymer Materials: From Molecular Topology to Functional Applications",
-    "abstract": "ABSTRACT Conductive polymer materials are important for flexible electronics, bioelectronic interfaces, and electrochemical energy devices, where electrical performance is closely coupled to molecular organization and mechanical integrity. Mechanically interlocked polymers (MIPs) provide a distinctive platform in which mechanically bonded components remain associated while retaining internal sliding or rotational mobility. Such architectures can influence conductive behavior by modifying transport‐relevant molecular environments, reorganizing conductive phases, or mechanically stabilizing conductive networks. In this minireview, we summarize recent advances in conductive MIP materials according to their dominant charge carriers. Ionically conductive systems include solid polymer electrolytes, gel electrolytes, and conductive hydrogels, whereas electronically conductive systems encompass insulated molecular wires and composites based on conducting polymers and two‐dimensional conductive materials. Particular attention is given to the relationships among molecular topology, internal mobility, structural organization, and conductive performance, while distinguishing direct effects on charge transport from predominantly structural contributions. Finally, we discuss key challenges in mechanistic understanding, rational structural design, and scalable synthesis and processing.",
+    "title": "Pore Confinement and Surface Electron Richness Drive the Insertion of Short‐Chain Amorphous and Compacted Sulfur into Carbon Hosts",
+    "abstract": "ABSTRACT Different sulfur loadings were inserted into three carbon hosts: oxygen‐rich carbon molecular sieve (Carbosieve, CS), oxygen‐deficient carbon molecular sieve (Carboxen, CX), and graphene mesosponge (GMS), a highly graphitized carbon composed of interconnected mesopores. For CS and CX, at low sulfur loadings, sulfur preferentially occupied ultramicropores and gradually filled larger pores with an increasing sulfur content, whereas GMS exhibited a gradual sulfur distribution throughout its mesoporous framework. The hydrophobicity of CS and CX increased after sulfur insertion but remained unchanged for GMS due to its high level of graphitization. X‐ray diffraction analysis revealed that crystalline sulfur was detected only after near‐complete pore filling in each carbon, indicating that sulfur was predominantly confined within the pore network at lower loadings. X‐ray absorption spectroscopy showed a shortening of S–S bond lengths (2.03–2.06 Å) and a coordination number as small as 1.22, indicating sulfur as short‐chain species. The formation of these amorphous sulfur forms was attributed to the specific pore shape, confinement effect/high pressure in pores, and strong interactions with electron‐rich carbon surfaces. These results demonstrate that the combination of the pore architecture, not only their sizes, and the surface electron density of carbon hosts strongly affects the properties of inserted sulfur.",
     "authors": [
-      "Xuan Liu",
-      "Jingxi Deng",
-      "Xiangxiang Xu",
-      "Qinyi Liu",
-      "Chenyu Lu",
-      "Zhaoming Zhang",
-      "Xuzhou Yan",
-      "Xue Yang"
+      "Paola S. Pauletto",
+      "Marc Florent",
+      "Dominik Wierzbicki",
+      "Hirotaka Nakatsuji",
+      "Hirotomo Nishihara",
+      "Teresa J. Bandosz"
     ],
     "institutions": [],
-    "published": "2026-12-19",
-    "journal": "Angewandte Chemie",
-    "doi": "10.1002/ange-26-24410",
-    "url": "https://doi.org/10.1002/ange-26-24410",
-    "sources": [
-      "Crossref"
-    ],
-    "arxiv_id": null,
-    "openalex_id": null,
-    "score": 29,
-    "scores": {
-      "topic": 6,
-      "method": 0,
-      "quality": 15,
-      "novelty": 6,
-      "network": 0,
-      "applied": 0,
-      "archive": 2,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Angewandte Chemie"
-    ],
-    "hits": {
-      "framework": [],
-      "conductive": [
-        "charge transport",
-        "conductive"
-      ],
-      "mesoporous": [],
-      "assembly": [],
-      "electrochemical": [],
-      "materials": [
-        "materials",
-        "polymer"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。"
-  },
-  {
-    "title": "Atomic Coupling of Intralayer and Interlayer Electron Transport in Carbon Nitride for H 2 O 2 Photosynthesis",
-    "abstract": "ABSTRACT Graphitic carbon nitride (CN) is an attractive metal‐free photocatalyst for hydrogen peroxide (H 2 O 2 ) photosynthesis, but its performance is limited by sluggish intralayer and interlayer charge transport. Here, we develop a Na/F co‐modification strategy that couples both transport dimensions in layered carbon nitride (CN–FNa). Na‐induced partial ring opening generates cyano‐containing Na–N≡C–N bridges between adjacent layers, whereas F terminates unsaturated C–N 2 sites to form F–C–N 2 motifs. Spectroscopic analyses and density functional theory (DFT) calculations reveal that F–C–N 2 motifs promote in‐plane carrier redistribution, while the Na–N≡C–N strengthens interlayer electronic coupling. Femtosecond transient absorption spectroscopy further confirms enhanced ultrafast carrier redistribution and stabilized long‐lived electron states. The resulting multidimensional transport network improves electron delivery, O 2 adsorption, and interfacial charge transfer, thereby facilitating O 2 activation. Consequently, CN–FNa achieves an H 2 O 2 production rate of 2.48 mmol h − 1 g − 1 , 5.6 times higher than that of pristine CN, through a stepwise 2e − oxygen reduction pathway. This work establishes a structural design principle for coupling multidimensional charge transport with surface molecular activation in layered photocatalysts.",
-    "authors": [
-      "Enguo Xiang",
-      "Ruchun Li",
-      "Yu Jiang",
-      "Zicong Jiang",
-      "Mingshan Zhu"
-    ],
-    "institutions": [],
-    "published": "2026-12-19",
-    "journal": "Angewandte Chemie International Edition",
-    "doi": "10.1002/anie.5452777",
-    "url": "https://doi.org/10.1002/anie.5452777",
+    "published": "2026-12-22",
+    "journal": "Advanced Functional Materials",
+    "doi": "10.1002/adfm.80398",
+    "url": "https://doi.org/10.1002/adfm.80398",
     "sources": [
       "Crossref journal watch"
     ],
-    "score": 29,
+    "score": 28,
     "scores": {
       "topic": 6,
-      "method": 0,
-      "quality": 15,
+      "method": 4,
+      "quality": 8,
       "novelty": 6,
       "network": 0,
-      "applied": 0,
+      "applied": 2,
       "archive": 2,
       "penalty": 0
     },
-    "quality_tier": "premium",
+    "quality_tier": "strong",
     "quality_hits": [
-      "Angewandte Chemie International Edition"
+      "Advanced Functional Materials"
     ],
     "hits": {
       "framework": [],
-      "conductive": [
-        "charge transport"
+      "conductive": [],
+      "mesoporous": [
+        "mesoporous"
       ],
-      "mesoporous": [],
       "assembly": [],
       "electrochemical": [],
       "materials": [
-        "carbon"
+        "carbon",
+        "coordination",
+        "crystalline",
+        "mesoporous"
       ]
     },
     "network_hits": [],
     "excluded_hits": [],
     "reading_depth": "摘要",
-    "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。"
-  },
-  {
-    "title": "Hydrogen Bond Modulated Dopant‑Free Hole Transport Materials for High‑Performance Perovskite Solar Cells",
-    "abstract": "ABSTRACT The underlying mechanism of hydrogen bond (HB) strength governing the photoelectric performance of hole transport materials (HTMs) remains ambiguous, severely limiting their application in perovskite solar cells (PSCs). Herein, a series of benzobisthiazole (BT)‐based HTMs with progressively enhanced HB strength are precisely designed via side chain engineering. The multidimensional modulation of HBs on molecular conformation, packing orientation, and charge transport has been systematically explored. It is found that moderate intramolecular HBs improve molecular planarity, enhance the donor–acceptor effect, and optimize intermolecular packing order, thereby enhancing hole mobility. However, excessive intermolecular HBs induce unfavorable in‐plane stacking, impeding vertical charge transport. Benefiting from the well‐balanced HB interactions, the BT‐NHC8‐based dopant‐free PSC yields a power conversion efficiency (PCE) of 24.54%. Furthermore, a bilayer HTM (Co‐NHC8) constructed by sequential deposition of BT‐NCOC8 and BT‐NHC8 synergistically optimizes interfacial contact, defect passivation, and charge transport, further boosting the champion PCE to 25.76%, which represents one of the highest efficiencies for n–i–p PSCs with dopant‐free HTMs. Meanwhile, Co‐NHC8‐based devices exhibit excellent stability under light, heat, and moisture aging conditions. This study elucidates the molecular mechanism of HB‐regulated HTM properties and provides theoretical guidance for designing high‐performance PSCs based on dopant‐free HTMs with HB interactions.",
-    "authors": [
-      "Gang Xie",
-      "Wei Yi",
-      "Yongjie Cui",
-      "Xing Chen",
-      "Sheng Fang",
-      "Shenbo Zhu",
-      "Yonglong Yang",
-      "Chunle Yuan",
-      "Xunchang Wang",
-      "Xunfan Liao",
-      "Aihui Liang"
-    ],
-    "institutions": [],
-    "published": "2026-12-19",
-    "journal": "Angewandte Chemie International Edition",
-    "doi": "10.1002/anie.7529418",
-    "url": "https://doi.org/10.1002/anie.7529418",
-    "sources": [
-      "Crossref journal watch"
-    ],
-    "score": 29,
-    "scores": {
-      "topic": 6,
-      "method": 0,
-      "quality": 15,
-      "novelty": 6,
-      "network": 0,
-      "applied": 0,
-      "archive": 2,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Angewandte Chemie International Edition"
-    ],
-    "hits": {
-      "framework": [],
-      "conductive": [
-        "charge transport"
-      ],
-      "mesoporous": [],
-      "assembly": [],
-      "electrochemical": [],
-      "materials": [
-        "materials"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。"
+    "recommendation": "同时命中介孔化，建议优先检查其合成路径与孔结构证据。"
   },
   {
     "title": "Solvent-Directed Engineering of Mesoporous TiO2 Affinity Interfaces for Selective Phosphopeptide Separation",
@@ -1937,6 +1837,166 @@
     "excluded_hits": [],
     "reading_depth": "摘要",
     "recommendation": "同时命中介孔化，建议优先检查其合成路径与孔结构证据。"
+  },
+  {
+    "title": "Accessible Micropores as Nanoscale CO 2 Contactors in Polyamine‐Loaded Hierarchical Zeolites for Rapid Direct Air Capture",
+    "abstract": "Direct air capture (DAC) requires amine-based adsorbents that combine high CO2 capacity with rapid adsorption kinetics under highly dilute conditions. However, at practical amine loadings, highly viscous polymeric amines such as polyethyleneimine (PEI) often form thick domains within porous supports that hinder CO2 transport and limit amine utilization. This study demonstrates that micro-/mesoporous hierarchical BEA zeolites overcome these limitations as polyamine supports. Upon PEI loading, the bulky polymer is accommodated within the mesopores, leaving the intrinsic zeolitic micropore network largely unoccupied and accessible to CO2. Notably, micropore accessibility is strongly governed by the zeolite surface chemistry. In H+-form zeolites, strong acid-base interactions between the zeolite surface and basic PEI chains restrict polymer mobility and CO2 access to the micropore network. In contrast, nonacidic Na+-form zeolites maintain higher polymer mobility, allowing easier CO2 access to the micropores. Consequently, the interconnected zeolitic micropores act as nanoscale contactors that facilitate rapid CO2 transport to PEI domains within the mesopores. Under DAC conditions, hierarchical Na+-BEA exhibits significantly faster adsorption kinetics and higher CO2 uptake at high PEI loadings than benchmark mesoporous silica supports. Moreover, its crystalline framework provides superior hydrothermal stability, offering a robust platform for durable DAC adsorbents.",
+    "authors": [
+      "Taeoh Son",
+      "Younghwan Park",
+      "Minkee Choi"
+    ],
+    "institutions": [
+      "Korea Advanced Institute of Science and Technology",
+      "Korea Advanced Institute of Science and Technology",
+      "Korea Advanced Institute of Science and Technology"
+    ],
+    "published": "2026-12-20",
+    "journal": "Advanced Science",
+    "doi": "10.1002/advs.79325",
+    "openalex_id": "https://openalex.org/W7253747766",
+    "url": "https://doi.org/10.1002/advs.79325",
+    "sources": [
+      "OpenAlex"
+    ],
+    "score": 28,
+    "scores": {
+      "topic": 6,
+      "method": 4,
+      "quality": 8,
+      "novelty": 6,
+      "network": 0,
+      "applied": 2,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "strong",
+    "quality_hits": [
+      "Advanced Science"
+    ],
+    "hits": {
+      "framework": [],
+      "conductive": [],
+      "mesoporous": [
+        "mesoporous"
+      ],
+      "assembly": [],
+      "electrochemical": [],
+      "materials": [
+        "crystalline",
+        "mesoporous",
+        "polymer",
+        "porous",
+        "silica"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中介孔化，建议优先检查其合成路径与孔结构证据。"
+  },
+  {
+    "title": "Lipid-Directed Supramolecular Co-Assembly of Neuroblocking Peptides for Enhanced Transdermal Delivery",
+    "abstract": "Abstract Neuroblocking peptides show considerable promise for cosmetic antiwrinkle applications; however, their relatively large molecular size and hydrophilic nature severely limit transdermal delivery. Here, we report a lipid-directed supramolecular strategy in which natural lipids with distinct molecular and interfacial properties cooperatively regulate peptide coassembly and skin delivery. Using μ-conotoxin CnIIIC (μ-CnIIIC) and SYN-AKE as representative neuroblocking peptides, a series of supramolecular assemblies were constructed with hydrophobic and amphiphilic lipid components. Lipid composition markedly regulated particle size, dispersity, surface charge, and morphology, with the combination of squalane and lecithin generating compact and homogeneous nanoparticles. Temperature-dependent circular dichroism measurements indicated reduced conformational perturbation of the peptide after lipid-mediated assembly. And molecular dynamics simulations further revealed distinct but complementary roles of the lipid components: squalane promoted hydrophobic condensation and van der Waals association, whereas lecithin facilitated molecular organization at the hydrophilic–hydrophobic interface, together stabilizing the supramolecular architecture. This cooperative interfacial organization translated into altered skin transport behavior, with lipid-mediated assemblies promoting peptide penetration and intradermal retention in porcine skin. Whole-cell patch-clamp recordings further demonstrated that μ-CnIIIC retained its NaV1.4-blocking activity after supramolecular assembly. Collectively, these findings establish lipid-mediated interfacial regulation of supramolecular assembly as an effective strategy for enhancing the transdermal delivery and biological performance of neuroblocking peptides, providing a promising platform for peptide-based topical antiwrinkle formulations.",
+    "authors": [
+      "Nuo Xu",
+      "Yan Zhou",
+      "Yaoyu Liang",
+      "Jie Min",
+      "Wei Qi",
+      "Yuhe Shen",
+      "Yuefei Wang"
+    ],
+    "institutions": [],
+    "published": "2026-12-22",
+    "journal": "Langmuir",
+    "doi": "10.1021/acs.langmuir.6c05647",
+    "url": "https://doi.org/10.1021/acs.langmuir.6c05647",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 26,
+    "scores": {
+      "topic": 6,
+      "method": 2,
+      "quality": 8,
+      "novelty": 6,
+      "network": 0,
+      "applied": 2,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "strong",
+    "quality_hits": [
+      "Langmuir"
+    ],
+    "hits": {
+      "framework": [],
+      "conductive": [],
+      "mesoporous": [],
+      "assembly": [
+        "assembly"
+      ],
+      "electrochemical": [],
+      "materials": [
+        "supramolecular"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
+  },
+  {
+    "title": "Use of Poly(2-hydroxyethyl methacrylate)- block -poly( d , l -lactide) as a Stabilizer in Flash Nanoprecipitation: Effect of Hydrophilic Block Molecular Weight on Nanoparticle Assembly and Corona Conformation",
+    "abstract": "Abstract Flash NanoPrecipitation (FNP) is a scalable process for producing polymeric core−shell nanoparticles (NPs) stabilized by amphiphilic block copolymers (BCPs). Predictive relationships between formulation and NP properties in FNP have been established almost exclusively for poly(ethylene glycol) (PEG)-based stabilizers, leaving the influence of hydrophilic block structure largely unknown. This gap is made pressing by the rising prevalence of anti-PEG antibodies. Here, we report a new synthesis route combining ring-opening polymerization and single electron transfer living radical polymerization to create a library of poly(2-hydroxyethyl methacrylate)-block-poly(d,l-lactide) (PHEMA-PLA) BCP stabilizers with PHEMA number-average molecular weight (Mn) ranging from 0.3 to 6.0 kDa (Ð ≤ 1.25). FNP assembly of this library enabled the first systematic study of how hydrophilic block Mn governs NP physicochemical properties. With increasing PHEMA Mn, NP surface charge approached neutrality, and the corona transitioned from the semidilute to the dense brush regime, while NP size remained tunable via core concentration, following Smoluchowski’s diffusion-limited growth kinetics. This work establishes Mn−process−property relationships for a non-PEG corona and provides a framework for designing alternative FNP stabilizers.",
+    "authors": [
+      "Erica E. Burnham",
+      "Rachel E. Pollard",
+      "Xiuxian S. Li",
+      "Lucy T. Stevens",
+      "Ashley Han",
+      "Nathalie M. Pinkerton"
+    ],
+    "institutions": [],
+    "published": "2026-12-22",
+    "journal": "Macromolecules",
+    "doi": "10.1021/acs.macromol.6c01777",
+    "url": "https://doi.org/10.1021/acs.macromol.6c01777",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 26,
+    "scores": {
+      "topic": 6,
+      "method": 2,
+      "quality": 8,
+      "novelty": 6,
+      "network": 0,
+      "applied": 2,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "strong",
+    "quality_hits": [
+      "Macromolecules"
+    ],
+    "hits": {
+      "framework": [],
+      "conductive": [],
+      "mesoporous": [],
+      "assembly": [
+        "assembly"
+      ],
+      "electrochemical": [],
+      "materials": [
+        "nanoparticle"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
   },
   {
     "title": "Templating Nanoscale Defect Arrays in Twisted Hexagonal Boron Nitride Using Ferroelectric Moiré Domain Walls",
@@ -2158,185 +2218,6 @@
     "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
   },
   {
-    "title": "DNAzyme chimera-catalyzed interpeptides’ dityrosine bonding for customized DNA/Peptide assembly",
-    "abstract": "Achieving DNA/peptide assemblies with precisely customized structures and functions is essential for developing next-generation programmable biomaterials and precision nanomedical tools. Although covalent peptide assembly has emerged as a promising strategy, the reliance on single-variable regulation within narrow contexts and the elusive mechanistic link between covalent bonding and precise assembly have limited its implementation and generalization. Here, we achieve programmable and customized DNA/peptide assemblies under multidimensional regulation using a DNAzyme (G4/hemin)-catalyzed in situ interpeptide dityrosine bonding strategy. Coupled with systematic investigation of the covalent crosslinking, we find that assembly kinetics are cooperatively governed by neighboring amino acid type, tyrosine number, electrostatic interactions, and spatial dimensions. Leveraging this four-tier optimization and integrating functional oligonucleotides (Bcl-2-targeting antisense oligonucleotide) into the DNAzyme chimera, we create a unified platform for the one-pot synthesis of customized DNA/peptide nanoassemblies. This platform exhibits high programmability, supports multifunction, and ensures robust stability. Our work provides a generalizable framework for encoding complex functions into peptide-based materials, establishes broadly applicable design principles with multidimensional regulation, paving the way toward customizable DNA/peptide assembly routes.",
-    "authors": [
-      "Yifei Wan",
-      "Zixiang Wei",
-      "Fu Zhou",
-      "Nan Yang",
-      "Na Li",
-      "Fuqiang Zhang",
-      "Xiaochen Dong",
-      "Leilei Tian",
-      "Guangfeng Wang"
-    ],
-    "institutions": [
-      "Anhui Normal University",
-      "Southern University of Science and Technology",
-      "Anhui Normal University",
-      "Nanjing Tech University",
-      "Anhui Normal University",
-      "Anhui Normal University",
-      "Nanjing Tech University",
-      "Southern University of Science and Technology",
-      "Anhui Normal University"
-    ],
-    "published": "2026-12-19",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-80068-9",
-    "openalex_id": "https://openalex.org/W7253043080",
-    "url": "https://doi.org/10.1038/s41467-026-80068-9",
-    "sources": [
-      "OpenAlex"
-    ],
-    "arxiv_id": null,
-    "score": 26,
-    "scores": {
-      "topic": 6,
-      "method": 2,
-      "quality": 8,
-      "novelty": 6,
-      "network": 0,
-      "applied": 2,
-      "archive": 2,
-      "penalty": 0
-    },
-    "quality_tier": "strong",
-    "quality_hits": [
-      "Nature Communications"
-    ],
-    "hits": {
-      "framework": [],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [
-        "assembly"
-      ],
-      "electrochemical": [],
-      "materials": [
-        "materials"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
-  },
-  {
-    "title": "Concentration as an Intrinsic Programming Parameter for Supramolecular Assembly Pathway Selection",
-    "abstract": "ABSTRACT Programming supramolecular assembly pathways is central to controlling the structures and functions of supramolecular polymers. External perturbations can redirect assembly, while concentration is routinely varied to control the extent of aggregation. How concentration can be used as an intrinsic parameter to program pathway selection remains less well understood. Here we demonstrate concentration‐dependent pathway selection in a platinum(II) complex (Chol‐Pt). At 1 m m , a metastable aggregate (Agg I) spontaneously evolves into the thermodynamically more stable Agg II over 1 week, whereas at 8 m m , Chol‐Pt forms a long‐lived kinetically trapped gel that shows no detectable spontaneous evolution toward Agg II over the same period. These distinct trajectories are consistent with concentration reshaping the assembly free‐energy landscape and thereby directing pathway selection. Adding Agg II seeds containing only one‐sixteenth as much Chol‐Pt as the gel induces the gel to evolve toward Agg II over approximately 1 week. At low concentration, successive cycles of seeded growth enable living supramolecular polymerization with tunable fiber lengths and low dispersity (PDI = 1.07). These findings link concentration‐dependent pathway selection with seed‐induced activation of a long‐lived kinetic trap within a single supramolecular system.",
-    "authors": [
-      "Mengxuan Xing",
-      "Qin‐Yu Li",
-      "Yanqing Wang",
-      "Tong He",
-      "Xin Hong",
-      "Zelin Hao",
-      "Junlin Yan",
-      "Xiaoyan Liu",
-      "Xue‐Peng Zhang",
-      "Pengfei Duan",
-      "Jing Liu"
-    ],
-    "institutions": [],
-    "published": "2026-12-19",
-    "journal": "Small",
-    "doi": "10.1002/smll.77305",
-    "url": "https://doi.org/10.1002/smll.77305",
-    "sources": [
-      "Crossref"
-    ],
-    "score": 26,
-    "scores": {
-      "topic": 6,
-      "method": 2,
-      "quality": 8,
-      "novelty": 6,
-      "network": 0,
-      "applied": 2,
-      "archive": 2,
-      "penalty": 0
-    },
-    "quality_tier": "strong",
-    "quality_hits": [
-      "Small"
-    ],
-    "hits": {
-      "framework": [],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [
-        "assembly"
-      ],
-      "electrochemical": [],
-      "materials": [
-        "supramolecular"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
-  },
-  {
-    "title": "Freestanding Ultrathin Polyethylene as an Interfacial Amplifier for Dopamine Capture and Polydopamine Assembly",
-    "abstract": "Abstract Unexpected persistent adsorption of hydrophilic species onto hydrophobic polymers influences membrane separation and biomedical performance, yet the physical basis of this interaction remains incompletely understood. Building on studies of poly(vinyl alcohol) and poly(acrylic acid), we examine dopamine association and the deposition of polydopamine (PDA)-derived material on polyethylene (PE). A ∼350 nm freestanding PE nanofiber membrane, based on an architecture previously shown to have a higher apparent surface energy than dense PE, exposes an accessible interface while minimizing the bulk polymer contribution. Atomistic free-energy profiles for individual neutral and protonated dopamine at a crystalline PE(100)-water reference interface show favorable contact-region wells of approximately −16 kJ mol–1. At contact, aromatic-ring tilt decreases from approximately 58° to 23–24°, while polar hydration remains approximately four-fifths of its bulk value. TEM, nitrogen mapping, FTIR, and TGA-derived component estimates together indicate PDA-derived material retained along the nanofiber network after solvent washing and tensile fracture. Across nominal dopamine hydrochloride feed conditions of 0.001–2 wt %, deposits become increasingly particulate. TGA-derived effective PDA mass fractions increase from 0.83% to 46.87%, while the projected-area loading approaches approximately 146 mg m–2 at 1–2 wt % under the present 5 h treatment and washing protocol. Supplementary checks at the two highest feeds showed that baths adjusted to approximately pH 8.5 remained at approximately pH 8.5 after 1 and 5 h. A dopamine-free process control retained an open fibrillar morphology and comparable field-level AFM roughness, while its contact angle decreased to 114.3 ± 1.9°, demonstrating a measurable processing contribution to wetting. The molecular simulations establish precursor association at a defined interface, whereas the experiments characterize the deposited phase after a 5 h reaction. These complementary observations describe a hydrated dopamine contact configuration and persistent PDA-derived material associated with the ultrathin PE scaffold without assigning the final deposit organization uniquely to monomer capture.",
-    "authors": [
-      "Nuoyima Tang",
-      "Junkan Yue",
-      "Zirui Wang",
-      "He Zhang",
-      "Weilong Sun",
-      "Dingyi Duan",
-      "Zhiqi Liu",
-      "Runlai Li",
-      "Qiang Fu"
-    ],
-    "institutions": [],
-    "published": "2026-12-19",
-    "journal": "Langmuir",
-    "doi": "10.1021/acs.langmuir.6c05922",
-    "url": "https://doi.org/10.1021/acs.langmuir.6c05922",
-    "sources": [
-      "Crossref"
-    ],
-    "score": 26,
-    "scores": {
-      "topic": 6,
-      "method": 2,
-      "quality": 8,
-      "novelty": 6,
-      "network": 0,
-      "applied": 2,
-      "archive": 2,
-      "penalty": 0
-    },
-    "quality_tier": "strong",
-    "quality_hits": [
-      "Langmuir"
-    ],
-    "hits": {
-      "framework": [],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [
-        "assembly"
-      ],
-      "electrochemical": [],
-      "materials": [
-        "crystalline",
-        "material",
-        "membrane",
-        "polymer"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
-  },
-  {
     "title": "Structure–Activity Relationships Govern Metal–Organic Framework Ecotoxicity: Divergent Oxidative and Microbiome Responses in Earthworms",
     "abstract": "Abstract The expanding application of metal–organic frameworks (MOFs) in agriculture necessitates a rigorous assessment of their potential ecotoxicological risks. In this study, we systematically evaluated the toxicity of five structurally distinct MOFs─Fe-MOF [MIL-101-NH2(Fe)], Zr-MOF (UiO-66-NH2), ZIF-90, ZIF-8, and Cu-MOF (HKUST-1)─using the earthworm Eisenia fetida as a representative soil invertebrate model through integrated acute and short-term exposure assays. The results revealed that the five MOFs exhibited a general trend in acute toxicity, with Cu-MOF showing the most pronounced toxic effects, ZIF-8 and ZIF-90 displaying intermediate responses, and Zr-MOF and Fe-MOF exhibiting comparatively lower acute lethality under the investigated conditions. Acute exposure induced pronounced histopathological damage, including epidermal disruption and muscular disorganization, which was consistent with the observed mortality patterns. Under short-term soil exposure conditions, material-specific physiological impairments became evident. Cu-MOF, ZIF-8, and ZIF-90 significantly suppressed growth and triggered progressive oxidative stress, whereas Fe-MOF induced sustained oxidative pressure accompanied by a compensatory enhancement of antioxidant defense responses. Notably, at the tested concentration (100 mg/kg), short-term exposure primarily resulted in metabolic disturbances and growth inhibition rather than extensive tissue necrosis, potentially reflecting the influence of soil-associated interactions on MOF bioavailability and exposure pathways. Microbiome analysis further demonstrated that MOF exposure caused compartment-specific alterations in microbial community structure. Cu-MOF markedly disrupted the gut microbiota, selectively enriching taxa such as Streptomyces, whereas Zr-MOF exerted more pronounced effects on soil microbial community composition. These findings suggest that the earthworm gut microbiome may serve as a complementary indicator of MOF-associated biological perturbations. Collectively, this study provides an integrated assessment of material-associated ecotoxicological responses, linking organism-level toxicity, oxidative stress, and microbiome perturbations and offering insights for the future safety evaluation and sustainable design of agricultural nanomaterials.",
     "authors": [
@@ -2390,6 +2271,60 @@
         "material",
         "nanomaterials"
       ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。"
+  },
+  {
+    "title": "Unraveling the Synergistic Effects of Donor–Acceptor HOF Architecture and Interfacial Linkages in Pyrene‐HOF/TpTt‐COF Heterojunctions for Photocatalytic H 2 O 2 Production",
+    "abstract": "ABSTRACT Integrating donor–acceptor (D–A) structural design with interfacial linkage engineering offers a promising yet challenging strategy for developing highly efficient metal‐free photocatalysts. Here, we report two D–A pyrene‐based hydrogen‐bonded organic frameworks (TCPP‐DBpy‐HOF and TCPP‐Bpyd‐HOF) and their covalent/non‐covalent heterojunctions with TpTt‐COF for photocatalytic H 2 O 2 production. Systematic evaluations reveal that the covalently linked TCPP‐DBpy‐HOF heterojunction exhibits a 3‐fold enhancement in H 2 O 2 generation compared to the non‐covalent counterpart, yielding up to 13.72 mmol·h −1 ·g −1 . Theoretical and experimental analyses demonstrate that the synergistic effect of donor–acceptor (D–A) structural design with interfacial linkage engineering plays critical roles in regulating band gap, light absorption, luminescence, carrier density, and charge mobility. Consequently, the covalently linked TCPP‐DBpy‐HOF heterojunction substantially promotes spatial charge separation and transfer, thereby greatly enhancing the overall photocatalytic efficiency for H 2 O 2 generation. This study provides foundational principles for designing interface‐tailored metal‐free heterojunctions for sustainable solar‐to‐chemical conversion.",
+    "authors": [
+      "Haiyue Yuan",
+      "Jianhui Zhu",
+      "Desheng Liu",
+      "Qi Zhou",
+      "Siyue Zhu",
+      "Xu He",
+      "Yunlong Cai",
+      "Yan Wang",
+      "Yongqiang Ma"
+    ],
+    "institutions": [],
+    "published": "2026-12-21",
+    "journal": "Small",
+    "doi": "10.1002/smll.77308",
+    "url": "https://doi.org/10.1002/smll.77308",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 25,
+    "scores": {
+      "topic": 12,
+      "method": 0,
+      "quality": 8,
+      "novelty": 4,
+      "network": 0,
+      "applied": 0,
+      "archive": 1,
+      "penalty": 0
+    },
+    "quality_tier": "strong",
+    "quality_hits": [
+      "Small"
+    ],
+    "hits": {
+      "framework": [
+        "cof",
+        "hof",
+        "hydrogen-bonded organic frameworks"
+      ],
+      "conductive": [],
+      "mesoporous": [],
+      "assembly": [],
+      "electrochemical": [],
+      "materials": []
     },
     "network_hits": [],
     "excluded_hits": [],
@@ -2509,6 +2444,119 @@
     "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。"
   },
   {
+    "title": "Deep mutational scanning of DNMT3A reveals a self-assembly safeguard",
+    "abstract": "",
+    "authors": [
+      "Emma M. Garcia",
+      "Olivia R. Lavidor",
+      "Shaunak Raval",
+      "Nicholas Z. Lue",
+      "Mrinal Shekhar",
+      "Jessica K. Liang",
+      "Maeve McFadden",
+      "Derek D. Hwang",
+      "Marcanthony U. Zepeda",
+      "Luke W. Chen",
+      "Steven A. Carr",
+      "Malvina Papanastasiou",
+      "Brian B. Liau"
+    ],
+    "institutions": [],
+    "published": "2026-12-22",
+    "journal": "Nature Chemical Biology",
+    "doi": "10.1038/s41589-026-02412-w",
+    "url": "https://doi.org/10.1038/s41589-026-02412-w",
+    "sources": [
+      "Crossref"
+    ],
+    "arxiv_id": null,
+    "openalex_id": null,
+    "score": 22,
+    "scores": {
+      "topic": 6,
+      "method": 6,
+      "quality": 0,
+      "novelty": 6,
+      "network": 0,
+      "applied": 2,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "standard",
+    "quality_hits": [],
+    "hits": {
+      "framework": [],
+      "conductive": [],
+      "mesoporous": [],
+      "assembly": [
+        "assembly",
+        "self assembly",
+        "self-assembly"
+      ],
+      "electrochemical": [],
+      "materials": []
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "仅元数据",
+    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
+  },
+  {
+    "title": "Controlling Non-Equilibrium Matter with Chemical Fuel: From Transient Materials and Dissipative Structures toward De Novo Life",
+    "abstract": "Life can only exist by continuously consuming energy. Their structures are continuously remodeled—built, broken down, and rebuilt—and they decay once energy supply stops. Most synthetic supramolecular systems, by contrast, are designed to settle in a free-energy minimum. Our group has explored how to build synthetic matter that can exist only away from equilibrium and whether it can behave in ways impossible under thermodynamic control, or even approach the properties of life. To drive assemblies out of equilibrium, we rely on non-equilibrium chemical reaction cycles that convert chemical fuel into waste. In doing so, these reaction cycles transiently activate building blocks, which then spontaneously deactivate via hydrolysis. For the fuel-driven activation, we mainly use carbodiimide-consuming condensations and, more recently, monoamidophosphate-consuming phosphorylation. We design molecules so that activation changes the propensity to assemble or bind. Interestingly, the assembled state can also modify the rates of activation or deactivation. This mutual coupling is captured by a four-state model in which a building block is either activated or deactivated and either assembled or not assembled. Depending on how the rates differ between the assembled and the free state, the reaction runs preferentially in one direction. This is the underlying mechanism of how biological machines work. In this account, we describe our journey over the past decade. We first demonstrate transient materials—the almost guaranteed outcome when self-assembly is regulated through chemically fueled reaction cycles. When a pulse of fuel drives molecules to assemble into fibers and spontaneously deactivate, the assemblies become inherently transient, as shown by temporary hydrogels. In specific cases, as the ratio of activated to deactivated peptide within the fibers shifts over time, the fibers spin and contract, exerting forces by converting chemical fuel. Beyond large assemblies, we show that fuel can also displace equilibria of smaller single- or bi-molecular constructs. Fueling DNA hairpins or coiled-coil peptides shifts the fraction of molecules that fold or bind. Chemically fueled reaction cycles can be coupled to complex coacervation, producing active droplets whose steady states cannot exist at equilibrium, such as liquid spherical shells and monodisperse populations that resist Ostwald ripening. Finally, we treat these droplets as synthetic cells that emerge when fuel is supplied and decay during starvation. By varying their composition, we have realized hallmarks of life such as genotype-phenotype coupling and division-induced offspring production. We close with open challenges on the path to Darwinian evolution and the de novo synthesis of life.",
+    "authors": [
+      "Héctor Soria‐Carrera",
+      "Nils Bäumer",
+      "Job Boekhoven"
+    ],
+    "institutions": [
+      "Technical University of Munich",
+      "Technical University of Munich",
+      "Technical University of Munich"
+    ],
+    "published": "2026-12-21",
+    "journal": "ChemRxiv",
+    "doi": "10.26434/chemrxiv.15014577/v1",
+    "openalex_id": "https://openalex.org/W7253882411",
+    "url": "https://doi.org/10.26434/chemrxiv.15014577/v1",
+    "sources": [
+      "OpenAlex"
+    ],
+    "arxiv_id": null,
+    "score": 22,
+    "scores": {
+      "topic": 6,
+      "method": 6,
+      "quality": 0,
+      "novelty": 6,
+      "network": 0,
+      "applied": 2,
+      "archive": 2,
+      "penalty": 0
+    },
+    "quality_tier": "standard",
+    "quality_hits": [],
+    "hits": {
+      "framework": [],
+      "conductive": [],
+      "mesoporous": [],
+      "assembly": [
+        "assembly",
+        "self assembly",
+        "self-assembly"
+      ],
+      "electrochemical": [],
+      "materials": [
+        "materials",
+        "supramolecular"
+      ]
+    },
+    "network_hits": [],
+    "excluded_hits": [],
+    "reading_depth": "摘要",
+    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
+  },
+  {
     "title": "Self-assembly properties of NFL protein mutants associated with Charcot-Marie-Tooth neuropathy",
     "abstract": "Charcot-Marie-Tooth neuropathy (CMT) is a group of inherited neurological disorders caused by mutations in numerous genes involved in neuronal function. Some forms of CMT are associated with mutations in the NEFL gene, which encodes the neurofilament light chain (NFL), an intermediate filament protein that contributes to the axonal cytoskeleton. A common pathological feature of NFL mutants is an impairment in the mature filament’s formation; however, the molecular mechanisms underlying this phenotype remain poorly understood. Here, we investigated the different stages of self-assembly of variants of human NFL carrying the E90K and N98S mutations in coil 1A, A149V in coil 1B, and L268R, L268P, N272K, and Q332P in coil 2. The effects of these CMT-associated NFL variants were characterized using analytical ultracentrifugation (AUC), dynamic light scattering (DLS), circular dichroism spectroscopy (CD), and differential scanning calorimetry (DSC), electron microscopy, and viscometry. The results indicate that the mutations examined differently alter the structure and self-assembly properties of NFL. Amino acid substitutions studied did not affect the coiled-coil structure of NFL protein, however some of them (E90K, L268P/R) seriously impaired the early assembly stages (under low-ionic-strength conditions) of NFL polymerization. The electron microscopy studies of polymers formed at late assembly stages (in a high-ionic-strength buffer) showed that NFL N272K filaments morphology was the most similar to the wild-type NFL, while others, like A149V, E90K, L268P/R presented impaired filaments, defective associates (N98S) or large aggregates (Q332P).",
     "authors": [
@@ -2563,19 +2611,28 @@
     "title": "Self-Assembling Antimicrobial Peptides for Biofilm Control: Assembly Mechanisms, Responsive Designs, and Therapeutic Evidence",
     "abstract": "Biofilm-associated infections remain difficult to treat because the extracellular matrix and heterogeneous bacterial physiology limit antimicrobial exposure. Self-assembling antimicrobial peptides (AMPs) can extend local residence and regulate peptide availability, but stable aggregates may restrict access to bacterial membranes. This critical narrative review examines the relationship between peptide sequence, supramolecular organization, and activity against preformed biofilms. The analysis covers ultrashort peptides, peptide amphiphiles, lipopeptides, co-assembled materials, and infection-responsive systems. Eight formulations are compared according to structural evidence, biofilm age, treatment conditions, experimental endpoints, and controls. Light-responsive conjugates and pH-sensitive hydrogels illustrate the benefits of activation and controlled release. Other formulations show activity comparable to free peptides or less favourable results than alternative peptide sequences. Biomass reduction is the predominant endpoint in several studies, whereas viable-cell recovery provides a distinct measure of antimicrobial performance. Structural characterisation of prepared materials frequently precedes biological testing under different conditions. Among the eight formulations, the available comparisons support formulation-dependent effects but do not isolate an independent advantage of self-assembly. Resolving this distinction will require chemically matched preparations with different assembly states, measurements of peptide distribution during exposure and recovery of viable cells from treated biofilms. Formulation reproducibility and host-cell compatibility remain relevant to subsequent therapeutic development.",
     "authors": [
-      "Christian S. Carnero Canales",
+      "Christian Shleider Carnero Canales",
       "Jessica Ingrid Marquez Cazorla",
       "Rafael Miguel Sábio",
-      "Fernando Rogério Pavan"
+      "Fernando Rogerio Pavan"
     ],
-    "institutions": [],
+    "institutions": [
+      "Universidad Tecnológica del Perú",
+      "Universidad Continental",
+      "Universidade de Araraquara",
+      "Universidade Estadual Paulista (Unesp)",
+      "Universidade Estadual Paulista (Unesp)"
+    ],
     "published": "2026-12-21",
-    "journal": "Macromol",
+    "journal": "Macromol—A Journal of Macromolecular Research",
     "doi": "10.3390/macromol6040137",
+    "openalex_id": "https://openalex.org/W7253871349",
     "url": "https://doi.org/10.3390/macromol6040137",
     "sources": [
-      "Crossref"
+      "Crossref",
+      "OpenAlex"
     ],
+    "arxiv_id": null,
     "score": 22,
     "scores": {
       "topic": 6,
@@ -2712,87 +2769,34 @@
     "recommendation": "同时命中导电/共轭框架，建议优先检查其合成路径与孔结构证据。"
   },
   {
-    "title": "Hydrogen bonds interlocking in zeolitic imidazolate framework for efficient greenhouse gases capture",
-    "abstract": "Abstract The global warming caused by greenhouse gas emissions, principally carbon dioxide (CO2) and methane (CH4), has become a great threat to human survival. Zeolitic imidazolate frameworks (ZIFs) hold great promise in carbon capture, owing to their structural designability and functional porosity. However, imidazolate linkers of ZIFs are prone to rotation and libration, resulting in flexible behavior that suppresses uptake at low partial pressures and limits their utility in greenhouse gas capture. Herein, we report an electrostatic-potential-enabled hydrogen-bond interlocking strategy, conceptually analogous to the ancient Chinese concept of interlocked iron chains, for constructing TYUT-7. Introducing highly electronegative F atoms into the linker rotors drives H···F hydrogen-bonding interactions between neighboring linkers, which propagate throughout the framework to establish a stable interlocking network. TYUT-7 exhibits enhanced low-pressure CO2 and CH4 adsorption capacities, achieving over 300% and 700% increases over its parent framework ZIF-7, respectively, together with record-high ideal adsorbed solution theory (IAST) selectivities for CO2/N2 (&amp;gt;550) and CH4/N2 (&amp;gt;12) among reported ZIFs. Single-crystal X-ray diffraction, in situ PXRD, and computational simulations demonstrate that hydrogen-bond interlocking regulates framework flexibility and gas adsorption performance. Dynamic breakthrough experiments show over 4-fold longer separation times for both CO2/N2 and CH4/N2 mixtures, enabling efficient greenhouse-gas capture.",
+    "title": "Engineered plant proteins: driving next-generation food systems, advanced biomaterials, bioactives, and sustainable circular bioeconomies",
+    "abstract": "Plant proteins and peptides are emerging renewable alternatives to animal-derived ingredients and petroleum-based materials, supporting the transition toward a circular bioeconomy. However, limitations in solubility, digestibility, sensory properties, and structural performance hinder broader industrial adoption. This review examines emerging innovations and established, commercially relevant technologies over the last decade across food, materials, and biomedical sectors, with emphasis on sustainability. It highlights how molecular architecture and intermolecular interactions influence macroscopic functional performance. Evidence indicates that novel protein sources and ingredients, high-moisture extrusion, fermentation, and enzymatic modification can improve texture, nutritional quality, and functionality of plant-based foods. Meanwhile, crosslinking, nanocomposite reinforcement, and hierarchical self-assembly enable the development of active packaging and coatings, recyclable adhesives, high-performance lubricants and hydrogels. Plant-derived peptides also offer opportunities for nutraceuticals, antimicrobial, and therapeutic applications. Comparative life-cycle assessments generally indicate lower greenhouse gas emissions for selected plant-based products than animal-derived counterparts, although environmental performance depends on processing requirements and assessment boundaries. Collectively, these findings highlight that the industrial viability depends on balancing functional improvements with resource efficiency, environmental sustainability, economic feasibility, and regulatory compliance. Future developments should prioritize integrated, low-impact processing strategies, scalable manufacturing technologies, and standardized sustainability assessments accounting for nutritional and material functionality across diverse applications.",
     "authors": [
-      "Pengyuan Li",
-      "Qi Wang",
-      "Yang Chen",
-      "Yi Wang",
-      "Lifei Yin",
-      "Jian Tan",
-      "Meng Wang",
-      "Jiangfeng Yang",
-      "Li-bo Li",
-      "Jinping Li"
+      "Eram Shaikh",
+      "Andrea Jane Robinson",
+      "Antonio Frank Patti",
+      "Amit Arora"
     ],
-    "institutions": [],
-    "published": "2026-12-21",
-    "journal": "National Science Review",
-    "doi": "10.1093/nsr/nwag757",
-    "url": "https://doi.org/10.1093/nsr/nwag757",
+    "institutions": [
+      "Indian Institute of Technology Bombay",
+      "Monash University",
+      "Monash University",
+      "Monash University",
+      "Indian Institute of Technology Bombay"
+    ],
+    "published": "2026-12-20",
+    "journal": "Green Chemistry Letters and Reviews",
+    "doi": "10.1080/17518253.2026.2779406",
+    "openalex_id": "https://openalex.org/W7253111646",
+    "url": "https://doi.org/10.1080/17518253.2026.2779406",
     "sources": [
-      "Crossref",
-      "Crossref journal watch"
-    ],
-    "arxiv_id": null,
-    "openalex_id": null,
-    "score": 20,
-    "scores": {
-      "topic": 0,
-      "method": 0,
-      "quality": 15,
-      "novelty": 4,
-      "network": 0,
-      "applied": 0,
-      "archive": 1,
-      "penalty": 0
-    },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "National Science Review"
-    ],
-    "hits": {
-      "framework": [],
-      "conductive": [],
-      "mesoporous": [],
-      "assembly": [],
-      "electrochemical": [],
-      "materials": [
-        "carbon",
-        "crystal"
-      ]
-    },
-    "network_hits": [],
-    "excluded_hits": [],
-    "reading_depth": "摘要",
-    "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。"
-  },
-  {
-    "title": "Ordered Mesoporous Carbon for Sodium-Ion Batteries: Addressing the Challenges of High-Rate Capability and Long-Cycle Life",
-    "abstract": "Abstract The urgent demand for high-performance energy storage systems has accelerated the development of sodium-ion batteries, yet their practical applications remain restricted by poor rate capability and limited cycling stability. Ordered mesoporous carbons (OMCs), featuring highly ordered pore structures, uniform pore size distributions, and tunable surface chemistry, have emerged as promising anode candidates to address these challenges. Despite significant progress in recent years, a systematic understanding of the structural advantages and sodium storage mechanisms of OMCs for high-rate and long-life applications remains incomplete. This review summarizes the synthesis strategies and structural characteristics of OMCs and discusses their advantages for sodium storage, including enhanced ion transport, structural robustness, and versatile storage mechanisms. Particular emphasis is placed on clarifying how the mesoporous architecture enables high-rate capability and long cycling stability by shortening ion diffusion pathways, providing abundant active sites, and accommodating volume variation during cycling. Remaining challenges include precise control of pore structures, the trade-off between tap density and volumetric energy density, and scalable cost-effective synthesis. Strategies such as hierarchical pore design, heteroatom doping, and synthetic process optimization of carbon materials are discussed. This review provides insights into the structure–performance relationship of OMCs and guidance for designing high-performance sodium-ion battery anodes.",
-    "authors": [
-      "Wenjie Ma",
-      "Peiyu Huang",
-      "Yajun He",
-      "Christian M. Pichler",
-      "Dong Gu"
-    ],
-    "institutions": [],
-    "published": "2026-12-21",
-    "journal": "Nano-Micro Letters",
-    "doi": "10.1007/s40820-026-02366-7",
-    "openalex_id": "https://openalex.org/W7253780391",
-    "url": "https://doi.org/10.1007/s40820-026-02366-7",
-    "sources": [
-      "Crossref",
       "OpenAlex"
     ],
     "arxiv_id": null,
-    "score": 20,
+    "score": 22,
     "scores": {
       "topic": 6,
-      "method": 4,
+      "method": 6,
       "quality": 0,
       "novelty": 6,
       "network": 0,
@@ -2805,62 +2809,89 @@
     "hits": {
       "framework": [],
       "conductive": [],
-      "mesoporous": [
-        "mesoporous"
+      "mesoporous": [],
+      "assembly": [
+        "assembly",
+        "self assembly",
+        "self-assembly"
       ],
-      "assembly": [],
       "electrochemical": [],
       "materials": [
-        "carbon",
-        "materials",
-        "mesoporous"
+        "material",
+        "materials"
       ]
     },
     "network_hits": [],
     "excluded_hits": [],
     "reading_depth": "摘要",
-    "recommendation": "同时命中介孔化，建议优先检查其合成路径与孔结构证据。"
+    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
   },
   {
-    "title": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
-    "abstract": "",
+    "title": "A New Synthetic Route to Polyoctenamer-Graft–Poly(Acrylic Acid) Copolymers",
+    "abstract": "A combination of readily implemented synthetic techniques is proposed for the preparation of a water-soluble, amphiphilic polyoctenamer–graft–poly(acrylic acid) copolymer with tunable macromolecular architectures. First, a cyclooctene monomer functionalized with a trithiocarbonate group is synthesized from 1,5-cyclooctadiene. Its ring-opening metathesis polymerization, catalyzed by ruthenium complexes, forms a hydrophobic polyoctenamer backbone. In this backbone, functionalized units can be diluted with non-functionalized ones, either by adding cyclooctene during the polymerization stage (yielding a statistical copolymer) or through a macromolecular cross-metathesis interchange reaction between the corresponding homopolymers (resulting in a multiblock copolymer). In the next step, the macromolecules serve as macroinitiators for the reversible addition–fragmentation chain-transfer polymerization of tert-butyl acrylate. To separate the resulting “grafted-from” copolymers from linear tert-butyl acrylate homopolymers, acid hydrolysis is performed to convert the tert-butyl acrylate groups into carboxyl groups, rendering the graft copolymers water-soluble and enabling their final isolation via dialysis. The proposed methodology provides a robust platform for tailoring the grafting density and amphiphilic balance of stimuli-responsive polyelectrolytes, which offers strong potential for studying their self-assembly in aqueous media and developing functional smart materials and nanocarriers.",
     "authors": [
-      "Jiayou Shi"
+      "Ksenia P. Formina",
+      "Olga A. Adzhieva",
+      "Yu. I. Denisova",
+      "Ekaterina A. Litmanovich",
+      "Elena Vyacheslavna Chernikova",
+      "Yaroslav V. Kudryavtsev"
     ],
-    "institutions": [],
-    "published": "2026-12-21",
-    "journal": "Nature",
-    "doi": "10.1038/d41586-026-04135-3",
-    "url": "https://doi.org/10.1038/d41586-026-04135-3",
+    "institutions": [
+      "Russian Academy of Sciences",
+      "A.V. Topchiev Institute of Petrochemical Synthesis",
+      "Russian Academy of Sciences",
+      "A.V. Topchiev Institute of Petrochemical Synthesis",
+      "Russian Academy of Sciences",
+      "A.V. Topchiev Institute of Petrochemical Synthesis",
+      "Russian Academy of Sciences",
+      "Lomonosov Moscow State University",
+      "A.V. Topchiev Institute of Petrochemical Synthesis",
+      "Russian Academy of Sciences",
+      "Lomonosov Moscow State University",
+      "A.V. Topchiev Institute of Petrochemical Synthesis",
+      "Russian Academy of Sciences",
+      "A.V. Topchiev Institute of Petrochemical Synthesis"
+    ],
+    "published": "2026-12-20",
+    "journal": "Macromol—A Journal of Macromolecular Research",
+    "doi": "10.3390/macromol6040136",
+    "openalex_id": "https://openalex.org/W7242372170",
+    "url": "https://doi.org/10.3390/macromol6040136",
     "sources": [
-      "Crossref journal watch"
+      "OpenAlex"
     ],
-    "score": 20,
+    "score": 22,
     "scores": {
-      "topic": 0,
-      "method": 0,
-      "quality": 15,
-      "novelty": 4,
+      "topic": 6,
+      "method": 6,
+      "quality": 0,
+      "novelty": 6,
       "network": 0,
-      "applied": 0,
-      "archive": 1,
+      "applied": 2,
+      "archive": 2,
       "penalty": 0
     },
-    "quality_tier": "premium",
-    "quality_hits": [
-      "Nature"
-    ],
+    "quality_tier": "standard",
+    "quality_hits": [],
     "hits": {
       "framework": [],
       "conductive": [],
       "mesoporous": [],
-      "assembly": [],
+      "assembly": [
+        "assembly",
+        "self assembly",
+        "self-assembly"
+      ],
       "electrochemical": [],
-      "materials": []
+      "materials": [
+        "copolymer",
+        "materials"
+      ]
     },
     "network_hits": [],
     "excluded_hits": [],
-    "reading_depth": "仅元数据",
-    "recommendation": "与晶态多孔框架主题相关，建议根据摘要判断是否进一步阅读。"
+    "reading_depth": "摘要",
+    "recommendation": "同时命中组装与结晶，建议优先检查其合成路径与孔结构证据。"
   }
 ]
